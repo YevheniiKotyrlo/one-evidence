@@ -1025,10 +1025,14 @@ async function patches(): Promise<Outcome> {
   return { cases, failures: failures.slice(0, 20), control: controls.join('; ') }
 }
 
-// A8: the object compiler skips hashing every header of the NDK, whatever separator its host writes
+// A8: the object compiler skips hashing every header of the NDK its compiler's dependency file lists,
+// whatever separator its host writes
 async function sdkHeaders(): Promise<Outcome> {
   const { isImmutableSdkHeader } = await module<{ isImmutableSdkHeader(path: string): boolean }>(
     'peach-engine/core-abi/closure/sdkHeaders.ts',
+  )
+  const { dependencyPaths } = await module<{ dependencyPaths(file: string): string[] }>(
+    'peach-engine/core-abi/build/store.ts',
   )
   const { androidSdkLocation, androidNdkVersion } = await module<{
     androidSdkLocation(host: Host & { readonly home: string }): string
@@ -1055,9 +1059,15 @@ async function sdkHeaders(): Promise<Outcome> {
     ),
   ])
   const projectFiles = files(join(source, 'peach-engine/core-abi/closure'))
+  // the object compiler tests each path as it reads it from the dependency file the compiler writes
+  const listed = (paths: readonly string[]) => {
+    const file = join(scratch('sdk-headers'), 'object.d')
+    writeFileSync(file, `object.o: ${paths.map((path) => path.replaceAll(/([ #])/g, '\\$1')).join(' \\\n  ')}\n`)
+    return dependencyPaths(file)
+  }
   const failures = [
-    ...headers.filter((path) => !isImmutableSdkHeader(path)).map((path) => `not an SDK header: ${path}`),
-    ...projectFiles.filter((path) => isImmutableSdkHeader(path)).map((path) => `an SDK header: ${path}`),
+    ...listed(headers).filter((path) => !isImmutableSdkHeader(path)).map((path) => `not an SDK header: ${path}`),
+    ...listed(projectFiles).filter((path) => isImmutableSdkHeader(path)).map((path) => `an SDK header: ${path}`),
   ]
   return {
     cases: headers.length + projectFiles.length,
