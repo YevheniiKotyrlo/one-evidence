@@ -8,3 +8,4 @@ Checks and timings behind my pull requests to [onejs/one](https://github.com/one
 | [#1593](https://github.com/onejs/one/pull/1593): every frame a `TextureView` is given, on Android | [pr-1593](pr-1593/README.md) |
 | [#1596](https://github.com/onejs/one/pull/1596): a shader's animation on a page that keeps changing, on Android | [pr-1596](pr-1596/README.md) |
 | [#1597](https://github.com/onejs/one/pull/1597): animations while React renders, on Android | [pr-1597](pr-1597/README.md) |
+| [#1598](https://github.com/onejs/one/pull/1598): a border's clip as its box scrolls, on Android | [pr-1598](pr-1598/README.md) |
