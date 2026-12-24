@@ -1,0 +1,133 @@
+body {
+  margin: 0;
+}
+
+.scroller {
+  box-sizing: border-box;
+  height: 100vh;
+  overflow-y: auto;
+  padding: 48px 24px;
+  background-color: #fff;
+}
+
+.fixed {
+  box-sizing: border-box;
+  height: 100vh;
+  padding: 96px 24px;
+  background-color: #fff;
+}
+
+.sheet {
+  box-sizing: border-box;
+  height: 400px;
+  overflow-y: auto;
+  padding: 0 24px;
+  background-color: #fff;
+}
+
+.pages {
+  display: flex;
+  height: 100vh;
+  overflow-x: auto;
+  background-color: #fff;
+}
+
+.page {
+  box-sizing: border-box;
+  flex: none;
+  width: 100vw;
+  height: 100vh;
+  overflow-y: auto;
+  padding: 48px 24px;
+}
+
+.half {
+  box-sizing: border-box;
+  height: 55vh;
+  overflow-y: auto;
+  padding: 0 24px;
+}
+
+.spinner {
+  box-sizing: border-box;
+  width: 200px;
+  height: 200px;
+  margin: 24px auto 48px;
+  background-color: #2563eb;
+  border-left: 50px solid #e11d48;
+  animation: spin 1s linear infinite;
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+  background-color: #2563eb;
+  transition: transform 1s linear;
+}
+
+.across {
+  transform: translateX(60vw);
+}
+
+.wide {
+  width: 85vw;
+  height: 75vw;
+}
+
+.boxes {
+  box-sizing: border-box;
+  display: flex;
+  gap: 12px;
+  height: 100vh;
+  padding: 56px 12px 24px;
+  background-color: #fff;
+}
+
+.box {
+  box-sizing: border-box;
+  flex: 1;
+  min-width: 0;
+  border: 8px solid #000;
+}
+
+.auto {
+  overflow-y: auto;
+}
+
+.hidden {
+  overflow: hidden;
+}
+
+.odd,
+.even {
+  height: 60px;
+  margin: 0;
+  padding-left: 12px;
+  font-size: 20px;
+  line-height: 60px;
+}
+
+.odd {
+  background-color: #8ecae6;
+}
+
+.even {
+  background-color: #ffd166;
+}
+
+.row {
+  margin: 0;
+  padding: 12px 0;
+  font-size: 20px;
+}
+
+.labels {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
