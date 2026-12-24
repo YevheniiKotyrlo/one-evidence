@@ -9,3 +9,4 @@ Checks and timings behind my pull requests to [onejs/one](https://github.com/one
 | [#1596](https://github.com/onejs/one/pull/1596): a shader's animation on a page that keeps changing, on Android | [pr-1596](pr-1596/README.md) |
 | [#1597](https://github.com/onejs/one/pull/1597): animations while React renders, on Android | [pr-1597](pr-1597/README.md) |
 | [#1598](https://github.com/onejs/one/pull/1598): a border's clip as its box scrolls, on Android | [pr-1598](pr-1598/README.md) |
+| [#1599](https://github.com/onejs/one/pull/1599): a box with a test id in a drawn scroller, on Android | [pr-1599](pr-1599/README.md) |
