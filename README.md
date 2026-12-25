@@ -18,3 +18,4 @@ Checks and timings behind my pull requests to [onejs/one](https://github.com/one
 | [#1605](https://github.com/onejs/one/pull/1605): a skin change, on Android | [pr-1605](pr-1605/README.md) |
 | [#1606](https://github.com/onejs/one/pull/1606): a press of the selected tab, on Android | [pr-1606](pr-1606/README.md) |
 | [#1613](https://github.com/onejs/one/pull/1613) to [#1622](https://github.com/onejs/one/pull/1622): ten speed changes, each measured alone beside `main` and the browser | [speed](speed/README.md) |
+| Rows, cards and a table of Tailwind's utilities: two changes, each measured alone beside `main` and Safari | [tailwind](tailwind/README.md) |
