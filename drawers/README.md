@@ -48,6 +48,6 @@ Each page logs a line of JSON as it ends, and the lines stand on the screen once
 
 | pull request | runs |
 | --- | --- |
-| fix(native): start an animation with the first picture that shows it | [motion-starts-with-its-first-picture.jsonl](runs/motion-starts-with-its-first-picture.jsonl) |
+| [#1626](https://github.com/onejs/one/pull/1626) fix(native): start an animation with the first picture that shows it | [motion-starts-with-its-first-picture.jsonl](runs/motion-starts-with-its-first-picture.jsonl) |
 
-[`pictures`](pictures) are charts of those runs.
+[`pictures`](pictures) holds a chart of those runs, and a film of `form-direct` on an iPhone 12 Pro Max (iOS 27.2.1): the last four openings and closings of eight, at half their speed, One 3.23.0 as released on the left and the pull request on the right.
