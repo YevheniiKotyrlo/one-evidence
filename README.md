@@ -21,3 +21,4 @@ Checks and timings behind my pull requests to [onejs/one](https://github.com/one
 | Rows, cards and a table of Tailwind's utilities: two changes, each measured alone beside `main` and Safari | [tailwind](tailwind/README.md) |
 | Drawers that mount a form as they slide: one change beside `main` and Safari | [drawers](drawers/README.md) |
 | Forms, lists and long texts: four changes, each measured alone beside `main` and the browser | [forms](forms/README.md) |
+| An `<img>` whose `src` changes, filmed with `main` and with the change | [images](images/README.md) |
