@@ -1,0 +1,72 @@
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "this", "round": 1, "page": "header", "frames": 240, "refresh": 16.7, "missed": 0, "longest": 16.7, "stood": 0, "steps": 30}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "this", "round": 1, "page": "bars", "frames": 239, "refresh": 16.7, "missed": 0, "longest": 16.7, "stood": 0, "steps": 30}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "this", "round": 1, "page": "backdrop", "frames": 240, "refresh": 16.7, "missed": 0, "longest": 16.8, "stood": 0, "steps": 30}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "this", "round": 2, "page": "header", "frames": 240, "refresh": 16.7, "missed": 0, "longest": 16.8, "stood": 0, "steps": 30}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "this", "round": 2, "page": "bars", "frames": 240, "refresh": 16.7, "missed": 0, "longest": 16.8, "stood": 0, "steps": 30}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "this", "round": 2, "page": "backdrop", "frames": 240, "refresh": 16.7, "missed": 0, "longest": 16.7, "stood": 0, "steps": 30}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "this", "round": 3, "page": "header", "frames": 240, "refresh": 16.7, "missed": 0, "longest": 16.8, "stood": 0, "steps": 30}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "this", "round": 3, "page": "bars", "frames": 240, "refresh": 16.7, "missed": 0, "longest": 16.7, "stood": 0, "steps": 30}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "this", "round": 3, "page": "backdrop", "frames": 240, "refresh": 16.7, "missed": 0, "longest": 16.7, "stood": 0, "steps": 30}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "this", "round": 4, "page": "header", "frames": 240, "refresh": 16.7, "missed": 0, "longest": 16.8, "stood": 0, "steps": 30}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "this", "round": 4, "page": "bars", "frames": 240, "refresh": 16.7, "missed": 0, "longest": 16.8, "stood": 0, "steps": 30}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "this", "round": 4, "page": "backdrop", "frames": 240, "refresh": 16.7, "missed": 0, "longest": 16.7, "stood": 0, "steps": 30}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "main", "round": 1, "page": "header", "frames": 240, "refresh": 16.7, "missed": 0, "longest": 16.7, "stood": 0, "steps": 30}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "main", "round": 1, "page": "bars", "frames": 120, "refresh": 16.7, "missed": 118, "longest": 50.1, "stood": 1969.7, "steps": 15}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "main", "round": 1, "page": "backdrop", "frames": 96, "refresh": 28.7, "missed": 47, "longest": 55.9, "stood": 2366.1, "steps": 12}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "main", "round": 2, "page": "header", "frames": 240, "refresh": 16.7, "missed": 0, "longest": 16.8, "stood": 0, "steps": 30}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "main", "round": 2, "page": "bars", "frames": 120, "refresh": 16.7, "missed": 118, "longest": 50, "stood": 1969.4, "steps": 15}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "main", "round": 2, "page": "backdrop", "frames": 96, "refresh": 28.6, "missed": 47, "longest": 66.7, "stood": 2365.7, "steps": 12}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "main", "round": 3, "page": "header", "frames": 240, "refresh": 16.7, "missed": 0, "longest": 16.7, "stood": 0, "steps": 30}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "main", "round": 3, "page": "bars", "frames": 120, "refresh": 16.7, "missed": 118, "longest": 50.2, "stood": 1969.9, "steps": 15}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "main", "round": 3, "page": "backdrop", "frames": 96, "refresh": 28.6, "missed": 47, "longest": 56.8, "stood": 2365.5, "steps": 12}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "main", "round": 4, "page": "header", "frames": 240, "refresh": 16.7, "missed": 0, "longest": 16.7, "stood": 0, "steps": 30}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "main", "round": 4, "page": "bars", "frames": 120, "refresh": 16.7, "missed": 118, "longest": 50.1, "stood": 1969.6, "steps": 15}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "main", "round": 4, "page": "backdrop", "frames": 96, "refresh": 28.7, "missed": 47, "longest": 66.7, "stood": 2366, "steps": 12}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "safari", "round": 1, "page": "header", "frames": 239, "refresh": 16, "missed": 0, "longest": 17, "stood": 0, "steps": 59.8}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "safari", "round": 1, "page": "bars", "frames": 240, "refresh": 16, "missed": 0, "longest": 17, "stood": 0, "steps": 60}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "safari", "round": 1, "page": "backdrop", "frames": 239, "refresh": 16, "missed": 0, "longest": 17, "stood": 0, "steps": 59.7}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "safari", "round": 2, "page": "header", "frames": 240, "refresh": 16, "missed": 0, "longest": 17, "stood": 0, "steps": 60}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "safari", "round": 2, "page": "bars", "frames": 240, "refresh": 16, "missed": 0, "longest": 17, "stood": 0, "steps": 60}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "safari", "round": 2, "page": "backdrop", "frames": 240, "refresh": 16, "missed": 0, "longest": 17, "stood": 0, "steps": 60}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "safari", "round": 3, "page": "header", "frames": 239, "refresh": 16, "missed": 1, "longest": 28, "stood": 11.3, "steps": 59.8}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "safari", "round": 3, "page": "bars", "frames": 240, "refresh": 16, "missed": 0, "longest": 17, "stood": 0, "steps": 60}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "safari", "round": 3, "page": "backdrop", "frames": 240, "refresh": 16, "missed": 0, "longest": 17, "stood": 0, "steps": 59.8}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "safari", "round": 4, "page": "header", "frames": 239, "refresh": 16, "missed": 0, "longest": 18, "stood": 0, "steps": 59.7}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "safari", "round": 4, "page": "bars", "frames": 240, "refresh": 16, "missed": 0, "longest": 17, "stood": 0, "steps": 60}
+{"device": "iPhone 12 Pro Max, 60 Hz", "build": "safari", "round": 4, "page": "backdrop", "frames": 239, "refresh": 16, "missed": 0, "longest": 18, "stood": 0, "steps": 59.8}
+{"device": "iPad Pro, 120 Hz", "build": "this", "round": 1, "page": "header", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 60}
+{"device": "iPad Pro, 120 Hz", "build": "this", "round": 1, "page": "bars", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.4, "stood": 0, "steps": 60}
+{"device": "iPad Pro, 120 Hz", "build": "this", "round": 1, "page": "backdrop", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 60}
+{"device": "iPad Pro, 120 Hz", "build": "this", "round": 2, "page": "header", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 60}
+{"device": "iPad Pro, 120 Hz", "build": "this", "round": 2, "page": "bars", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 60}
+{"device": "iPad Pro, 120 Hz", "build": "this", "round": 2, "page": "backdrop", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 60}
+{"device": "iPad Pro, 120 Hz", "build": "this", "round": 3, "page": "header", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 60}
+{"device": "iPad Pro, 120 Hz", "build": "this", "round": 3, "page": "bars", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 60}
+{"device": "iPad Pro, 120 Hz", "build": "this", "round": 3, "page": "backdrop", "frames": 479, "refresh": 8.3, "missed": 0, "longest": 8.4, "stood": 0, "steps": 60}
+{"device": "iPad Pro, 120 Hz", "build": "this", "round": 4, "page": "header", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 60}
+{"device": "iPad Pro, 120 Hz", "build": "this", "round": 4, "page": "bars", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 60}
+{"device": "iPad Pro, 120 Hz", "build": "this", "round": 4, "page": "backdrop", "frames": 479, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 60}
+{"device": "iPad Pro, 120 Hz", "build": "main", "round": 1, "page": "header", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 60}
+{"device": "iPad Pro, 120 Hz", "build": "main", "round": 1, "page": "bars", "frames": 192, "refresh": 14.2, "missed": 95, "longest": 33.4, "stood": 1188.5, "steps": 24}
+{"device": "iPad Pro, 120 Hz", "build": "main", "round": 1, "page": "backdrop", "frames": 160, "refresh": 10.9, "missed": 237, "longest": 45.1, "stood": 1784.6, "steps": 20}
+{"device": "iPad Pro, 120 Hz", "build": "main", "round": 2, "page": "header", "frames": 478, "refresh": 8.3, "missed": 2, "longest": 16.7, "stood": 0, "steps": 59.7}
+{"device": "iPad Pro, 120 Hz", "build": "main", "round": 2, "page": "bars", "frames": 191, "refresh": 14.3, "missed": 95, "longest": 33.4, "stood": 1142, "steps": 24}
+{"device": "iPad Pro, 120 Hz", "build": "main", "round": 2, "page": "backdrop", "frames": 160, "refresh": 11, "missed": 237, "longest": 42.5, "stood": 1773.9, "steps": 20}
+{"device": "iPad Pro, 120 Hz", "build": "main", "round": 3, "page": "header", "frames": 478, "refresh": 8.3, "missed": 2, "longest": 25, "stood": 8.3, "steps": 59.7}
+{"device": "iPad Pro, 120 Hz", "build": "main", "round": 3, "page": "bars", "frames": 192, "refresh": 14.3, "missed": 95, "longest": 33.4, "stood": 1142.1, "steps": 24}
+{"device": "iPad Pro, 120 Hz", "build": "main", "round": 3, "page": "backdrop", "frames": 160, "refresh": 10.9, "missed": 237, "longest": 41.4, "stood": 1784, "steps": 20}
+{"device": "iPad Pro, 120 Hz", "build": "main", "round": 4, "page": "header", "frames": 478, "refresh": 8.3, "missed": 2, "longest": 17.1, "stood": 0, "steps": 59.7}
+{"device": "iPad Pro, 120 Hz", "build": "main", "round": 4, "page": "bars", "frames": 192, "refresh": 14.2, "missed": 95, "longest": 33.4, "stood": 1171.7, "steps": 24}
+{"device": "iPad Pro, 120 Hz", "build": "main", "round": 4, "page": "backdrop", "frames": 160, "refresh": 11, "missed": 236, "longest": 44.7, "stood": 1774.3, "steps": 20}
+{"device": "iPad Pro, 120 Hz", "build": "safari", "round": 1, "page": "header", "frames": 480, "refresh": 8, "missed": 3, "longest": 16, "stood": 0, "steps": 120}
+{"device": "iPad Pro, 120 Hz", "build": "safari", "round": 1, "page": "bars", "frames": 479, "refresh": 8, "missed": 0, "longest": 9, "stood": 0, "steps": 119.7}
+{"device": "iPad Pro, 120 Hz", "build": "safari", "round": 1, "page": "backdrop", "frames": 480, "refresh": 8, "missed": 0, "longest": 11, "stood": 0, "steps": 120}
+{"device": "iPad Pro, 120 Hz", "build": "safari", "round": 2, "page": "header", "frames": 480, "refresh": 8, "missed": 6, "longest": 21, "stood": 4.3, "steps": 120}
+{"device": "iPad Pro, 120 Hz", "build": "safari", "round": 2, "page": "bars", "frames": 480, "refresh": 8, "missed": 0, "longest": 11, "stood": 0, "steps": 119.9}
+{"device": "iPad Pro, 120 Hz", "build": "safari", "round": 2, "page": "backdrop", "frames": 480, "refresh": 8, "missed": 0, "longest": 10, "stood": 0, "steps": 120}
+{"device": "iPad Pro, 120 Hz", "build": "safari", "round": 3, "page": "header", "frames": 480, "refresh": 8, "missed": 3, "longest": 15, "stood": 0, "steps": 120}
+{"device": "iPad Pro, 120 Hz", "build": "safari", "round": 3, "page": "bars", "frames": 480, "refresh": 8, "missed": 0, "longest": 10, "stood": 0, "steps": 119.8}
+{"device": "iPad Pro, 120 Hz", "build": "safari", "round": 3, "page": "backdrop", "frames": 480, "refresh": 8, "missed": 0, "longest": 10, "stood": 0, "steps": 120}
+{"device": "iPad Pro, 120 Hz", "build": "safari", "round": 4, "page": "header", "frames": 479, "refresh": 8, "missed": 2, "longest": 17, "stood": 0, "steps": 119.7}
+{"device": "iPad Pro, 120 Hz", "build": "safari", "round": 4, "page": "bars", "frames": 480, "refresh": 8, "missed": 0, "longest": 10, "stood": 0, "steps": 120}
+{"device": "iPad Pro, 120 Hz", "build": "safari", "round": 4, "page": "backdrop", "frames": 480, "refresh": 8, "missed": 0, "longest": 10, "stood": 0, "steps": 120}

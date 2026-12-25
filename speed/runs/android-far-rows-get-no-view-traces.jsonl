@@ -1,0 +1,6 @@
+{"device": "Galaxy S23, 120 Hz", "build": "this", "page": "search", "round": 1, "main thread ran (ms)": 1620, "mean clock (GHz)": 0.98, "cycles (million)": 1595}
+{"device": "Galaxy S23, 120 Hz", "build": "this", "page": "search", "round": 2, "main thread ran (ms)": 1711, "mean clock (GHz)": 0.93, "cycles (million)": 1593}
+{"device": "Galaxy S23, 120 Hz", "build": "this", "page": "search", "round": 3, "main thread ran (ms)": 1384, "mean clock (GHz)": 0.81, "cycles (million)": 1122}
+{"device": "Galaxy S23, 120 Hz", "build": "main", "page": "search", "round": 1, "main thread ran (ms)": 2225, "mean clock (GHz)": 1.63, "cycles (million)": 3633}
+{"device": "Galaxy S23, 120 Hz", "build": "main", "page": "search", "round": 2, "main thread ran (ms)": 1983, "mean clock (GHz)": 1.57, "cycles (million)": 3120}
+{"device": "Galaxy S23, 120 Hz", "build": "main", "page": "search", "round": 3, "main thread ran (ms)": 1985, "mean clock (GHz)": 1.6, "cycles (million)": 3184}

@@ -1,0 +1,16 @@
+{"device": "Galaxy S23, 120 Hz", "build": "this", "page": "sorted", "round": 1, "frames": 833, "frames took (ms)": 2076, "frames that laid out": 0, "laying out took (ms)": 0}
+{"device": "Galaxy S23, 120 Hz", "build": "this", "page": "sorted", "round": 2, "frames": 833, "frames took (ms)": 2134, "frames that laid out": 0, "laying out took (ms)": 0}
+{"device": "Galaxy S23, 120 Hz", "build": "this", "page": "sorted", "round": 3, "frames": 831, "frames took (ms)": 2161, "frames that laid out": 0, "laying out took (ms)": 0}
+{"device": "Galaxy S23, 120 Hz", "build": "this", "page": "sorted", "round": 4, "frames": 832, "frames took (ms)": 2176, "frames that laid out": 0, "laying out took (ms)": 0}
+{"device": "Galaxy S23, 120 Hz", "build": "main", "page": "sorted", "round": 1, "frames": 833, "frames took (ms)": 2857, "frames that laid out": 407, "laying out took (ms)": 227.8}
+{"device": "Galaxy S23, 120 Hz", "build": "main", "page": "sorted", "round": 2, "frames": 831, "frames took (ms)": 2827, "frames that laid out": 406, "laying out took (ms)": 225.6}
+{"device": "Galaxy S23, 120 Hz", "build": "main", "page": "sorted", "round": 3, "frames": 830, "frames took (ms)": 2868, "frames that laid out": 406, "laying out took (ms)": 223.8}
+{"device": "Galaxy S23, 120 Hz", "build": "main", "page": "sorted", "round": 4, "frames": 833, "frames took (ms)": 2868, "frames that laid out": 406, "laying out took (ms)": 231.3}
+{"device": "Galaxy S23, 120 Hz", "build": "this", "page": "grows", "round": 1, "frames": 831, "frames took (ms)": 3301, "frames that laid out": 396, "laying out took (ms)": 182.6}
+{"device": "Galaxy S23, 120 Hz", "build": "this", "page": "grows", "round": 2, "frames": 832, "frames took (ms)": 3303, "frames that laid out": 392, "laying out took (ms)": 183.1}
+{"device": "Galaxy S23, 120 Hz", "build": "this", "page": "grows", "round": 3, "frames": 831, "frames took (ms)": 3314, "frames that laid out": 395, "laying out took (ms)": 181.9}
+{"device": "Galaxy S23, 120 Hz", "build": "this", "page": "grows", "round": 4, "frames": 832, "frames took (ms)": 3338, "frames that laid out": 396, "laying out took (ms)": 181.7}
+{"device": "Galaxy S23, 120 Hz", "build": "main", "page": "grows", "round": 1, "frames": 833, "frames took (ms)": 3438, "frames that laid out": 409, "laying out took (ms)": 194.5}
+{"device": "Galaxy S23, 120 Hz", "build": "main", "page": "grows", "round": 2, "frames": 832, "frames took (ms)": 3463, "frames that laid out": 396, "laying out took (ms)": 184.6}
+{"device": "Galaxy S23, 120 Hz", "build": "main", "page": "grows", "round": 3, "frames": 831, "frames took (ms)": 3398, "frames that laid out": 395, "laying out took (ms)": 185.7}
+{"device": "Galaxy S23, 120 Hz", "build": "main", "page": "grows", "round": 4, "frames": 834, "frames took (ms)": 3423, "frames that laid out": 396, "laying out took (ms)": 183.5}
