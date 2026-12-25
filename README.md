@@ -19,6 +19,6 @@ Checks and timings behind my pull requests to [onejs/one](https://github.com/one
 | [#1606](https://github.com/onejs/one/pull/1606): a press of the selected tab, on Android | [pr-1606](pr-1606/README.md) |
 | [#1613](https://github.com/onejs/one/pull/1613) to [#1622](https://github.com/onejs/one/pull/1622): ten speed changes, each measured alone beside `main` and the browser | [speed](speed/README.md) |
 | Drawers that mount a form as they slide: one change beside `main` and Safari | [drawers](drawers/README.md) |
-| Forms, lists and long texts: four changes, each measured alone beside `main` and the browser | [forms](forms/README.md) |
 | An `<img>` whose `src` changes, filmed with `main` and with the change | [images](images/README.md) |
 | [#1624](https://github.com/onejs/one/pull/1624) and [#1625](https://github.com/onejs/one/pull/1625): rows, cards and a table of Tailwind's utilities, each change measured alone beside `main` and Safari | [tailwind](tailwind/README.md) |
+| [#1627](https://github.com/onejs/one/pull/1627) to [#1630](https://github.com/onejs/one/pull/1630): forms, lists and long texts, each change measured alone beside `main` and the browser | [forms](forms/README.md) |

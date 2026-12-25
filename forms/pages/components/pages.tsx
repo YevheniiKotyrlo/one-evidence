@@ -1,5 +1,6 @@
 import { useLayoutEffect, useRef, type ReactNode } from 'react'
 import { Buttons } from './Buttons'
+import { Controls } from './Controls'
 import { drawing, photo } from './pictures'
 import { Mover, Settling, Slow, SlowBesideFinger } from './slow'
 
@@ -189,6 +190,8 @@ export const pages: Readonly<Record<string, Page>> = {
   },
   // a text of 20,000 letters is typed in at its end
   note: { kind: 'changed', steps: 24, pause: 150, View: ({ step }) => <textarea aria-label="Note" className="note" onChange={ignore} rows={8} value={note + typedInto.slice(0, step)} /> },
+  // controls of each kind, to look at
+  controls: { kind: 'looked at', View: Controls },
   // 480 boxes with a border take another color over 150 ms and rounder corners
   bordered: {
     kind: 'changed',

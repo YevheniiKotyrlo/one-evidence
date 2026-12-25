@@ -44,6 +44,7 @@ A change comes 300 to 600 ms after the last one was drawn.
 | `checks` | 120 checkboxes are checked and cleared |
 | `sliders`, `sliders-drawn` | 60 sliders move, the system's and those the page draws |
 | `labelled`, `note` | 24 letters come one after another into the first of 200 labelled fields, and at the end of a `textarea` of 20,020 |
+| `controls` | text fields, a `textarea`, a `select`, checkboxes and sliders take another look far below what shows, and are scrolled to for a picture |
 | `rows`, `article` | 120 rows with a button in each and 40 paragraphs come and go |
 
 ## The runs
@@ -52,9 +53,9 @@ A change comes 300 to 600 ms after the last one was drawn.
 
 | pull request | runs |
 | --- | --- |
-| perf(ios): let a form control nobody sees wait for its changes | [ios-unseen-controls-wait.jsonl](runs/ios-unseen-controls-wait.jsonl) |
-| perf(native): lay the page out once for fields that change together | [fields-that-change-together-lay-out-once.jsonl](runs/fields-that-change-together-lay-out-once.jsonl) |
-| perf(native): take a field's text from the core's own answer | [text-fields-ask-the-core-once.jsonl](runs/text-fields-ask-the-core-once.jsonl) |
-| perf(android): release a removed list over later turns | [android-removed-lists-release-later.jsonl](runs/android-removed-lists-release-later.jsonl) |
+| [#1627](https://github.com/onejs/one/pull/1627) perf(ios): let a form control nobody sees wait for its changes | [ios-unseen-controls-wait.jsonl](runs/ios-unseen-controls-wait.jsonl) |
+| [#1629](https://github.com/onejs/one/pull/1629) perf(native): lay the page out once for fields that change together | [fields-that-change-together-lay-out-once.jsonl](runs/fields-that-change-together-lay-out-once.jsonl) |
+| [#1630](https://github.com/onejs/one/pull/1630) perf(native): take a field's text from the core's own answer | [text-fields-ask-the-core-once.jsonl](runs/text-fields-ask-the-core-once.jsonl) |
+| [#1628](https://github.com/onejs/one/pull/1628) perf(android): release a removed list over later turns | [android-removed-lists-release-later.jsonl](runs/android-removed-lists-release-later.jsonl) |
 
-[`pictures`](pictures) are charts of those runs.
+[`pictures`](pictures) are charts of those runs, and `controls` photographed on an iPhone 12 Pro Max (iOS 27.2.1), One 3.22.0 as released on the left.

@@ -345,6 +345,23 @@ body {
   opacity: 0.02;
 }
 
+.controls {
+  color-scheme: light;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+}
+
+.field-wide {
+  width: 100%;
+}
+
+.share {
+  width: 140px;
+}
+
 .note {
   box-sizing: border-box;
   width: 100%;
