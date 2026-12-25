@@ -150,6 +150,33 @@ function Pictures({ source, step }: { readonly source: (row: number) => string; 
   )
 }
 
+const portrait = drawing(0)
+/** Rows whose picture and checkbox are the system's to let go of, with nothing else of its own in them. */
+const held = (count: number) =>
+  people.slice(0, count).map((person) => (
+    <Row key={person.id} person={person}>
+      <img alt="" className="avatar" src={portrait} />
+      <input aria-label={person.name} defaultChecked={odd(person.id)} type="checkbox" />
+    </Row>
+  ))
+/** What a removed branch may leave behind: a box fixed to the window, a field, a slider and a section folded out. */
+const Leaving = ({ step }: { readonly step: number }) => (
+  <div className="list">
+    {odd(step) && (
+      <div>
+        <p style={{ position: 'fixed', bottom: 120, right: 16, padding: 12, background: 'gold' }}>Fixed</p>
+        <input aria-label="Amount" className="control" onChange={ignore} type="text" value="1,234.50" />
+        <input aria-label="Share" className="slider" max={100} min={0} onChange={ignore} type="range" value={40} />
+        <details open>
+          <summary>Folded out</summary>
+          <p className="paragraph">{phrase(3, 30)}</p>
+        </details>
+        {held(40)}
+      </div>
+    )}
+  </div>
+)
+
 const typedInto = 'a line that somebody types'
 const note = 'a line that somebody typed. '.repeat(715)
 
@@ -274,6 +301,11 @@ export const pages: Readonly<Record<string, Page>> = {
   backdrop: { kind: 'played', View: ({ step }) => <Below step={step}>{backdrop}</Below> },
   // a list of 120 rows comes and goes
   rows: { kind: 'changed', steps: 12, pause: 500, View: ({ step }) => <div className="list">{odd(step) && withButton(120)}</div> },
+  // so does one whose rows hold a picture and a checkbox each
+  'rows-held': { kind: 'changed', steps: 12, pause: 500, View: ({ step }) => <div className="list">{odd(step) && held(120)}</div> },
+  // a branch with something of each kind in it, gone and back again, for pictures
+  left: { kind: 'changed', steps: 6, pause: 700, View: Leaving },
+  returned: { kind: 'changed', steps: 5, pause: 700, View: Leaving },
   // a box above 60 rows takes another height over 300 ms
   grows: {
     kind: 'changed',
