@@ -49,7 +49,7 @@ Each page logs a line of JSON as it ends, and the lines stand on the screen once
 
 | pull request | runs |
 | --- | --- |
-| fix(native): take -webkit-hyphens for unknown, as Chrome and Firefox do | [supports-names-no-safari-hyphens.jsonl](runs/supports-names-no-safari-hyphens.jsonl) |
-| perf(ios): cut a shadow's box out with a layer's own corners | [ios-shadows-are-cut-out-by-a-layer.jsonl](runs/ios-shadows-are-cut-out-by-a-layer.jsonl) |
+| [#1625](https://github.com/onejs/one/pull/1625) fix(native): take -webkit-hyphens for unknown, as Chrome and Firefox do | [supports-names-no-safari-hyphens.jsonl](runs/supports-names-no-safari-hyphens.jsonl) |
+| [#1624](https://github.com/onejs/one/pull/1624) perf(ios): cut a shadow's box out with a layer's own corners | [ios-shadows-are-cut-out-by-a-layer.jsonl](runs/ios-shadows-are-cut-out-by-a-layer.jsonl) |
 
 [`pictures`](pictures) are charts of those runs, and shadows of 25 kinds photographed on an iPad with `main` on the left.
