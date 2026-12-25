@@ -44,6 +44,6 @@ Each page logs a line of JSON as it ends, and the lines stand on the screen once
 
 | pull request | runs |
 | --- | --- |
-| perf(ios): share a border's pictures among boxes alike | [ios-border-sides-share-their-picture.jsonl](runs/ios-border-sides-share-their-picture.jsonl) |
+| [#1638](https://github.com/onejs/one/pull/1638) perf(ios): share a border's pictures among boxes alike | [ios-border-sides-share-their-picture.jsonl](runs/ios-border-sides-share-their-picture.jsonl) |
 
 [`pictures`](pictures) are charts of those runs, and pages photographed on the iPhone with `main` on the left.
