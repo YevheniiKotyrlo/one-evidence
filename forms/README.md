@@ -4,7 +4,7 @@
 
 ## Running them
 
-With One 3.22.0, from an empty folder:
+With One 3.22.0, 3.23.0 or 3.24.0, from an empty folder:
 
 ```sh
 git clone --depth 1 https://github.com/YevheniiKotyrlo/one-evidence
@@ -45,7 +45,8 @@ A change comes 300 to 600 ms after the last one was drawn.
 | `sliders`, `sliders-drawn` | 60 sliders move, the system's and those the page draws |
 | `labelled`, `note` | 24 letters come one after another into the first of 200 labelled fields, and at the end of a `textarea` of 20,020 |
 | `controls` | text fields, a `textarea`, a `select`, checkboxes and sliders take another look far below what shows, and are scrolled to for a picture |
-| `rows`, `article` | 120 rows with a button in each and 40 paragraphs come and go |
+| `rows`, `rows-held`, `article` | 120 rows with a button in each, 120 with a picture and a checkbox in each, and 40 paragraphs come and go |
+| `left`, `returned` | a branch with a fixed box, a field, a slider, an open `<details>` and 40 such rows comes and goes, and ends gone or there |
 
 ## The runs
 
@@ -54,6 +55,7 @@ A change comes 300 to 600 ms after the last one was drawn.
 | pull request | runs |
 | --- | --- |
 | [#1627](https://github.com/onejs/one/pull/1627) perf(ios): let a form control nobody sees wait for its changes | [ios-unseen-controls-wait.jsonl](runs/ios-unseen-controls-wait.jsonl) |
+| fix(native): release a removed list over later turns on every platform | [removed-lists-release-later.jsonl](runs/removed-lists-release-later.jsonl) |
 | [#1629](https://github.com/onejs/one/pull/1629) perf(native): lay the page out once for fields that change together | [fields-that-change-together-lay-out-once.jsonl](runs/fields-that-change-together-lay-out-once.jsonl) |
 | [#1630](https://github.com/onejs/one/pull/1630) perf(native): take a field's text from the core's own answer | [text-fields-ask-the-core-once.jsonl](runs/text-fields-ask-the-core-once.jsonl) |
 | [#1628](https://github.com/onejs/one/pull/1628) perf(android): release a removed list over later turns | [android-removed-lists-release-later.jsonl](runs/android-removed-lists-release-later.jsonl) |
