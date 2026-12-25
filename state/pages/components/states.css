@@ -1,0 +1,14 @@
+.choices {
+  display: flex;
+  flex-direction: column;
+}
+
+.choice {
+  display: flex;
+  gap: 8px;
+  padding: 4px 16px;
+}
+
+.choice:has(:checked) {
+  padding: 8px 16px;
+}
