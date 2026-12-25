@@ -1,0 +1,8 @@
+{"build": "this", "page": "grows", "round": 1, "frames": 832, "frames took (ms)": 2822, "frames that laid out": 0, "laying out took (ms)": 0}
+{"build": "this", "page": "grows", "round": 2, "frames": 833, "frames took (ms)": 2851, "frames that laid out": 0, "laying out took (ms)": 0}
+{"build": "this", "page": "grows", "round": 3, "frames": 831, "frames took (ms)": 2847, "frames that laid out": 0, "laying out took (ms)": 0}
+{"build": "this", "page": "grows", "round": 4, "frames": 834, "frames took (ms)": 2845, "frames that laid out": 0, "laying out took (ms)": 0}
+{"build": "main", "page": "grows", "round": 1, "frames": 832, "frames took (ms)": 2952, "frames that laid out": 395, "laying out took (ms)": 217.2}
+{"build": "main", "page": "grows", "round": 2, "frames": 832, "frames took (ms)": 2932, "frames that laid out": 396, "laying out took (ms)": 226.5}
+{"build": "main", "page": "grows", "round": 3, "frames": 831, "frames took (ms)": 3054, "frames that laid out": 395, "laying out took (ms)": 228.3}
+{"build": "main", "page": "grows", "round": 4, "frames": 831, "frames took (ms)": 2992, "frames that laid out": 396, "laying out took (ms)": 224.7}

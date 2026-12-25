@@ -1,0 +1,36 @@
+{"build": "main", "page": "selected", "touched": false, "round": 1, "worked": 4.1, "clock": 1.29, "cycles": 5.25, "changes": 15, "seen": 24.3, "soonest": 24.1, "latest": 40.9, "pictures": 525, "a second": 119.4, "refreshes without": 2, "longest": 25.0}
+{"build": "main", "page": "selected", "touched": false, "round": 2, "worked": 4.15, "clock": 1.365, "cycles": 5.4, "changes": 19, "seen": 24.3, "soonest": 24.1, "latest": 41.0, "pictures": 526, "a second": 119.4, "refreshes without": 2, "longest": 25.0}
+{"build": "main", "page": "selected", "touched": false, "round": 3, "worked": 4.2, "clock": 1.37, "cycles": 5.5, "changes": 18, "seen": 24.3, "soonest": 24.0, "latest": 24.6, "pictures": 524, "a second": 119.9, "refreshes without": 0, "longest": 8.3}
+{"build": "this", "page": "selected", "touched": false, "round": 1, "worked": 9.5, "clock": 0.62, "cycles": 5.949999999999999, "changes": 15, "seen": 24.1, "soonest": 23.6, "latest": 24.3, "pictures": 534, "a second": 119.6, "refreshes without": 1, "longest": 16.7}
+{"build": "this", "page": "selected", "touched": false, "round": 2, "worked": 9.8, "clock": 0.61, "cycles": 6.0, "changes": 15, "seen": 24.2, "soonest": 23.7, "latest": 32.8, "pictures": 535, "a second": 119.6, "refreshes without": 1, "longest": 16.7}
+{"build": "this", "page": "selected", "touched": false, "round": 3, "worked": 10.1, "clock": 0.61, "cycles": 6.2, "changes": 13, "seen": 24.2, "soonest": 23.7, "latest": 32.3, "pictures": 535, "a second": 119.6, "refreshes without": 1, "longest": 16.7}
+{"build": "main", "page": "selected", "touched": true, "round": 1, "worked": 4.0, "clock": 1.29, "cycles": 5.5, "changes": 20, "seen": 24.4, "soonest": 24.1, "latest": 41.1, "pictures": 527, "a second": 119.4, "refreshes without": 2, "longest": 25.0}
+{"build": "main", "page": "selected", "touched": true, "round": 2, "worked": 3.9, "clock": 1.4, "cycles": 5.699999999999999, "changes": 18, "seen": 32.7, "soonest": 32.5, "latest": 32.9, "pictures": 524, "a second": 119.9, "refreshes without": 0, "longest": 8.7}
+{"build": "main", "page": "selected", "touched": true, "round": 3, "worked": 5.0, "clock": 1.29, "cycles": 5.7, "changes": 17, "seen": 24.3, "soonest": 24.2, "latest": 41.1, "pictures": 524, "a second": 119.4, "refreshes without": 2, "longest": 25.0}
+{"build": "this", "page": "selected", "touched": true, "round": 1, "worked": 9.7, "clock": 0.61, "cycles": 6.25, "changes": 17, "seen": 24.1, "soonest": 23.5, "latest": 32.4, "pictures": 535, "a second": 119.6, "refreshes without": 1, "longest": 16.7}
+{"build": "this", "page": "selected", "touched": true, "round": 2, "worked": 9.15, "clock": 0.61, "cycles": 5.85, "changes": 16, "seen": 23.9, "soonest": 23.5, "latest": 32.4, "pictures": 534, "a second": 119.6, "refreshes without": 1, "longest": 16.7}
+{"build": "this", "page": "selected", "touched": true, "round": 3, "worked": 9.5, "clock": 0.61, "cycles": 6.0, "changes": 19, "seen": 24.0, "soonest": 15.7, "latest": 32.3, "pictures": 535, "a second": 119.4, "refreshes without": 2, "longest": 16.7}
+{"build": "main", "page": "rows", "touched": false, "round": 1, "pictures": 794, "a second": 113.3, "refreshes without": 46, "longest": 83.5}
+{"build": "main", "page": "rows", "touched": false, "round": 2, "pictures": 792, "a second": 112.7, "refreshes without": 50, "longest": 91.8}
+{"build": "main", "page": "rows", "touched": false, "round": 3, "pictures": 796, "a second": 113.3, "refreshes without": 46, "longest": 83.4}
+{"build": "this", "page": "rows", "touched": false, "round": 1, "pictures": 810, "a second": 116.4, "refreshes without": 24, "longest": 41.7}
+{"build": "this", "page": "rows", "touched": false, "round": 2, "pictures": 810, "a second": 115.8, "refreshes without": 28, "longest": 50.1}
+{"build": "this", "page": "rows", "touched": false, "round": 3, "pictures": 813, "a second": 116.0, "refreshes without": 27, "longest": 50.1}
+{"build": "main", "page": "late-20", "touched": false, "round": 1, "pictures": 480, "a second": 119.9, "refreshes without": 0, "longest": 8.3}
+{"build": "main", "page": "late-20", "touched": false, "round": 2, "pictures": 480, "a second": 119.9, "refreshes without": 0, "longest": 8.3}
+{"build": "main", "page": "late-20", "touched": false, "round": 3, "pictures": 480, "a second": 119.9, "refreshes without": 0, "longest": 8.3}
+{"build": "this", "page": "late-20", "touched": false, "round": 1, "pictures": 480, "a second": 119.9, "refreshes without": 0, "longest": 8.3}
+{"build": "this", "page": "late-20", "touched": false, "round": 2, "pictures": 480, "a second": 119.8, "refreshes without": 0, "longest": 8.3}
+{"build": "this", "page": "late-20", "touched": false, "round": 3, "pictures": 480, "a second": 119.9, "refreshes without": 0, "longest": 8.3}
+{"build": "main", "page": "late-40", "touched": false, "round": 1, "pictures": 479, "a second": 119.9, "refreshes without": 0, "longest": 8.3}
+{"build": "main", "page": "late-40", "touched": false, "round": 2, "pictures": 479, "a second": 119.9, "refreshes without": 0, "longest": 8.3}
+{"build": "main", "page": "late-40", "touched": false, "round": 3, "pictures": 480, "a second": 119.9, "refreshes without": 0, "longest": 8.3}
+{"build": "this", "page": "late-40", "touched": false, "round": 1, "pictures": 480, "a second": 119.9, "refreshes without": 0, "longest": 8.3}
+{"build": "this", "page": "late-40", "touched": false, "round": 2, "pictures": 480, "a second": 119.9, "refreshes without": 0, "longest": 8.3}
+{"build": "this", "page": "late-40", "touched": false, "round": 3, "pictures": 479, "a second": 119.9, "refreshes without": 0, "longest": 8.3}
+{"build": "main", "page": "late-in-a-row", "touched": false, "round": 1, "pictures": 480, "a second": 119.9, "refreshes without": 0, "longest": 8.3}
+{"build": "main", "page": "late-in-a-row", "touched": false, "round": 2, "pictures": 479, "a second": 119.9, "refreshes without": 0, "longest": 8.3}
+{"build": "main", "page": "late-in-a-row", "touched": false, "round": 3, "pictures": 479, "a second": 119.9, "refreshes without": 0, "longest": 8.3}
+{"build": "this", "page": "late-in-a-row", "touched": false, "round": 1, "pictures": 480, "a second": 119.9, "refreshes without": 0, "longest": 8.3}
+{"build": "this", "page": "late-in-a-row", "touched": false, "round": 2, "pictures": 480, "a second": 119.9, "refreshes without": 0, "longest": 8.3}
+{"build": "this", "page": "late-in-a-row", "touched": false, "round": 3, "pictures": 480, "a second": 119.9, "refreshes without": 0, "longest": 8.3}

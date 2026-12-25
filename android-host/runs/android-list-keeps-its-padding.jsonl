@@ -1,0 +1,6 @@
+{"build": "main", "room": "below", "offset": 640.0, "end": 940.0}
+{"build": "main", "room": "beside", "offset": 480.0, "end": 780.0}
+{"build": "main", "room": "an empty box", "offset": 640.0, "end": 940.0}
+{"build": "this", "room": "below", "offset": 940.0, "end": 940.0}
+{"build": "this", "room": "beside", "offset": 780.0, "end": 780.0}
+{"build": "this", "room": "an empty box", "offset": 940.0, "end": 940.0}

@@ -24,3 +24,4 @@ Checks and timings behind my pull requests to [onejs/one](https://github.com/one
 | [#1631](https://github.com/onejs/one/pull/1631): an `<img>` whose `src` changes, filmed with `main` and with the change | [images](images/README.md) |
 | [#1613](https://github.com/onejs/one/pull/1613) to [#1622](https://github.com/onejs/one/pull/1622): ten speed changes, each measured alone beside `main` and the browser | [speed](speed/README.md) |
 | What One's iOS host does of its own: frosted glass, rows with native controls, and borders | [ios](ios/README.md) |
+| One's Android host: pages that change, what each frame costs and what the phone shows, on One 3.24.0 | [android-host](android-host/README.md) |

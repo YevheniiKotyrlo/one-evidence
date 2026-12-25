@@ -1,0 +1,107 @@
+.painted {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+}
+
+.painted-scroller {
+  height: 560px;
+  overflow-y: auto;
+}
+
+.painted-room {
+  height: 400px;
+}
+
+.painted-pair {
+  width: 100px;
+}
+
+.painted-box {
+  box-sizing: border-box;
+  width: 48px;
+  height: 40px;
+  margin: 0;
+}
+
+.painted-boxes {
+  display: flex;
+  gap: 4px;
+}
+
+.painted-inside {
+  width: 48px;
+  height: 40px;
+  background-color: #663399;
+}
+
+.painted-name {
+  height: 11px;
+  margin: 0;
+  color: #111827;
+  overflow: hidden;
+  font-size: 8px;
+}
+
+.painted-title {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 900;
+}
+
+.painted-field {
+  padding: 0;
+  border: 0;
+}
+
+.painted-list {
+  height: 600px;
+  overflow: hidden;
+}
+
+.painted-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-sizing: border-box;
+  height: 48px;
+}
+
+.painted-text {
+  margin: 0;
+  font-size: 16px;
+}
+
+.painted-button {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  background-color: #dbeafe;
+}
+
+.painted-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.painted-avatar {
+  width: 40px;
+  height: 40px;
+  clip-path: circle(50%);
+}
+
+.painted-screen {
+  height: 640px;
+  overflow: hidden;
+  background-color: #dbeafe;
+  mask-image: linear-gradient(transparent, black 25%, black 75%, transparent);
+}

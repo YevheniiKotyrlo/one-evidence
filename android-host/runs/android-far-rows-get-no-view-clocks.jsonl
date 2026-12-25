@@ -1,0 +1,6 @@
+{"build": "this", "page": "selected", "round": 1, "main thread ran (ms)": 850, "mean clock (GHz)": 0.69, "cycles (million)": 585}
+{"build": "this", "page": "selected", "round": 2, "main thread ran (ms)": 870, "mean clock (GHz)": 0.64, "cycles (million)": 556}
+{"build": "this", "page": "selected", "round": 3, "main thread ran (ms)": 877, "mean clock (GHz)": 0.64, "cycles (million)": 565}
+{"build": "main", "page": "selected", "round": 1, "main thread ran (ms)": 450, "mean clock (GHz)": 1.36, "cycles (million)": 613}
+{"build": "main", "page": "selected", "round": 2, "main thread ran (ms)": 455, "mean clock (GHz)": 1.39, "cycles (million)": 631}
+{"build": "main", "page": "selected", "round": 3, "main thread ran (ms)": 455, "mean clock (GHz)": 1.38, "cycles (million)": 628}

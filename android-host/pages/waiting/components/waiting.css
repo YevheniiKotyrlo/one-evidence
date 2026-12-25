@@ -1,0 +1,31 @@
+.form {
+  height: 600px;
+  overflow-y: auto;
+}
+
+.answer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-sizing: border-box;
+  height: 56px;
+  padding: 0 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.answer-text {
+  flex: 1;
+  min-width: 0;
+  height: 36px;
+  margin: 0;
+  padding: 0 8px;
+  border: 1px solid #d4d4d8;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.answer-share {
+  width: 120px;
+  height: 36px;
+  margin: 0;
+}
