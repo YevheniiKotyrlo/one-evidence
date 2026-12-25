@@ -26,4 +26,6 @@ In a browser, `one build` and `one serve --port 8843`, then `http://localhost:88
 
 ## The films
 
-[`films`](films) holds what an iPhone 12 Pro Max (iOS 27.2.1) and an iPad Pro 12.9-inch (iPadOS 27.2.1) sent of their screens, each frame in its order, played at 30 frames a second for the iPhone and 10 for the iPad. `main` is One 3.22.0 and `this` that release with [this change](https://github.com/onejs/one/compare/main...YevheniiKotyrlo:one:fix/images-wait-for-the-next-picture) alone. [`swaps.py`](swaps.py) counted the frames whose box is empty in the frames themselves, before they became films.
+[`films`](films) holds what an iPhone 12 Pro Max (iOS 27.2.1) and an iPad Pro 12.9-inch (iPadOS 27.2.1) sent of their screens, each frame in its order, played at 30 frames a second for the iPhone and 10 for the iPad. `main` is One 3.22.0 and `this` that release with [#1631](https://github.com/onejs/one/pull/1631) alone. [`swaps.py`](swaps.py) counted the frames whose box is empty in the frames themselves, before they became films.
+
+[`pictures`](pictures) holds ten frames of the iPhone's films around one change, and three seconds of both films side by side, `main` on the left.
