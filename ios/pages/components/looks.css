@@ -1,0 +1,61 @@
+.looks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.look {
+  box-sizing: content-box;
+  width: 88px;
+  padding: 4px 8px;
+  border: 1px solid #888888;
+  border-radius: 6px;
+  font-size: 16px;
+  color: #111111;
+  background-color: #ffffff;
+}
+
+.look-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 56px;
+}
+
+.look-slider {
+  width: 80px;
+}
+
+.look-pair {
+  width: 160px;
+}
+
+.look-boxes {
+  display: flex;
+  gap: 12px;
+}
+
+.look-box {
+  box-sizing: border-box;
+  width: 72px;
+  height: 44px;
+}
+
+.look-inside {
+  width: 72px;
+  height: 44px;
+  background-color: #34d399;
+}
+
+.look-name {
+  color: #111827;
+  margin: 0;
+  font-size: 10px;
+}
+
+.look-picture {
+  display: block;
+  width: 320px;
+  height: 208px;
+  object-fit: cover;
+}

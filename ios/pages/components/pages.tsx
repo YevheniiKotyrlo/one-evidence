@@ -1,0 +1,286 @@
+import './three.css'
+import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { pages as everyday, type Page } from './everyday'
+import { pages as looks } from './looks'
+import { drawing } from './pictures'
+import { report } from './platform'
+
+export type { Page, View } from './everyday'
+
+export const range = (length: number) => Array.from({ length }, (_, at) => at)
+const odd = (step: number) => step % 2 === 1
+const people = range(400).map((id) => ({ id, name: `Person ${(id * 7919) % 400}`, detail: `Room ${100 + id}` }))
+// up to `most` and down again, `by` a step
+const swing = (step: number, by: number, most: number) => most - Math.abs(most - ((step * by) % (2 * most)))
+
+/** Says that a page has made its last change, two frames after it. */
+function useStands(page: string, stands: boolean) {
+  useEffect(() => {
+    if (!stands) return
+    let frame = requestAnimationFrame(() => {
+      frame = requestAnimationFrame(() => void report({ stands: page }))
+    })
+    return () => cancelAnimationFrame(frame)
+  }, [page, stands])
+}
+
+function useScroll(offset: number) {
+  const list = useRef<HTMLDivElement>(null)
+  useLayoutEffect(() => void list.current?.scrollTo(0, offset), [offset])
+  return list
+}
+
+const Lines = ({ id }: { readonly id: number }) => (
+  <div className="lines">
+    <p className="name">{people[id]?.name}</p>
+    <p className="detail">{people[id]?.detail}</p>
+  </div>
+)
+
+// --- glass
+
+const sixty = range(60).map((id) => (
+  <div className="row" key={id}>
+    <div className="avatar" />
+    <Lines id={id} />
+  </div>
+))
+
+/** A list below a header and a tab bar of glass, scrolled as far as it says. */
+function Below({ offset }: { readonly offset: number }) {
+  const list = useScroll(offset)
+  return (
+    <div className="ground">
+      <div className="list" ref={list}>
+        {sixty}
+      </div>
+      <div className="header" />
+      <div className="tab-bar" />
+    </div>
+  )
+}
+
+const OFFSET = 37 * 12
+
+/** A list that takes 37 frames to its place below two bars, and stands there. */
+function Scrolled() {
+  const [step, setStep] = useState(0)
+  useEffect(() => {
+    if (step === 37) return
+    const frame = requestAnimationFrame(() => setStep(step + 1))
+    return () => cancelAnimationFrame(frame)
+  }, [step])
+  useStands('glass-scrolled', step === 37)
+  return <Below offset={step * 12} />
+}
+
+const filters = [
+  'blur(1px)',
+  'blur(2px)',
+  'blur(4px)',
+  'blur(8px)',
+  'blur(16px)',
+  'blur(40px)',
+  'brightness(1.5)',
+  'grayscale(1)',
+  'invert(1)',
+  'hue-rotate(90deg)',
+  'saturate(180%) blur(20px)',
+  'blur(12px) contrast(0.6)',
+] as const
+
+/** False as a page is made and true once the app has had the time to make what draws its glass on the GPU. */
+function useChanged() {
+  const [changed, setChanged] = useState(false)
+  useEffect(() => {
+    const timer = setTimeout(() => setChanged(true), 1500)
+    return () => clearTimeout(timer)
+  }, [])
+  return changed
+}
+
+/** Glass of twelve kinds over stripes and words that change once, the last ones past the edge of what they stand in. */
+function Kinds() {
+  const changed = useChanged()
+  useStands('glass-kinds', changed)
+  return (
+    <div className="under">
+      <div className="stripes" />
+      {range(12).map((at) => (
+        <p className="said-under" key={at} style={{ top: 24 + at * 44, left: (at % 3) * 40 }}>{`${changed ? 'Words under glass' : 'Glass over words'} ${at + 1}`}</p>
+      ))}
+      {filters.map((backdropFilter, at) => (
+        <div className="glass" key={backdropFilter} style={{ top: 12 + Math.floor(at / 3) * 142, left: 8 + (at % 3) * 122, backdropFilter, backgroundColor: at % 2 ? 'transparent' : 'rgba(255, 255, 255, 0.3)' }} />
+      ))}
+    </div>
+  )
+}
+
+/** Glass over a picture, a box, a text and a box that moves, each of which changes once below it, and none of which changes the glass. */
+function After() {
+  const changed = useChanged()
+  useStands('glass-after', changed)
+  return (
+    <div className="under">
+      <img alt="" className="picture-under" src={drawing(changed ? 7 : 2)} />
+      <div className={changed ? 'box-under box-under-on' : 'box-under'} />
+      <div className="moved-under" style={{ transform: `translateX(${changed ? 60 : 0}px)` }} />
+      <p className="said-under" style={{ top: 370, left: 0 }}>
+        {changed ? 'Words that came after' : 'Words from before'}
+      </p>
+      {[20, 150, 270, 360].map((top) => (
+        <div className="glass" key={top} style={{ top, left: 28, backdropFilter: 'blur(10px)', backgroundColor: 'rgba(255, 255, 255, 0.2)' }} />
+      ))}
+    </div>
+  )
+}
+
+// --- rows with a control the system draws
+
+const checks = (count: number) =>
+  range(count).map((id) => (
+    <div className="row" key={id}>
+      <div className="avatar" />
+      <Lines id={id} />
+      <input aria-label={`Check ${id + 1}`} defaultChecked={odd(id)} type="checkbox" />
+    </div>
+  ))
+const texts = (count: number) =>
+  range(count).map((id) => (
+    <div className="row" key={id}>
+      <div className="avatar" />
+      <Lines id={id} />
+      <input aria-label={`Text ${id + 1}`} className="typed-in" defaultValue={`Text ${id + 1}`} type="text" />
+    </div>
+  ))
+const uncontrolled = (count: number) =>
+  range(count).map((id) => (
+    <div className="row" key={id}>
+      <div className="avatar" />
+      <Lines id={id} />
+    </div>
+  ))
+const allChecks = checks(400)
+
+function ScrolledRows({ offset, rows }: { readonly offset: number; readonly rows: ReactNode }) {
+  const list = useScroll(offset)
+  return (
+    <div className="list" ref={list}>
+      {rows}
+    </div>
+  )
+}
+
+const keptRows = 48
+/**
+ * Rows with a switch, a field, a slider and a choice each. `Far` leaves the field and scrolls to the end, `Near` scrolls
+ * back, and `Last` puts somebody into the last row's field, which tells what it hears.
+ */
+function Kept() {
+  const list = useRef<HTMLDivElement>(null)
+  const [first, last] = [useRef<HTMLInputElement>(null), useRef<HTMLInputElement>(null)]
+  const ends = new Map([
+    [0, first],
+    [keptRows - 1, last],
+  ])
+  const go = (offset: number) => () => {
+    for (const field of ends.values()) field.current?.blur()
+    list.current?.scrollTo(0, offset)
+    void report({ went: offset })
+  }
+  return (
+    <div>
+      <div className="line">
+        <button className="drawn" onClick={go(keptRows * 64)}>
+          Far
+        </button>
+        <button className="drawn" onClick={go(0)}>
+          Near
+        </button>
+        <button className="drawn" onClick={() => last.current?.focus()}>
+          Last
+        </button>
+      </div>
+      <div className="list" ref={list}>
+        {range(keptRows).map((id) => (
+          <div className="control-row" key={id}>
+            <input aria-label={`Check ${id + 1}`} type="checkbox" />
+            <input aria-label={`Text ${id + 1}`} className="typed-in" defaultValue="" onChange={({ target }) => void report({ typed: target.value, at: id + 1 })} ref={ends.get(id)} type="text" />
+            <input aria-label={`Share ${id + 1}`} className="share" defaultValue={(id * 10) % 100} max={100} min={0} type="range" />
+            <select aria-label={`Choice ${id + 1}`} defaultValue={odd(id) ? 'b' : 'a'}>
+              <option value="a">First</option>
+              <option value="b">Other</option>
+            </select>
+          </div>
+        ))}
+      </div>
+    </div>
+  )
+}
+
+// --- borders whose sides are bare or of two colors
+
+const bordered = range(120).map((id) => (
+  <div className="bordered-row" key={id}>
+    <div className="avatar" />
+    <Lines id={id} />
+  </div>
+))
+
+const sides: readonly CSSProperties[] = [
+  { borderBottom: '1px solid #111827', borderRadius: 12 },
+  { borderBottom: '4px solid #111827', borderRadius: 12 },
+  { borderTop: '2px solid #ef4444', borderRadius: 12 },
+  { borderLeft: '5px solid #3b82f6', borderRadius: 16 },
+  { borderRight: '5px solid rgba(17, 24, 39, 0.4)', borderRadius: 16 },
+  { borderStyle: 'solid', borderColor: '#ef4444 #10b981', borderWidth: 4, borderRadius: 14 },
+  { borderStyle: 'solid', borderColor: '#10b981 #ef4444', borderWidth: 4, borderRadius: 14 },
+  { borderStyle: 'solid', borderColor: '#ef4444 #f59e0b #10b981 #3b82f6', borderWidth: '1px 3px 6px 9px', borderRadius: 14 },
+  { borderBottom: '3px solid #7c3aed', borderRadius: '30px / 14px' },
+  { borderBottom: '3px solid #7c3aed', borderRadius: '4px 10px 18px 22px' },
+  { borderBottom: '3px solid #7c3aed', borderRadius: 22 },
+]
+const boxSizes: readonly CSSProperties[] = [{}, { height: 45 }, { width: 71.5 }]
+
+/** Each border on boxes of three sizes, each box twice, and clips whose shape is a path, twice too. */
+function Sides() {
+  return (
+    <div className="side-boxes">
+      {sides.flatMap((side, at) => boxSizes.flatMap((size, of) => range(2).map((twin) => <div className="side-box" key={`${at} ${of} ${twin}`} style={{ ...side, ...size }} />)))}
+      {['30px / 14px', '4px 10px 18px 22px'].flatMap((borderRadius) =>
+        range(2).map((twin) => (
+          <div className="side-box" key={`${borderRadius} ${twin}`} style={{ borderRadius, overflow: 'hidden' }}>
+            <img alt="" src={drawing(3)} style={{ display: 'block', width: 72, height: 44 }} />
+          </div>
+        )),
+      )}
+    </div>
+  )
+}
+
+export const pages: Readonly<Record<string, Page>> = {
+  ...everyday,
+  ...looks,
+  // two bars of glass over a list at rest, beside a number that changes in every frame
+  'glass-at-rest': {
+    kind: 'played',
+    View: ({ step }) => (
+      <>
+        <Below offset={OFFSET} />
+        <p className="counter apart">{step}</p>
+      </>
+    ),
+  },
+  'glass-kinds': { kind: 'looked at', View: Kinds },
+  'glass-scrolled': { kind: 'looked at', View: Scrolled },
+  'glass-after': { kind: 'looked at', View: After },
+  // 120 rows come and go
+  checks: { kind: 'changed', steps: 12, pause: 500, View: ({ step }) => <div className="list">{odd(step) && checks(120)}</div> },
+  texts: { kind: 'changed', steps: 12, pause: 500, View: ({ step }) => <div className="list">{odd(step) && texts(120)}</div> },
+  'no-controls': { kind: 'changed', steps: 12, pause: 500, View: ({ step }) => <div className="list">{odd(step) && uncontrolled(120)}</div> },
+  // 400 rows scrolled 12 px a frame
+  'checks-scrolled': { kind: 'played', View: ({ step }) => <ScrolledRows offset={swing(step, 12, 3240)} rows={allChecks} /> },
+  kept: { kind: 'looked at', View: Kept },
+  'bordered-rows': { kind: 'changed', steps: 12, pause: 500, View: ({ step }) => <div className="list">{odd(step) && bordered}</div> },
+  sides: { kind: 'looked at', View: Sides },
+}

@@ -1,0 +1,119 @@
+/* what the pages of the three iOS changes add to the everyday ones */
+.under {
+  position: relative;
+  height: 560px;
+  overflow: hidden;
+}
+
+.stripes {
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(45deg, #1d4ed8 0 14px, #fde68a 14px 28px, #ef4444 28px 42px, #ffffff 42px 56px);
+}
+
+.said-under {
+  position: absolute;
+  margin: 0;
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.glass {
+  position: absolute;
+  width: 104px;
+  height: 76px;
+  border-radius: 14px;
+}
+
+.picture-under {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 160px;
+  height: 100px;
+}
+
+.box-under {
+  position: absolute;
+  top: 130px;
+  left: 0;
+  width: 160px;
+  height: 100px;
+  background-color: #10b981;
+}
+
+.box-under-on {
+  background-color: #7c3aed;
+}
+
+.moved-under {
+  position: absolute;
+  top: 270px;
+  left: 0;
+  width: 60px;
+  height: 60px;
+  border-radius: 30px;
+  background-color: #ef4444;
+}
+
+.control-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-sizing: border-box;
+  height: 64px;
+  padding: 8px 0;
+}
+
+.control-row .name {
+  width: 84px;
+}
+
+.typed-in {
+  box-sizing: border-box;
+  width: 96px;
+  padding: 4px 8px;
+  border: 1px solid #888888;
+  border-radius: 6px;
+  font-size: 16px;
+  color: #111111;
+  background-color: #ffffff;
+  caret-color: transparent;
+}
+
+.share {
+  width: 72px;
+}
+
+.bordered-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-sizing: border-box;
+  height: 60px;
+  margin-bottom: 4px;
+  padding: 8px 12px;
+  border-bottom: 1px solid #111827;
+  border-radius: 12px;
+  background-color: #f3f4f6;
+}
+
+.side-boxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.side-box {
+  box-sizing: border-box;
+  width: 72px;
+  height: 44px;
+  background-color: #f3f4f6;
+}
+
+/* a text counts for a font's size around its lines, which would reach into a glass it stands against */
+.counter.apart {
+  margin-top: 48px;
+}
