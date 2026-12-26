@@ -63,9 +63,9 @@ xcrun devicectl device process launch --console --terminate-existing --device "<
 
 ## The runs
 
-- [`runs/app.log`](runs/app.log): the reproducer with One's command run from the source of `main` at 27c0c10 (3.26.3), and then from that of the pull request.
+- [`runs/app.log`](runs/app.log): the reproducer with One's command run from the source of `main` at 27c0c10 (3.26.3), and then from that of the pull request. The pull request's commit has the same files as the one the log names; only its message was wrapped again since.
 - [`runs/often.log`](runs/often.log): [`often.test.tsx`](often.test.tsx) counts what calls in each of 120 frames draw, and what a call inside an effect does, over One's renderer of each side. Copied into `source/packages/one-v3/test/react-runtime/` of a checkout, it runs with `NODE_ENV=production bun test ./test/react-runtime/often.test.tsx` in `source/packages/one-v3`.
-- [`runs/sizes.log`](runs/sizes.log): One's renderer for a page in the browser, minified by `bun build`, on 3.26.3, and the script of a new Android app without `react-dom`, on 3.24.0, with the change and without.
+- [`runs/sizes.log`](runs/sizes.log): One's renderer for a page in the browser, minified by `bun build`, on 3.26.3, and the script of a new Android app without `react-dom`, on 3.24.0, with an earlier state of the change and without.
 - [`runs/phones.jsonl`](runs/phones.jsonl): each round of both pages, with its `device` and `build`. `main` is One 3.24.0 there, and the change stands on it.
 
 [`pictures`](pictures) holds the form before a tap on Save and after it.
