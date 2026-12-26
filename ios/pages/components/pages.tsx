@@ -39,20 +39,23 @@ const Lines = ({ id }: { readonly id: number }) => (
 
 // --- glass
 
-const sixty = range(60).map((id) => (
-  <div className="row" key={id}>
-    <div className="avatar" />
-    <Lines id={id} />
-  </div>
-))
+const plain = (count: number) =>
+  range(count).map((id) => (
+    <div className="row" key={id}>
+      <div className="avatar" />
+      <Lines id={id} />
+    </div>
+  ))
+const sixty = plain(60)
+const everyone = plain(400)
 
 /** A list below a header and a tab bar of glass, scrolled as far as it says. */
-function Below({ offset }: { readonly offset: number }) {
+function Below({ offset, rows = sixty }: { readonly offset: number; readonly rows?: ReactNode }) {
   const list = useScroll(offset)
   return (
     <div className="ground">
       <div className="list" ref={list}>
-        {sixty}
+        {rows}
       </div>
       <div className="header" />
       <div className="tab-bar" />
@@ -153,6 +156,14 @@ const texts = (count: number) =>
       <input aria-label={`Text ${id + 1}`} className="typed-in" defaultValue={`Text ${id + 1}`} type="text" />
     </div>
   ))
+const pushes = (count: number) =>
+  range(count).map((id) => (
+    <div className="row" key={id}>
+      <div className="avatar" />
+      <Lines id={id} />
+      <button type="button">Add</button>
+    </div>
+  ))
 const uncontrolled = (count: number) =>
   range(count).map((id) => (
     <div className="row" key={id}>
@@ -171,7 +182,32 @@ function ScrolledRows({ offset, rows }: { readonly offset: number; readonly rows
   )
 }
 
+const nothing = () => {}
+/** Rows whose switch, field and button all change with `on`. */
+const turned = (count: number, on: boolean) =>
+  range(count).map((id) => (
+    <div className="control-row" key={id}>
+      <input aria-label={`Check ${id + 1}`} checked={on !== odd(id)} onChange={nothing} type="checkbox" />
+      <input aria-label={`Text ${id + 1}`} className="typed-in" onChange={nothing} type="text" value={`${on ? 'After' : 'Before'} ${id + 1}`} />
+      <button disabled={on === odd(id)} type="button">
+        Add
+      </button>
+    </div>
+  ))
+
 const keptRows = 48
+/** Rows that scroll out of sight, change there and come back. */
+function ChangedAway() {
+  const [step, setStep] = useState(0)
+  useEffect(() => {
+    if (step === 3) return
+    const timer = setTimeout(() => setStep(step + 1), 700)
+    return () => clearTimeout(timer)
+  }, [step])
+  useStands('changed-away', step === 3)
+  return <ScrolledRows offset={step === 1 || step === 2 ? keptRows * 64 : 0} rows={turned(keptRows, step >= 2)} />
+}
+
 /**
  * Rows with a switch, a field, a slider and a choice each. `Far` leaves the field and scrolls to the end, `Near` scrolls
  * back, and `Last` puts somebody into the last row's field, which tells what it hears.
@@ -214,6 +250,30 @@ function Kept() {
           </div>
         ))}
       </div>
+    </div>
+  )
+}
+
+/** Three rows with a field, forty with none and three with one again. Each field says that somebody came into it. */
+const Tabbed = () => {
+  const [typed, setTyped] = useState(false)
+  return (
+    <div className="list">
+      {range(46).map((id) => (
+        <div className="control-row" key={id}>
+          <p className="name">{people[id]?.name}</p>
+          {(id < 3 || id > 42) && (
+            <input
+              aria-label={`Text ${id + 1}`}
+              className="typed-in"
+              disabled={typed && id === 43}
+              onFocus={() => void report({ focused: id + 1 })}
+              onInput={() => setTyped(true)}
+              type="text"
+            />
+          )}
+        </div>
+      ))}
     </div>
   )
 }
@@ -261,6 +321,8 @@ function Sides() {
 export const pages: Readonly<Record<string, Page>> = {
   ...everyday,
   ...looks,
+  // the everyday `buttons`, whose name a list of the system's takes below
+  'buttons-still': everyday.buttons,
   // two bars of glass over a list at rest, beside a number that changes in every frame
   'glass-at-rest': {
     kind: 'played',
@@ -271,16 +333,37 @@ export const pages: Readonly<Record<string, Page>> = {
       </>
     ),
   },
+  // a dialog's backdrop over 400 rows at rest, whose own number changes in every frame
+  'dialog-at-rest': {
+    kind: 'played',
+    View: ({ step }) => (
+      <div className="ground">
+        <div className="list">{everyone}</div>
+        <div className="backdrop">
+          <div className="dialog">
+            <p className="counter">{step}</p>
+          </div>
+        </div>
+      </div>
+    ),
+  },
+  // 400 rows scrolled 48 px a frame below two bars
+  'long-below-bars': { kind: 'played', View: ({ step }) => <Below offset={swing(step, 48, 22000)} rows={everyone} /> },
   'glass-kinds': { kind: 'looked at', View: Kinds },
   'glass-scrolled': { kind: 'looked at', View: Scrolled },
   'glass-after': { kind: 'looked at', View: After },
   // 120 rows come and go
   checks: { kind: 'changed', steps: 12, pause: 500, View: ({ step }) => <div className="list">{odd(step) && checks(120)}</div> },
   texts: { kind: 'changed', steps: 12, pause: 500, View: ({ step }) => <div className="list">{odd(step) && texts(120)}</div> },
+  buttons: { kind: 'changed', steps: 12, pause: 500, View: ({ step }) => <div className="list">{odd(step) && pushes(120)}</div> },
   'no-controls': { kind: 'changed', steps: 12, pause: 500, View: ({ step }) => <div className="list">{odd(step) && uncontrolled(120)}</div> },
   // 400 rows scrolled 12 px a frame
   'checks-scrolled': { kind: 'played', View: ({ step }) => <ScrolledRows offset={swing(step, 12, 3240)} rows={allChecks} /> },
+  // 400 rows whose controls all change, most of them out of sight
+  'form-changed': { kind: 'changed', steps: 12, pause: 500, View: ({ step }) => <div className="list">{turned(400, odd(step))}</div> },
+  'changed-away': { kind: 'looked at', View: ChangedAway },
   kept: { kind: 'looked at', View: Kept },
+  tabbed: { kind: 'looked at', View: Tabbed },
   'bordered-rows': { kind: 'changed', steps: 12, pause: 500, View: ({ step }) => <div className="list">{odd(step) && bordered}</div> },
   sides: { kind: 'looked at', View: Sides },
 }

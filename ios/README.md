@@ -4,7 +4,7 @@
 
 ## Running them
 
-With One 3.23.0, from an empty folder:
+With One 3.26.0, from an empty folder:
 
 ```sh
 git clone --depth 1 https://github.com/YevheniiKotyrlo/one-evidence
@@ -31,19 +31,26 @@ Each page logs a line of JSON as it ends, and the lines stand on the screen once
 | --- | --- |
 | `header`, `bars`, `backdrop` | a list scrolls 12 px in each animation frame below a header of glass, a header and a tab bar, or a dialog's backdrop over the whole page |
 | `glass-at-rest` | a header and a tab bar of glass over a list at rest, beside a number that changes in every frame |
+| `dialog-at-rest` | a dialog's backdrop over 400 rows at rest, whose own number changes in every frame |
+| `long-below-bars` | 400 rows scroll 48 px in each animation frame below a header and a tab bar |
 | `glass-kinds`, `glass-scrolled`, `glass-after` | glass of twelve filters, glass over a list that has just stopped, and glass over boxes that changed once; they stand still to be photographed |
-| `checks`, `texts`, `no-controls` | 120 rows with a checkbox, a text field or no control come and go |
+| `checks`, `texts`, `buttons`, `no-controls` | 120 rows with a checkbox, a text field, a button or no control come and go |
 | `checks-scrolled` | 400 rows with a checkbox scroll 12 px in each animation frame |
+| `form-changed` | the checkbox, the text field and the button in each of 400 rows change at once |
+| `changed-away` | the controls of 48 rows change while the rows are scrolled away, to be photographed once they are back |
 | `kept` | 48 rows with a checkbox, a text field, a slider and a `select` each, and buttons that scroll far away, back, and focus the last field |
+| `tabbed` | 46 rows with a text field in the first three and the last three, to press Tab through; typing in any of them disables the 44th |
 | `bordered-rows` | 120 rows with rounded corners and a border at the bottom alone come and go |
 | `sides` | borders whose sides differ, on boxes of three sizes, to be photographed |
 
 ## The runs
 
-[`runs`](runs) holds a line for each page of each round, with its `device`, its `build` and its `round`. The builds are for release and ran in turns, every other round in reverse, after one round that is not kept. `main` is 7ac10d6, One 3.23.0, and `this` is the pull request alone. `safari` is One's web build. One 3.23.0 links its GPU host into an app only where its code asks for the GPU, so the app of #1616 was built from these pages with `mixBlendMode` named in one of them; the pull request itself links the host for the `backdrop-filter`.
+[`runs`](runs) holds a line for each page of each round, with its `device`, its `build` and its `round`. The builds are for release and ran in turns, every other round in reverse, after one round that is not kept. `main` is 7ac10d6 (One 3.23.0) for #1638, 7bd0a5c (One 3.24.0) for the glass and 7af61b8 (One 3.26.0) for the rows, and `this` is the pull request alone. `safari` is One's web build.
 
 | pull request | runs |
 | --- | --- |
+| perf(ios): draw frosted glass only once it changes | [ios-glass-is-drawn-once-it-changes.jsonl](runs/ios-glass-is-drawn-once-it-changes.jsonl) |
+| perf(ios): take a row with a native control off the screen | [ios-rows-with-native-controls-leave-the-screen.jsonl](runs/ios-rows-with-native-controls-leave-the-screen.jsonl) |
 | [#1638](https://github.com/onejs/one/pull/1638) perf(ios): share a border's pictures among boxes alike | [ios-border-sides-share-their-picture.jsonl](runs/ios-border-sides-share-their-picture.jsonl) |
 
 [`pictures`](pictures) are charts of those runs, and pages photographed on the iPhone with `main` on the left.
