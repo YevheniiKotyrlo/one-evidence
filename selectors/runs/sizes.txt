@@ -1,0 +1,5 @@
+18 characters, [data-slot="icon"]: 220 bytes
+66 characters, [data-slot="tab-bar-link-icon"], [data-slot="tab: 372 bytes
+63 characters, main > section.card:not(.is-hidden) button[aria-: 516 bytes
+1022 characters, .a,.b,.c,.d,.e,.f,.g,.h,.i,.j,.k,.l,.m,.n,.o,.p,: 57456 bytes
+an animate() of translate and scale: 536 bytes
