@@ -4,7 +4,13 @@ What `querySelector()` and `animate()` cost in an app when they are given the sa
 
 ## On a phone
 
-[`index.tsx`](index.tsx) times 820 look-ups of three kinds in turns, after 4,000 to warm up: by an id, by a selector that is new each time and by the same selector. [`repro.mjs`](repro.mjs) builds it into a new One app, taps its button three times over on an attached Android phone and prints the times: `node repro.mjs`.
+[`index.tsx`](index.tsx) times 820 look-ups of three kinds in turns, after 4,000 to warm up: by an id, by a selector that is new each time and by the same selector. [`repro.mjs`](repro.mjs) builds it into a new One app, taps its button three times over on an attached Android phone and prints the times. It needs `adb` and [what One needs for Android](https://github.com/onejs/one/blob/main/source/packages/one-v3/docs/guides-android-native.md#install-the-android-tools).
+
+```sh
+curl -fsSL https://onestack.dev/install.sh | sh   # the runs here had 3.26.2
+git clone --depth 1 https://github.com/YevheniiKotyrlo/one-evidence
+node one-evidence/selectors/repro.mjs
+```
 
 - [One 3.26.2 as released](runs/galaxy-s23-3.26.2.txt), on a Galaxy S23
 - [the same with the change's runtime](runs/galaxy-s23-change.txt)
@@ -12,7 +18,6 @@ What `querySelector()` and `animate()` cost in an app when they are given the sa
 To run it with the change, put a `one` in front of the installed one that hands `build` to a checkout:
 
 ```sh
-git clone --depth 1 https://github.com/YevheniiKotyrlo/one-evidence
 git clone --depth 1 --branch perf/keep-compiled-selectors https://github.com/YevheniiKotyrlo/one one-branch
 (cd one-branch/source && bun install --frozen-lockfile)
 mkdir bin
@@ -34,6 +39,8 @@ PATH="$PWD/bin:$PATH" node one-evidence/selectors/repro.mjs
 ```sh
 NODE_PATH=<a node_modules with the css-tree One uses> BUN_JSC_useJIT=0 bun cost.ts <main>/source <change>/source
 ```
+
+[`size.ts`](size.ts) says how many bytes the change keeps of a record: [what it printed](runs/sizes.txt).
 
 ## The records, byte for byte
 
