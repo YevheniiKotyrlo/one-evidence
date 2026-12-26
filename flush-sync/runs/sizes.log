@@ -1,0 +1,7 @@
+One's renderer for a page in the browser, One 3.26.3
+main: 68832 bytes, 24004 zipped
+the change: 69364 bytes, 24151 zipped
+
+The script of a new Android app without react-dom, One 3.24.0
+main: 2276046 bytes, 0 modules that name react-dom's internals
+the change: 2276181 bytes, 0 modules that name react-dom's internals
