@@ -17,7 +17,7 @@
     "seed": "1",
     "pages": 6000,
     "agreed": 5373,
-    "main": 2057,
+    "main": 2058,
     "this": 5202
   },
   {
@@ -33,5 +33,19 @@
     "agreed": 5111,
     "main": 2012,
     "this": 4915
+  },
+  {
+    "seed": "8-across",
+    "pages": 6000,
+    "agreed": 5415,
+    "main": 2079,
+    "this": 5262
+  },
+  {
+    "seed": "6-percents",
+    "pages": 6000,
+    "agreed": 5386,
+    "main": 1840,
+    "this": 4339
   }
 ]

@@ -17,7 +17,7 @@ node lines.mjs seed-1/trees.json >seed-1/trees.lines
 for browser in chromium webkit firefox; do node browse.mjs $browser seed-1/trees.json >seed-1/$browser.txt; done
 ```
 
-The seeds of the runs are `1 6000`, `2 6000`, `3 6000 more`, `4 6000 mixed` and `5 6000 mixed`. `unplaced.mjs` takes the trees of the last two that hold an absolute box, and leaves only the root positioned. A word of a page is a box as wide as the word and 10 px high, so no font has a part in the sizes.
+The seeds of the runs are `1 6000`, `2 6000`, `3 6000 more`, `4 6000 mixed`, `5 6000 mixed`, `6 6000 percents` and `8 6000 across`. `unplaced.mjs` takes the trees of seeds 4 and 5 that hold an absolute box, and leaves only the root positioned. A word of a page is a box as wide as the word and 10 px high, so no font has a part in the sizes.
 
 `lay.inc` lays the same pages out with One's core. In `source/packages/peach-engine/core-abi/closure/host.cpp` it takes the place of `contract()` and all below it. Build that as the contract is built, with `bun core-abi/closure/build.ts native abi`, then:
 
@@ -54,4 +54,4 @@ Then `one build --target android` or `--target ios`. Install the app and open `o
 
 [`widths.jsonl`](runs/widths.jsonl) holds a line for each page of each round, with its `device`, its `play`, its `round`, its `build` and the `commit` that was made of. The builds are for release and ran in turns, after one round of each play that is not kept. `main` is One 3.24.0. `this` is the pull request alone, as it stood at that play, which each `commit` names, before it became one commit. `chrome` and `safari` are One's web build on the same phone.
 
-[`random.json`](runs/random.json) holds, for each seed, the pages, those the three browsers agree on, and those of them One's core lays out the same with `main` and with the pull request.
+[`random.json`](runs/random.json) holds, for each seed, the pages, those the three browsers agree on, and those of them One's core lays out the same with `main`, One 3.26.0, and with the pull request.

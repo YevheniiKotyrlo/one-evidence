@@ -1,8 +1,10 @@
-// Makes random flex trees, the same for the same seed. Usage: node trees.mjs <seed> <count> [more|mixed] > trees.json
-// `more` justifies some containers, gives some boxes limits on their height and some absolute ones a single inset. `mixed`
-// puts blocks and grids among the flex boxes.
+// Makes random flex trees, the same for the same seed. Usage: node trees.mjs <seed> <count> [more|across|percents|mixed] > trees.json
+// `more` justifies some containers, gives some boxes limits on their height and some absolute ones a single inset. `across` gives
+// boxes limits in percent on their width, `percents` on both axes, and either gives some containers a height. `mixed` puts blocks and grids among the flex boxes.
 const [seed, count] = process.argv.slice(2, 4).map(Number)
 const more = process.argv[4] === 'more'
+const percents = process.argv[4] === 'percents'
+const across = percents || process.argv[4] === 'across'
 const mixed = process.argv[4] === 'mixed'
 let state = seed >>> 0
 const random = () => {
@@ -37,6 +39,10 @@ const item = (parent) => {
   }
   if (more && chance(0.12)) style.minHeight = pick([15, 40, 'min-content'])
   if (more && chance(0.08)) style.maxHeight = pick([15, 40, 'max-content'])
+  if (across && chance(0.3)) style.minWidth = pick(['25%', '50%'])
+  if (across && chance(0.2)) style.maxWidth = pick(['30%', '60%'])
+  if (percents && chance(0.3)) style.minHeight = pick(['25%', '50%'])
+  if (percents && chance(0.2)) style.maxHeight = pick(['30%', '60%'])
   return style
 }
 const block = () => ({ display: 'block', ...(chance(0.3) && { position: 'relative' }) })
@@ -54,6 +60,7 @@ const container = (parent) => {
   if (chance(0.35)) style.gap = pick([4, 10])
   if (chance(0.4)) style.alignItems = pick(['flex-start', 'center', 'flex-end'])
   if (chance(0.2)) style.position = 'relative'
+  if (across && chance(0.4)) style.height = pick([60, 120])
   if (more && chance(0.3)) style.justifyContent = pick(['center', 'flex-end', 'space-between', 'space-around'])
   return style
 }

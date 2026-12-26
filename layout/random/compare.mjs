@@ -34,6 +34,7 @@ const causes = {
   'auto margin between insets': (style) => style.left !== undefined && [style.marginLeft, style.marginRight].includes('auto'),
   'auto margin in a justified row': (style, parent) => parent?.justifyContent && parent.direction === 'row' && [style.marginLeft, style.marginRight].includes('auto'),
   absolute: (style) => style.position === 'absolute',
+  'percent height': (style) => [style.minHeight, style.maxHeight].some(percent),
   'percent width': (style) => [style.width, style.minWidth, style.maxWidth, style.flexBasis].some(percent),
   wrap: (style) => style.wrap === 'wrap',
 }
