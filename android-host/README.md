@@ -7,7 +7,8 @@ What each change to One's Android host does to a page that keeps changing, or to
 | `android-far-rows-get-no-view`, `android-list-keeps-its-padding` | 3.24.0 | 7bd0a5c, the first beside One's web build in the phone's Chrome 118 |
 | `android-boxes-move-without-a-layout`, `android-frames-stay-small-after-a-touch`, `android-late-mask-picture`, `android-mounted-looks-as-css` | 3.26.0 | 7af61b8 |
 | `android-lifted-boxes-keep-their-views` | 3.26.1 | 1ee8851 |
-| `android-unseen-controls-wait` | 3.26.2 | ff8d70e |
+| `android-unchanged-controls-stay-out` | 3.26.2 | ff8d70e |
+| `android-hoisted-boxes-through-their-scroller` | 3.26.3 | 27c0c10 |
 
 ## Running them
 
@@ -31,6 +32,12 @@ adb shell am start -W -a android.intent.action.VIEW -d "'onespeed://?only=grows,
 adb logcat -v raw | grep 'speed {'
 ```
 
+The app of a pull request is the released app with One's Android host, its core and its Java in `source/packages/peach-engine`, built from the branch in place of the released one, so nothing else differs between the two.
+
+The pages of `painted` stand still for a screenshot (`adb exec-out screencap -p`). Each look names points, in css pixels from its box, and the color it has to have there, and `-colors` in the runs counts the points of such a picture that show another one.
+
+With a page open, `adb shell dumpsys meminfo dev.one.repro.speed | grep Views:` says how many views the app holds. The main thread's cycles are the time it ran by the clock of the core it ran on, both from `perfetto` with `sched/sched_switch` and `power/cpu_frequency` on, between a page's first line and its last.
+
 Each page logs a line of JSON as it ends. What its fields say, and what the pages of `speed` and `sorted` do, stands in [speed](../speed/README.md).
 
 | pages | what they do |
@@ -47,16 +54,39 @@ Each page logs a line of JSON as it ends. What its fields say, and what the page
 | `late`: `late-20`, `late-40`, `late-in-a-row` | 20 or 40 ms of script in every frame, or in four frames of every hundred, above a box that moves |
 | `lifted`: `lifted` | purple boxes in plain sight whose parent has no room of its own or stands far away, each saying where it has to be, after the page went to its end and back |
 | `lifted`: `badges`, `badges-stand`, `badges-scroll`, and `badges-still`, `badges-thousand` | rows with a positioned badge each, 120 that come and go, 400 below a box that moves, 60 that scroll, and 120 and 1,000 that stand |
+| `lifted`: `labels-stand`, `labels-scroll`, and `labels-still`, `labels-thousand` | rows whose button holds a label for a screen reader alone, 400 below a box that moves in their list and scrolled, and 120 and 1,000 that stand |
+| `lifted`: `footed` | a footer whose one element holds a fixed bar and a purple box, once a finger has scrolled the page to its end |
+| `lifted`: `wrapped-stand`, `wrapped-change` | 600 positioned boxes in sight, each in an element with `display: contents`, below a box that moves, and as one more of them comes or goes in every frame |
 | `lifted`: `crowd` | 600 positioned boxes in sight below a box that moves |
 | `painted`: `cuts`, `grounds`, and both with `-scrolled` | 37 looks that clip, mask, frame or blend a box, on the page and in a scroller, each saying where which color has to be |
 | `painted`: `late` | boxes that come into a page that stands, with a picture as their background and as their mask, 3072 by 3072 pixels, which is decoded after they are drawn |
 | `painted`: `insides`, `insides-scrolled`, `late-layers` | boxes whose background ends at their padding or their content, layers that blend, one of them with that late picture, and a blur that a clip or a mask cuts |
 | `painted`: `clip-moves`, `mask-fades`, `text-shines`, `mask-over-moving` | twelve such boxes that change in every frame, and a mask as large as the screen over rows that move |
 | `painted`: `edges-tinted` | 60 boxes whose color ends at their padding and is another one in every frame |
+| `painted`: `edges-bordered` | 60 such boxes whose border takes another color in every frame |
+| `painted`: `blurs-cut`, `blends-tinted` | twelve blurred boxes whose clip and color change in every frame, and a box as large as the screen whose layers blend with a color that does |
 | `painted`: `avatars`, `labels`, `labels-change`, and `avatars-still`, `labels-still`, `mask-still` | 40 pictures cut to circles, 200 rows with a hidden label, and that mask, as they come and go and as they stand |
 
 `list` is an app of its own, with `native.reactNative` on and `react-native` added: three React Native lists that go to their end and say how far that is.
 
 ## The runs
 
-[`runs`](runs) holds a line for each page of each round, in `<pull request>.jsonl`, after one round that is not kept. Beside it stand what Android's own trace says of a page's frames (`-traces`, with `-still` as the page opens, `-touched` after a tap on its title and `-waiting` for the pages of `waiting`), of the main thread's clock (`-clocks`, `-clocks-touched` with a finger that taps the page, `-clocks-rows` on the page `rows`, `-clocks-texts` on the page `texts` after one tap, `-clocks-tinted` on `edges-tinted`, `-clocks-crowd` and `-clocks-badges-…` on those pages), when the display showed the pictures (`-shown`), what films show (`-films`, `-screens`), how many views the app holds (`-views`, `-views-rows`), which looks hold a wrong color (`-colors`, where the scroller's own edge cuts the first box of `inset() outside` with either build), and what each phone number held that was typed (`-typed`). `build` is `main`, `this` for the pull request alone, or `chrome` for the browser, and `touched` says that one tap on a title came first. In a line of `-shown`, `seen` is how many ms after its frame began a change is on the screen, and `worked`, `clock` and `cycles` are the main thread's ms, GHz and millions of cycles for one change. `android-list-keeps-its-padding.jsonl` says how far each list went and where its end is. [`pictures`](pictures) are charts of those runs, and the three lists as the phone showed them.
+[`runs`](runs) holds a line for each page of each round, in `<pull request>.jsonl`, after one round that is not kept. Beside it stand what Android's own trace says of a page's frames (`-traces`, with `-still` as the page opens, `-touched` after a tap on its title and `-waiting` for the pages of `waiting`), of the main thread's clock (`-clocks`, `-clocks-touched` with a finger that taps the page, `-clocks-rows` on the page `rows`, `-clocks-texts` on the page `texts` after one tap, `-clocks-tinted` on `edges-tinted`, `-clocks-edges-bordered`, `-clocks-blurs-cut` and `-clocks-blends-tinted` on those pages, `-clocks-badges-…`, `-clocks-labels-…` and `-clocks-wrapped-…` on those pages), when the display showed the pictures (`-shown`), what films show (`-films`, `-screens`), how many views the app holds (`-views`, `-views-rows`), which looks hold a wrong color (`-colors`, where the scroller's own edge cuts the first box of `inset() outside` with either build), and what each phone number held that was typed (`-typed`). `build` is `main`, `this` for the pull request alone, or `chrome` for the browser, and `touched` says that one tap on a title came first. In a line of `-shown`, `seen` is how many ms after its frame began a change is on the screen, and `worked`, `clock` and `cycles` are the main thread's ms, GHz and millions of cycles for one change. `android-list-keeps-its-padding.jsonl` says how far each list went and where its end is. [`pictures`](pictures) are charts of those runs, and the three lists as the phone showed them.
+
+## The desktop check
+
+[`HoistedCheck.cpp`](desktop-check/HoistedCheck.cpp) drives the real `PeachMount.publish` over the real core on a desktop, with a stand-in for Java that knows which elements hold a view. After each change and scroll a colored box in its scrollers' sight has its view and each view around it, and nothing far keeps one. It opens the pages named in it, then 300 random ones with positioned boxes and scrollers in each other, and 300 without a positioned box, whose last line tells whether two builds hold the same views.
+
+On Linux, with [bun](https://bun.sh), python3, a C++ toolchain and `ANDROID_NDK_ROOT` set to an Android NDK:
+
+```sh
+git clone https://github.com/YevheniiKotyrlo/one-evidence
+git clone https://github.com/onejs/one checked
+git -C checked checkout 27c0c10579
+(cd checked/source && bun install)
+bash one-evidence/android-host/desktop-check/hoisted-check.sh checked
+```
+
+It edits the clone it is given. What it printed stands beside it: [One 3.26.2](desktop-check/3.26.2.txt), [One 3.26.3](desktop-check/3.26.3.txt) and [the pull request](desktop-check/this.txt).
+
+[`BackgroundCheck.cpp`](desktop-check/BackgroundCheck.cpp) asks the real `PeachBackground.read` what Android draws of 9,000 random looks of a box, and the real mount when it has to ask again. A color that a `background-clip` ends early comes with the edges css gives it, and each layer that blends with its mode. The sums in its last lines tell whether two builds hand over the other looks word for word. The same script runs it, with `BackgroundCheck.cpp` as its second word. It printed [this on One 3.26.3](desktop-check/background-3.26.3.txt) and [this on `android-mounted-looks-as-css`](desktop-check/background-this.txt).

@@ -1,0 +1,12 @@
+a label carried by a tall box: missed 0 times, kept far 0 times
+a section beside its fixed bar, scrolled to: 3 of 3 boxes have a view
+a box moves above 400 labelled rows: 14.8 us and 1.0 nodes a frame
+a box moves among 400 labelled rows: 20.9 us and 1.0 nodes a frame
+1000 rows scroll, without labels: 49.8 us a frame
+1000 rows scroll, each with a hidden label: 108.6 us a frame
+120 rows hold 49 views, and 72 with a hidden label in each
+1000 rows hold 49 views, and 72 with a hidden label in each
+300 random pages, 40 changes each: 0 pages miss a box in sight, 0 keep a far element
+  in 27464 frames, 167834 nodes sent, 667494 views held
+300 random pages without such a box: 24924 frames, 162914 nodes sent, 864361 views held, the same views where 13fe4937019a9b37
+passed

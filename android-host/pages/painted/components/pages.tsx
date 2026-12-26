@@ -20,7 +20,7 @@ export const range = (length: number) => Array.from({ length }, (_, at) => at)
 type Color = readonly [red: number, green: number, blue: number]
 /** What a browser draws in a part of a box, in points from its top left corner: some of a color, or none of it. */
 type Seen = readonly [left: number, top: number, width: number, height: number, color: Color, none?: 'none']
-type Holds = 'box' | 'image' | 'text' | 'letters' | 'child' | 'scroller' | 'field'
+type Holds = 'box' | 'image' | 'text' | 'letters' | 'child' | 'scroller' | 'field' | 'choice'
 interface Look {
   readonly name: string
   readonly style: CSSProperties
@@ -102,6 +102,12 @@ const insides: readonly Look[] = [
   { name: 'layers that multiply', style: { backgroundImage: 'linear-gradient(yellow, yellow), linear-gradient(cyan, cyan)', backgroundBlendMode: 'multiply' }, seen: [at(24, 20, [0, 255, 0])] },
   { name: 'blurred, clipped', style: { ...filled, filter: 'blur(3px)', clipPath: 'inset(0 24px 0 0)' }, seen: [at(22, 20, purple), at(25, 20, white)] },
   { name: 'blurred, masked', style: { ...filled, filter: 'blur(3px)', maskImage: toTheRight }, seen: [at(22, 20, purple), at(25, 20, white)] },
+  { name: 'round layers that multiply', style: { borderRadius: 20, backgroundImage: 'linear-gradient(yellow, yellow), linear-gradient(cyan, cyan)', backgroundBlendMode: 'multiply' }, seen: [at(24, 20, [0, 255, 0]), at(2, 2, white)] },
+  { name: 'blurred, in a clip far larger', style: { ...filled, filter: 'blur(3px)', clipPath: 'circle(200vmax)' }, seen: [at(24, 20, purple)] },
+  // no line shows between an opaque border and the color inside it
+  { name: 'padding-box, a round border', style: { ...inRed, border: '6px solid red', borderRadius: 16, backgroundClip: 'padding-box' }, seen: [at(24, 20, red), [8, 8, 2, 2, [255, 72, 72], 'none']] },
+  // half of the color is left at its edge
+  { name: 'a blurred choice, clipped', style: { ...filled, border: 0, filter: 'blur(6px)', clipPath: 'inset(0)' }, holds: 'choice', seen: [at(0, 20, [178, 153, 204])] },
 ]
 /** A picture that multiplies the color below it. */
 const lateLayers: readonly Look[] = [
@@ -118,6 +124,7 @@ const before: CSSProperties = { ...filled, border: '3px solid #111827', clipPath
 function Painted({ holds = 'box', style }: { readonly holds?: Holds | undefined; readonly style: CSSProperties }) {
   if (holds === 'image') return <img alt="" className="painted-box" src={purplePixel} style={style} />
   if (holds === 'text') return <p className="painted-box" style={style}>a</p>
+  if (holds === 'choice') return <select aria-label="Choice" className="painted-box" style={style} />
   if (holds === 'field') return <input aria-label="Field" className="painted-box painted-field" style={style} type="text" />
   return (
     <div className="painted-box" style={style}>
@@ -265,6 +272,26 @@ export const pages: Readonly<Record<string, Page>> = {
           <div className="painted-box" key={index} style={{ border: '4px solid transparent', backgroundColor: `rgb(${(step * 3 + index * 7) % 256}, 80, 160)`, backgroundClip: 'padding-box' }} />
         ))}
       </div>
+    ),
+  },
+  // 60 boxes whose color ends at their padding, and whose border takes another color in every frame
+  'edges-bordered': {
+    kind: 'played',
+    View: ({ step }) => (
+      <div className="painted">
+        {range(60).map((index) => (
+          <div className="painted-box" key={index} style={{ ...filled, border: `4px solid rgb(${(step * 3 + index * 7) % 256}, 80, 160)`, backgroundClip: 'padding-box' }} />
+        ))}
+      </div>
+    ),
+  },
+  // twelve blurred boxes whose clip and color change in every frame
+  'blurs-cut': { kind: 'played', View: twelve((step, index) => ({ backgroundColor: `rgb(${(step * 3 + index * 7) % 256}, 80, 160)`, clipPath: `inset(0 ${swing(step + index * 5)}px 0 0)`, filter: 'blur(3px)' })) },
+  // a box as large as the screen whose two layers blend with a color that changes in every frame
+  'blends-tinted': {
+    kind: 'played',
+    View: ({ step }) => (
+      <div style={{ height: 640, backgroundBlendMode: 'multiply, screen', backgroundColor: `rgb(${(step * 3) % 256}, 80, 160)`, backgroundImage: 'linear-gradient(yellow, cyan), linear-gradient(90deg, red, blue)' }} />
     ),
   },
   'mask-fades': { kind: 'played', View: twelve((step, index) => ({ ...filled, maskImage: toTheRight, opacity: swing(step + index * 5) / 40 })) },

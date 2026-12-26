@@ -139,6 +139,47 @@ function Shapes({ page }: { readonly page: string }) {
   )
 }
 
+/** A footer far below whose one element holds a bar fixed to the screen and a purple box beside it, once the page is scrolled to its end. */
+/** A finger scrolls it: once a script does, Android is sent the whole page anew. */
+function Footed({ page }: { readonly page: string }) {
+  const scroller = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    const list = scroller.current
+    if (!list) return
+    const timers = [setTimeout(() => void report({ waits: 'for a finger' }), 1500)]
+    let ended = false
+    const scrolled = () => {
+      if (ended || list.scrollTop + list.clientHeight < list.scrollHeight - 1) return
+      ended = true
+      // the last strokes of the finger find the end reached
+      timers.push(setTimeout(() => {
+        const ratio = window.devicePixelRatio
+        for (const target of list.querySelectorAll<HTMLElement>('.lifted-target')) {
+          const { left, top } = target.getBoundingClientRect()
+          void report({ look: target.dataset.name, seen: [{ at: [left + 24, top + 20, 1, 1].map((value) => Math.round(value * ratio)), color: PURPLE, none: false }] })
+        }
+        void report({ stands: page })
+      }, 5000))
+    }
+    list.addEventListener('scroll', scrolled)
+    return () => {
+      list.removeEventListener('scroll', scrolled)
+      timers.forEach(clearTimeout)
+    }
+  }, [page])
+  return (
+    <div style={{ height: 480, overflowY: 'auto' }} ref={scroller}>
+      <p style={{ height: 3000 }}>Scroll to the end: a purple box stands there.</p>
+      <footer>
+        <div>
+          <div className="lifted-target" data-name="the box beside the bar" style={{ height: 48, backgroundColor: 'rebeccapurple' }} />
+          <div style={{ position: 'fixed', bottom: 24, left: 24, width: 48, height: 48, backgroundColor: 'teal' }} />
+        </div>
+      </footer>
+    </div>
+  )
+}
+
 const badged = (count: number) =>
   range(count).map((at) => (
     <div className="lifted-line lifted-badged" key={at}>
@@ -149,24 +190,47 @@ const badged = (count: number) =>
 const manyBadged = badged(400)
 const sixtyBadged = badged(60)
 const crowd = range(600).map((at) => <div className="lifted-cell" key={at} />)
+/** Rows whose button holds a label for a screen reader alone, which no box of the list contains. */
+const labelled = (count: number) =>
+  range(count).map((at) => (
+    <div className="lifted-line" key={at}>
+      <div className="lifted-icon"><div className="lifted-label">{`Remove row ${at + 1}`}</div></div>
+      <p>{`Row ${at + 1}`}</p>
+    </div>
+  ))
+const manyLabelled = labelled(400)
+/** Boxes that each stand in an element with `display: contents` of their own. */
+const wrapped = (count: number) => range(count).map((at) => <div className="lifted-contents" key={at}><div className="lifted-cell" /></div>)
+const manyWrapped = wrapped(600)
+const Moving = ({ step }: { readonly step: number }) => <div className="lifted-box" style={{ transform: `translateX(${step % 240}px)` }} />
 // up to `most` and down again, `by` a step
 const swing = (step: number, by: number, most: number) => most - Math.abs(most - ((step * by) % (2 * most)))
 
-/** 60 such rows, scrolled 12 px a step. */
-function Scrolled({ step }: { readonly step: number }) {
-  const list = useRef<HTMLDivElement>(null)
-  useLayoutEffect(() => void list.current?.scrollTo(0, swing(step, 12, 3240)), [step])
-  return <div className="lifted-list" ref={list}>{sixtyBadged}</div>
-}
+/** Rows, scrolled 12 px a step. */
+const scrolled = (rows: ReactNode): View =>
+  function Scrolled({ step }) {
+    const list = useRef<HTMLDivElement>(null)
+    useLayoutEffect(() => void list.current?.scrollTo(0, swing(step, 12, 3240)), [step])
+    return <div className="lifted-list" ref={list}>{rows}</div>
+  }
 
 export const pages: Readonly<Record<string, Page>> = {
   lifted: { kind: 'looked at', View: () => <Shapes page="lifted" /> },
+  footed: { kind: 'looked at', View: () => <Footed page="footed" /> },
   // rows that each hold a badge, which is painted beside them: they come and go, stand below a box that moves, and scroll
   badges: { kind: 'changed', steps: 12, pause: 500, View: ({ step }) => <div className="lifted-list">{step % 2 === 1 && badged(120)}</div> },
   'badges-stand': { kind: 'played', View: ({ step }) => <><div className="lifted-box" style={{ transform: `translateX(${step % 240}px)` }} /><div className="lifted-list">{manyBadged}</div></> },
   // 600 positioned boxes in sight, which are all painted by their scroller, below a box that moves
   crowd: { kind: 'played', View: ({ step }) => <><div className="lifted-box" style={{ transform: `translateX(${step % 240}px)` }} /><div className="lifted-crowd">{crowd}</div></> },
-  'badges-scroll': { kind: 'played', View: Scrolled },
+  'badges-scroll': { kind: 'played', View: scrolled(sixtyBadged) },
+  // 400 rows with a hidden label each, which is painted past their list: below a box that moves in it, and scrolled
+  'labels-stand': { kind: 'played', View: ({ step }) => <div className="lifted-list"><Moving step={step} />{manyLabelled}</div> },
+  'labels-scroll': { kind: 'played', View: scrolled(manyLabelled) },
+  // 600 positioned boxes in sight, each in an element without a box: below a box that moves, and as one more comes or goes in every frame
+  'wrapped-stand': { kind: 'played', View: ({ step }) => <><Moving step={step} /><div className="lifted-crowd">{manyWrapped}</div></> },
+  'wrapped-change': { kind: 'played', View: ({ step }) => <div className="lifted-crowd">{manyWrapped}{step % 2 === 1 && <div className="lifted-contents"><div className="lifted-cell" /></div>}</div> },
+  'labels-still': { kind: 'looked at', View: () => <div className="lifted-list">{labelled(120)}</div> },
+  'labels-thousand': { kind: 'looked at', View: () => <div className="lifted-list">{labelled(1000)}</div> },
   'badges-thousand': { kind: 'looked at', View: () => <div className="lifted-list">{badged(1000)}</div> },
   'badges-still': { kind: 'looked at', View: () => <div className="lifted-list">{badged(120)}</div> },
 }

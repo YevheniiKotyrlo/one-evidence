@@ -198,3 +198,18 @@
   height: 9px;
   background-color: #a0c4ff;
 }
+
+.lifted-icon {
+  width: 24px;
+  height: 24px;
+  background-color: #a0c4ff;
+}
+
+.lifted-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  white-space: nowrap;
+}

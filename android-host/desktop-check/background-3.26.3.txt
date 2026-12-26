@@ -1,0 +1,14 @@
+MODES, seed 1, step 0: 0 told
+EDGES, seed 1, step 3: 0 told
+EDGES, seed 1, step 4: 0 told
+EDGES, seed 1, step 5: 0 told
+MODES, seed 1, step 28: 0 told
+MODES, seed 1, step 29: 0 told
+STALE, seed 77, step 15
+a box its parent makes wider is read again with its new edges: no
+0 of 3 colors that have to stay as they were are told edges
+4621 looks whose color ends early: 3674 without css's edges, 1 whose edges moved unseen, what else they hold 7c100fc78b716055
+3917 looks without such a clip: the same words where d52e6c48a24a2efb, new revisions at the same changes where aea2c1e5cc09f016
+955 blended looks: 955 without css's modes, what else they hold 148bbb0a4b572ca9
+2279 colors that changed alone made Android read a background again
+failed

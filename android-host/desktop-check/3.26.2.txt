@@ -1,0 +1,325 @@
+KEPT, a label carried by a tall box: 7 at 3000, 40 by 20, in 6 (no view) 4 (no view) 2 1 0 (no view)
+  7 at 3000 { position: absolute; width: 40px; height: 20px; } view
+KEPT, a label carried by a tall box, moved to -2900px, moved to 0px: 7 at 3000, 40 by 20, in 6 (no view) 4 (no view) 2 1 0 (no view)
+  7 at 3000 { position: absolute; width: 40px; height: 20px; } view
+KEPT, a label carried by a tall box: 7 at 3000, 40 by 20, in 6 (no view) 4 2 1 0 (no view)
+  7 at 3000 { position: absolute; width: 40px; height: 20px; } view
+KEPT, a label carried by a tall box, moved to -2900px, moved to 0px: 7 at 3000, 40 by 20, in 6 (no view) 4 2 1 0 (no view)
+  7 at 3000 { position: absolute; width: 40px; height: 20px; } view
+MISSING, a label carried by a tall box, moved to -2900px: 8 at 100, 40 by 20, in 7 (far) (no view) 5 4 2 1 0 (no view)
+  7 at 100 { height: 0px; } far
+    8 at 100 { position: absolute; width: 40px; height: 20px; }
+MISSING, a label carried by a tall box, moved to -2900px: 8 at 100, 40 by 20, in 7 (far) (no view) 5 4 2 1 0 (no view)
+  7 at 100 { height: 0px; } far
+    8 at 100 { position: absolute; width: 40px; height: 20px; }
+MISSING, a label carried by a tall box, moved to -2900px, moved to 0px, moved to -2900px: 8 at 100, 40 by 20, in 7 (far) (no view) 5 4 2 1 0 (no view)
+  7 at 100 { height: 0px; } far
+    8 at 100 { position: absolute; width: 40px; height: 20px; }
+MISSING, a label carried by a tall box, moved to -2900px, moved to 0px, moved to -2900px: 8 at 100, 40 by 20, in 7 (far) (no view) 5 4 2 1 0 (no view)
+  7 at 100 { height: 0px; } far
+    8 at 100 { position: absolute; width: 40px; height: 20px; }
+MISSING, a label carried by a tall box, moved to -2900px: 8 at 100, 40 by 20, in 7 (far) (no view) 5 4 2 1 0 (no view)
+  7 at 100 { height: 0px; } far
+    8 at 100 { position: absolute; width: 40px; height: 20px; }
+MISSING, a label carried by a tall box, moved to -2900px: 8 at 100, 40 by 20, in 7 (far) (no view) 5 4 2 1 0 (no view)
+  7 at 100 { height: 0px; } far
+    8 at 100 { position: absolute; width: 40px; height: 20px; }
+MISSING, a label carried by a tall box, moved to -2900px, moved to 0px, moved to -2900px: 8 at 100, 40 by 20, in 7 (far) (no view) 5 4 2 1 0 (no view)
+  7 at 100 { height: 0px; } far
+    8 at 100 { position: absolute; width: 40px; height: 20px; }
+MISSING, a label carried by a tall box, moved to -2900px, moved to 0px, moved to -2900px: 8 at 100, 40 by 20, in 7 (far) (no view) 5 4 2 1 0 (no view)
+  7 at 100 { height: 0px; } far
+    8 at 100 { position: absolute; width: 40px; height: 20px; }
+KEPT, a label carried by a tall box: 7 at 3000, 40 by 20, in 6 (no view) 4 2 1 0 (no view)
+  7 at 3000 { position: absolute; width: 40px; height: 20px; } view
+KEPT, a label carried by a tall box, moved to -2900px, moved to 0px: 7 at 3000, 40 by 20, in 6 (no view) 4 2 1 0 (no view)
+  7 at 3000 { position: absolute; width: 40px; height: 20px; } view
+KEPT, a label carried by a tall box: 7 at 3000, 40 by 20, in 6 (no view) 4 2 1 0 (no view)
+  7 at 3000 { position: absolute; width: 40px; height: 20px; } view
+KEPT, a label carried by a tall box, moved to -2900px, moved to 0px: 7 at 3000, 40 by 20, in 6 (no view) 4 2 1 0 (no view)
+  7 at 3000 { position: absolute; width: 40px; height: 20px; } view
+a label carried by a tall box: missed 16 times, kept far 8 times
+KEPT, a section beside its fixed bar, scrolled to: 9 at -2248, 320 by 48, in 5 (no view) 4 (no view) 2 1 0 (no view)
+  9 at -2248 { position: fixed; bottom: 20px; width: 320px; height: 48px; } view
+a section beside its fixed bar, scrolled to: 3 of 3 boxes have a view
+a box moves above 400 labelled rows: 15.3 us and 1.0 nodes a frame
+a box moves among 400 labelled rows: 22.0 us and 1.0 nodes a frame
+1000 rows scroll, without labels: 48.3 us a frame
+1000 rows scroll, each with a hidden label: 61.4 us a frame
+120 rows hold 49 views, and 72 with a hidden label in each
+1000 rows hold 49 views, and 72 with a hidden label in each
+MISSING, seed 1, mounted: 65 at 220, 11 by 1, in 64 (no view) 63 (no view) 62 (far) (no view) 2 1 0 (no view)
+  62 at 720 { height: 40px; position: relative; } far
+    63 at 220 { position: absolute; top: -500px; z-index: 3; }
+      64 at 220 { position: relative; height: 0px; }
+        65 at 220 { width: 11px; height: 1px; }
+MISSING, seed 1, mounted: 82 at 20, 7 by 4, in 81 (no view) 80 (far) (no view) 79 (far) (no view) 2 1 0 (no view)
+  79 at 920 { height: 40px; position: relative; } far
+    80 at 920 { position: relative; height: 20px; } far
+      81 at 920 { z-index: 1; position: relative; }
+        82 at 20 { position: absolute; top: -900px; width: 7px; height: 4px; }
+        83 at 920 { transform: translateX(4px); width: 6px; height: 7px; } far
+    324 at 940 { height: 36px; overflow-y: auto; position: relative; }
+      325 at 940 { height: 40px; position: relative; } far
+        326 at 440 { position: absolute; top: -500px; z-index: 3; } far
+          327 at 440 { display: none; }
+            328 at 440 { position: absolute; width: 3px; height: 10px; }
+      329 at 980 { height: 40px; } far
+        330 at 610 { position: fixed; bottom: 20px; width: 8px; height: 10px; }
+      331 at 1020 { height: 40px; } far
+        332 at 1020 { display: contents; }
+          333 at 1020 { }
+            334 at 1020 { position: absolute; width: 8px; height: 11px; } far
+            335 at 1020 { position: sticky; top: 0px; width: 12px; height: 1px; } far
+      336 at 1060 { height: 40px; position: relative; } far
+        337 at 1060 { position: relative; height: 20px; } far
+          338 at 1060 { position: absolute; width: 4px; height: 4px; } far
+          339 at 609 { position: fixed; bottom: 20px; width: 1px; height: 11px; }
+      340 at 1100 { height: 40px; } far
+        341 at 1100 { display: contents; }
+          342 at 1100 { position: absolute; opacity: 0.9; height: 30px; width: 60px; } far
+            343 at 1100 { position: sticky; top: 0px; width: 12px; height: 3px; }
+            344 at 1103 { position: relative; z-index: 2; width: 6px; height: 12px; }
+      345 at 1140 { height: 40px; position: relative; } far
+        346 at 1140 { }
+          347 at 1140 { position: sticky; top: 0px; width: 11px; height: 1px; } far
+          348 at 1141 { opacity: 0.9; width: 5px; height: 10px; } far
+      349 at 1180 { height: 40px; } far
+        350 at 40 { position: absolute; top: -900px; width: 1px; height: 6px; } far
+      351 at 1220 { height: 40px; } far
+        352 at 1220 { position: relative; height: 0px; } far
+          353 at 609 { position: fixed; bottom: 20px; width: 1px; height: 11px; }
+      354 at 1260 { height: 40px; } far
+        355 at 1260 { }
+          356 at 1260 { display: contents; }
+            357 at 617 { position: fixed; bottom: 20px; width: 7px; height: 3px; }
+            358 at 1260 { position: relative; width: 5px; height: 12px; } far
+      359 at 1300 { height: 40px; } far
+        360 at 1300 { position: relative; width: 8px; height: 12px; } far
+      361 at 1340 { height: 40px; } far
+        362 at 40 { position: absolute; top: -900px; width: 10px; height: 9px; } far
+      363 at 1380 { height: 40px; position: relative; } far
+        364 at 1380 { display: none; }
+          365 at 1380 { position: relative; z-index: 2; width: 2px; height: 11px; }
+          366 at 1380 { position: absolute; width: 7px; height: 5px; }
+      367 at 1420 { height: 40px; } far
+        368 at 1420 { display: none; }
+          369 at 1420 { position: relative; z-index: 2; width: 5px; height: 10px; }
+          370 at 1420 { position: absolute; width: 1px; height: 6px; }
+      371 at 1460 { height: 40px; } far
+        372 at 1460 { height: 0px; }
+          373 at 1460 { display: none; }
+            374 at 1460 { position: absolute; width: 6px; height: 10px; }
+      375 at 1500 { height: 40px; position: relative; } far
+        376 at 1500 { display: contents; }
+          377 at 1500 { width: 0px; }
+            378 at 1500 { position: absolute; width: 10px; height: 8px; } far
+      379 at 1540 { height: 40px; position: relative; } far
+        380 at 1540 { position: relative; width: 11px; height: 8px; } far
+        381 at 1548 { position: relative; width: 6px; height: 7px; } far
+      382 at 1580 { height: 40px; position: relative; } far
+        383 at 1580 { position: absolute; opacity: 0.9; height: 30px; width: 60px; }
+          384 at 1580 { height: 36px; overflow-y: auto; }
+            385 at 1580 { isolation: isolate; width: 12px; height: 7px; } far
+            386 at 1587 { isolation: isolate; width: 1px; height: 7px; } far
+      387 at 1620 { height: 40px; } far
+        388 at 1620 { display: contents; }
+          389 at 1640 { position: absolute; top: 700px; left: 4px; width: 11px; height: 1px; } far
+      390 at 1660 { height: 40px; } far
+        391 at 1660 { opacity: 0.9; width: 2px; height: 1px; } far
+      392 at 1700 { height: 40px; } far
+        393 at 1700 { position: relative; width: 10px; height: 12px; } far
+MISSING, seed 1, mounted: 97 at 140, 4 by 3, in 95 (far) (no view) 94 (far) (no view) 93 (far) (no view) 2 1 0 (no view)
+  93 at 1040 { height: 40px; position: relative; } far
+    94 at 1040 { position: relative; height: 0px; } far
+      95 at 1040 { position: relative; height: 0px; } far
+        96 at 1040 { position: absolute; width: 10px; height: 1px; } far
+        97 at 140 { position: absolute; top: -900px; width: 4px; height: 3px; }
+MISSING, seed 1, mounted: 65 at 220, 11 by 1, in 64 (no view) 63 (no view) 62 (far) (no view) 2 1 0 (no view)
+  62 at 720 { height: 40px; position: relative; } far
+    63 at 220 { position: absolute; top: -500px; z-index: 3; }
+      64 at 220 { position: relative; height: 0px; }
+        65 at 220 { width: 11px; height: 1px; }
+MISSING, seed 1, mounted: 82 at 20, 7 by 4, in 81 (no view) 80 (far) (no view) 79 (far) (no view) 2 1 0 (no view)
+  79 at 920 { height: 40px; position: relative; } far
+    80 at 920 { position: relative; height: 20px; } far
+      81 at 920 { z-index: 1; position: relative; }
+        82 at 20 { position: absolute; top: -900px; width: 7px; height: 4px; }
+        83 at 920 { transform: translateX(4px); width: 6px; height: 7px; } far
+    324 at 940 { height: 36px; overflow-y: auto; position: relative; }
+      325 at 940 { height: 40px; position: relative; } far
+        326 at 440 { position: absolute; top: -500px; z-index: 3; } far
+          327 at 440 { display: none; }
+            328 at 440 { position: absolute; width: 3px; height: 10px; }
+      329 at 980 { height: 40px; } far
+        330 at 610 { position: fixed; bottom: 20px; width: 8px; height: 10px; }
+      331 at 1020 { height: 40px; } far
+        332 at 1020 { display: contents; }
+          333 at 1020 { }
+            334 at 1020 { position: absolute; width: 8px; height: 11px; } far
+            335 at 1020 { position: sticky; top: 0px; width: 12px; height: 1px; } far
+      336 at 1060 { height: 40px; position: relative; } far
+        337 at 1060 { position: relative; height: 20px; } far
+          338 at 1060 { position: absolute; width: 4px; height: 4px; } far
+          339 at 609 { position: fixed; bottom: 20px; width: 1px; height: 11px; }
+      340 at 1100 { height: 40px; } far
+        341 at 1100 { display: contents; }
+          342 at 1100 { position: absolute; opacity: 0.9; height: 30px; width: 60px; } far
+            343 at 1100 { position: sticky; top: 0px; width: 12px; height: 3px; }
+            344 at 1103 { position: relative; z-index: 2; width: 6px; height: 12px; }
+      345 at 1140 { height: 40px; position: relative; } far
+        346 at 1140 { }
+          347 at 1140 { position: sticky; top: 0px; width: 11px; height: 1px; } far
+          348 at 1141 { opacity: 0.9; width: 5px; height: 10px; } far
+      349 at 1180 { height: 40px; } far
+        350 at 40 { position: absolute; top: -900px; width: 1px; height: 6px; } far
+      351 at 1220 { height: 40px; } far
+        352 at 1220 { position: relative; height: 0px; } far
+          353 at 609 { position: fixed; bottom: 20px; width: 1px; height: 11px; }
+      354 at 1260 { height: 40px; } far
+        355 at 1260 { }
+          356 at 1260 { display: contents; }
+            357 at 617 { position: fixed; bottom: 20px; width: 7px; height: 3px; }
+            358 at 1260 { position: relative; width: 5px; height: 12px; } far
+      359 at 1300 { height: 40px; } far
+        360 at 1300 { position: relative; width: 8px; height: 12px; } far
+      361 at 1340 { height: 40px; } far
+        362 at 40 { position: absolute; top: -900px; width: 10px; height: 9px; } far
+      363 at 1380 { height: 40px; position: relative; } far
+        364 at 1380 { display: none; }
+          365 at 1380 { position: relative; z-index: 2; width: 2px; height: 11px; }
+          366 at 1380 { position: absolute; width: 7px; height: 5px; }
+      367 at 1420 { height: 40px; } far
+        368 at 1420 { display: none; }
+          369 at 1420 { position: relative; z-index: 2; width: 5px; height: 10px; }
+          370 at 1420 { position: absolute; width: 1px; height: 6px; }
+      371 at 1460 { height: 40px; } far
+        372 at 1460 { height: 0px; }
+          373 at 1460 { display: none; }
+            374 at 1460 { position: absolute; width: 6px; height: 10px; }
+      375 at 1500 { height: 40px; position: relative; } far
+        376 at 1500 { display: contents; }
+          377 at 1500 { width: 0px; }
+            378 at 1500 { position: absolute; width: 10px; height: 8px; } far
+      379 at 1540 { height: 40px; position: relative; } far
+        380 at 1540 { position: relative; width: 11px; height: 8px; } far
+        381 at 1548 { position: relative; width: 6px; height: 7px; } far
+      382 at 1580 { height: 40px; position: relative; } far
+        383 at 1580 { position: absolute; opacity: 0.9; height: 30px; width: 60px; }
+          384 at 1580 { height: 36px; overflow-y: auto; }
+            385 at 1580 { isolation: isolate; width: 12px; height: 7px; } far
+            386 at 1587 { isolation: isolate; width: 1px; height: 7px; } far
+      387 at 1620 { height: 40px; } far
+        388 at 1620 { display: contents; }
+          389 at 1640 { position: absolute; top: 700px; left: 4px; width: 11px; height: 1px; } far
+      390 at 1660 { height: 40px; } far
+        391 at 1660 { opacity: 0.9; width: 2px; height: 1px; } far
+      392 at 1700 { height: 40px; } far
+        393 at 1700 { position: relative; width: 10px; height: 12px; } far
+MISSING, seed 1, mounted: 97 at 140, 4 by 3, in 95 (far) (no view) 94 (far) (no view) 93 (far) (no view) 2 1 0 (no view)
+  93 at 1040 { height: 40px; position: relative; } far
+    94 at 1040 { position: relative; height: 0px; } far
+      95 at 1040 { position: relative; height: 0px; } far
+        96 at 1040 { position: absolute; width: 10px; height: 1px; } far
+        97 at 140 { position: absolute; top: -900px; width: 4px; height: 3px; }
+MISSING, seed 1, step 0, a box styled: 65 at 220, 11 by 1, in 64 (no view) 63 (no view) 62 (far) (no view) 2 1 0 (no view)
+  62 at 720 { height: 40px; position: relative; } far
+    63 at 220 { position: absolute; top: -500px; z-index: 3; }
+      64 at 220 { position: relative; height: 0px; }
+        65 at 220 { width: 11px; height: 1px; }
+MISSING, seed 1, step 0, a box styled: 82 at 20, 7 by 4, in 81 (no view) 80 (far) (no view) 79 (far) (no view) 2 1 0 (no view)
+  79 at 920 { height: 40px; position: relative; } far
+    80 at 920 { position: relative; height: 20px; } far
+      81 at 920 { z-index: 1; position: relative; }
+        82 at 20 { position: absolute; top: -900px; width: 7px; height: 4px; }
+        83 at 920 { transform: translateX(4px); width: 6px; height: 7px; } far
+    324 at 940 { height: 36px; overflow-y: auto; position: relative; }
+      325 at 940 { height: 40px; position: relative; } far
+        326 at 440 { position: absolute; top: -500px; z-index: 3; } far
+          327 at 440 { display: none; }
+            328 at 440 { position: absolute; width: 3px; height: 10px; }
+      329 at 980 { height: 40px; } far
+        330 at 610 { position: fixed; bottom: 20px; width: 8px; height: 10px; }
+      331 at 1020 { height: 40px; } far
+        332 at 1020 { display: contents; }
+          333 at 1020 { }
+            334 at 1020 { position: absolute; width: 8px; height: 11px; } far
+            335 at 1020 { position: sticky; top: 0px; width: 12px; height: 1px; } far
+      336 at 1060 { height: 40px; position: relative; } far
+        337 at 1060 { position: relative; height: 20px; } far
+          338 at 1060 { position: absolute; width: 4px; height: 4px; } far
+          339 at 609 { position: fixed; bottom: 20px; width: 1px; height: 11px; }
+      340 at 1100 { height: 40px; } far
+        341 at 1100 { display: contents; }
+          342 at 1100 { position: absolute; opacity: 0.9; height: 30px; width: 60px; } far
+            343 at 1100 { position: sticky; top: 0px; width: 12px; height: 3px; }
+            344 at 1103 { position: relative; z-index: 2; width: 6px; height: 12px; }
+      345 at 1140 { height: 40px; position: relative; } far
+        346 at 1140 { }
+          347 at 1140 { position: sticky; top: 0px; width: 11px; height: 1px; } far
+          348 at 1141 { opacity: 0.9; width: 5px; height: 10px; } far
+      349 at 1180 { height: 40px; } far
+        350 at 40 { position: absolute; top: -900px; width: 1px; height: 6px; } far
+      351 at 1220 { height: 40px; } far
+        352 at 1220 { position: relative; height: 0px; } far
+          353 at 609 { position: fixed; bottom: 20px; width: 1px; height: 11px; }
+      354 at 1260 { height: 40px; } far
+        355 at 1260 { }
+          356 at 1260 { display: contents; }
+            357 at 617 { position: fixed; bottom: 20px; width: 7px; height: 3px; }
+            358 at 1260 { position: relative; width: 5px; height: 12px; } far
+      359 at 1300 { height: 40px; } far
+        360 at 1300 { position: relative; width: 8px; height: 12px; } far
+      361 at 1340 { height: 40px; } far
+        362 at 40 { position: absolute; top: -900px; width: 10px; height: 9px; } far
+      363 at 1380 { height: 40px; position: relative; } far
+        364 at 1380 { display: none; }
+          365 at 1380 { position: relative; z-index: 2; width: 2px; height: 11px; }
+          366 at 1380 { position: absolute; width: 7px; height: 5px; }
+      367 at 1420 { height: 40px; } far
+        368 at 1420 { display: none; }
+          369 at 1420 { position: relative; z-index: 2; width: 5px; height: 10px; }
+          370 at 1420 { position: absolute; width: 1px; height: 6px; }
+      371 at 1460 { height: 40px; } far
+        372 at 1460 { height: 0px; }
+          373 at 1460 { display: none; }
+            374 at 1460 { position: absolute; width: 6px; height: 10px; }
+      375 at 1500 { height: 40px; position: relative; } far
+        376 at 1500 { display: contents; }
+          377 at 1500 { width: 0px; }
+            378 at 1500 { position: absolute; width: 10px; height: 8px; } far
+      379 at 1540 { height: 40px; position: relative; } far
+        380 at 1540 { position: relative; width: 11px; height: 8px; } far
+        381 at 1548 { position: relative; width: 6px; height: 7px; } far
+      382 at 1580 { height: 40px; position: relative; } far
+        383 at 1580 { position: absolute; opacity: 0.9; height: 30px; width: 60px; }
+          384 at 1580 { height: 36px; overflow-y: auto; }
+            385 at 1580 { isolation: isolate; width: 12px; height: 7px; } far
+            386 at 1587 { isolation: isolate; width: 1px; height: 7px; } far
+      387 at 1620 { height: 40px; } far
+        388 at 1620 { display: contents; }
+          389 at 1640 { position: absolute; top: 700px; left: 4px; width: 11px; height: 1px; } far
+      390 at 1660 { height: 40px; } far
+        391 at 1660 { opacity: 0.9; width: 2px; height: 1px; } far
+      392 at 1700 { height: 40px; } far
+        393 at 1700 { position: relative; width: 10px; height: 12px; } far
+KEPT, seed 1, step 9, scrolled: 169 at 43, 9 by 2, in 168 167 2 1 0 (no view)
+  169 at 43 { position: absolute; top: 700px; left: 4px; width: 9px; height: 2px; } view
+KEPT, seed 1, step 10, scrolled: 234 at -2178, 5 by 3, in 233 232 (no view) 2 1 0 (no view)
+  234 at -2178 { position: fixed; bottom: 20px; width: 5px; height: 3px; } view
+KEPT, seed 1, step 10, scrolled: 283 at -2177, 4 by 2, in 281 (no view) 2 1 0 (no view)
+  283 at -2177 { position: fixed; bottom: 20px; width: 4px; height: 2px; } view
+KEPT, seed 1, step 10, scrolled: 290 at -2178, 5 by 3, in 289 (no view) 2 1 0 (no view)
+  290 at -2178 { position: fixed; bottom: 20px; width: 5px; height: 3px; } view
+KEPT, seed 1, step 11, scrolled: 169 at 393, 9 by 2, in 168 167 2 1 0 (no view)
+  169 at 393 { position: absolute; top: 700px; left: 4px; width: 9px; height: 2px; } view
+KEPT, seed 1, step 12, scrolled: 169 at 456, 9 by 2, in 168 167 2 1 0 (no view)
+  169 at 456 { position: absolute; top: 700px; left: 4px; width: 9px; height: 2px; } view
+KEPT, seed 1, step 13, a wrapper styled: 169 at 456, 9 by 2, in 168 167 2 1 0 (no view)
+  169 at 456 { position: absolute; top: 700px; left: 4px; width: 9px; height: 2px; } view
+KEPT, seed 1, step 14, boxes added: 169 at 456, 9 by 2, in 168 167 2 1 0 (no view)
+  169 at 456 { position: absolute; top: 700px; left: 4px; width: 9px; height: 2px; } view
+300 random pages, 40 changes each: 300 pages miss a box in sight, 292 keep a far element
+  in 27200 frames, 133191 nodes sent, 505460 views held
+300 random pages without such a box: 24924 frames, 162914 nodes sent, 864361 views held, the same views where 13fe4937019a9b37
+failed

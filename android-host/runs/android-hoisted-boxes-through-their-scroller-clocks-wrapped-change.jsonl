@@ -1,0 +1,8 @@
+{"build": "this", "page": "wrapped-change", "round": 1, "main thread ran (ms)": 2996, "mean clock (GHz)": 1.46, "cycles (million)": 4388}
+{"build": "this", "page": "wrapped-change", "round": 2, "main thread ran (ms)": 3029, "mean clock (GHz)": 1.44, "cycles (million)": 4350}
+{"build": "this", "page": "wrapped-change", "round": 3, "main thread ran (ms)": 3017, "mean clock (GHz)": 1.44, "cycles (million)": 4355}
+{"build": "this", "page": "wrapped-change", "round": 4, "main thread ran (ms)": 3017, "mean clock (GHz)": 1.44, "cycles (million)": 4335}
+{"build": "main", "page": "wrapped-change", "round": 1, "main thread ran (ms)": 2996, "mean clock (GHz)": 1.44, "cycles (million)": 4329}
+{"build": "main", "page": "wrapped-change", "round": 2, "main thread ran (ms)": 3008, "mean clock (GHz)": 1.43, "cycles (million)": 4307}
+{"build": "main", "page": "wrapped-change", "round": 3, "main thread ran (ms)": 3020, "mean clock (GHz)": 1.44, "cycles (million)": 4360}
+{"build": "main", "page": "wrapped-change", "round": 4, "main thread ran (ms)": 3017, "mean clock (GHz)": 1.43, "cycles (million)": 4324}
