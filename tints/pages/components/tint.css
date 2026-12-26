@@ -1,0 +1,62 @@
+.tints {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  accent-color: teal;
+}
+
+.tints:has(.dark:checked),
+.crimson {
+  accent-color: crimson;
+}
+
+.tints:has(.dark:checked) .back,
+.crimson .back {
+  accent-color: auto;
+}
+
+.tint {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.plain {
+  width: 24px;
+  height: 24px;
+  background-color: gold;
+}
+
+.tints:has(.dark:checked) .plain,
+.crimson .plain {
+  appearance: none;
+}
+
+.note,
+.typed,
+.unnamed {
+  width: 240px;
+  padding: 8px;
+  background-color: white;
+  color: black;
+  font-size: 16px;
+}
+
+.note {
+  height: 96px;
+  line-height: 20px;
+}
+
+.tints:has(.dark:checked) .note,
+.crimson .note {
+  line-height: 36px;
+}
+
+.typed {
+  caret-color: crimson;
+}
+
+.tints:has(.dark:checked) .typed {
+  caret-color: auto;
+}
