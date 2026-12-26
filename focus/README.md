@@ -17,7 +17,9 @@ It puts `index.tsx` into a new One app twice, as a prerendered page and as one r
 
 ## The runs
 
-- [`runs/app.log`](runs/app.log): the reproducer with One's command run from the source of `main` at 7bd0a5c (3.24.0), and then from that of the pull request.
-- [`runs/cost.log`](runs/cost.log): what each operation takes in the browser on both, nine rounds each. [`cost-1.log`](runs/cost-1.log), [`cost-2.log`](runs/cost-2.log) and [`cost-3.log`](runs/cost-3.log) are the three runs of three rounds before it, timed by earlier forms of the same script; WebKit's rows of the first are broken by its clock of whole milliseconds.
+- [`runs/app.log`](runs/app.log): the reproducer with One's command run from the source of `main` at 7bd0a5c (3.24.0), and then from that of the pull request's first version, 953ca62, which keeps a button's focus the same way.
+- [`runs/cost.log`](runs/cost.log): what each operation takes in the browser on both, nine rounds each.
+- [`runs/layouts.log`](runs/layouts.log): how many layouts Chromium does for one commit beside a focused field, over `main`, the first version and the pull request.
+- [`cost-1.log`](runs/cost-1.log), [`cost-2.log`](runs/cost-2.log), [`cost-3.log`](runs/cost-3.log) and [`cost-4.log`](runs/cost-4.log): the same of the first version, three runs of three rounds and one of nine, each by an earlier form of the same script. WebKit's rows of the first are broken by its clock of whole milliseconds.
 
 [`pictures`](pictures) holds the packing list on both sides, before, between and after two presses of Enter.

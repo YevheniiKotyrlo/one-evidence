@@ -1,0 +1,8 @@
+chromium 156.0.8078.4
+
+| layouts of | `main` | 953ca62 | this version |
+| --- | --- | --- | --- |
+| nothing, only the page asked for its height | 0 | 0 | 0 |
+| 128 rows turned over | 1 | 1 | 1 |
+| 128 rows turned over, the text of each changed | 1 | 2 | 1 |
+
