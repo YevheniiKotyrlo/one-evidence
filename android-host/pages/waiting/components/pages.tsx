@@ -1,5 +1,6 @@
 import './waiting.css'
 import { memo, useEffect, useRef, useState, type ReactNode } from 'react'
+import { report } from './platform'
 import { Mover } from './slow'
 
 export type View = (props: { readonly step: number }) => ReactNode
@@ -87,6 +88,34 @@ const beside = (changes: boolean): View =>
     )
   }
 
+const hints = [
+  ['one color, then another', 'hint-green', 'hint-turned'],
+  ['none, then a color', 'hint-blue', 'hint-given'],
+  ['a color, then none', '', 'hint-taken'],
+] as const
+
+/** Empty fields whose placeholders take another color by a class on their form, and by nothing else, each beside one that is made so. */
+const Hints: View = () => {
+  const changed = useChanged(true)
+  useEffect(() => {
+    if (!changed) return
+    let frame = requestAnimationFrame(() => {
+      frame = requestAnimationFrame(() => void report({ stands: 'hints' }))
+    })
+    return () => cancelAnimationFrame(frame)
+  }, [changed])
+  return (
+    <div className={changed ? 'hints-changed' : 'hints'}>
+      {hints.map(([name, made, comes]) => (
+        <div className="answer" key={name}>
+          <input aria-label={`${name}, made so`} className={`answer-text ${made}`} onChange={ignore} placeholder={name} type="text" value="" />
+          <input aria-label={name} className={`answer-text ${comes}`} onChange={ignore} placeholder={name} type="text" value="" />
+        </div>
+      ))}
+    </div>
+  )
+}
+
 export const pages: Readonly<Record<string, Page>> = {
   // every control changed out of sight and comes into sight by a scroll
   'scrolled-changed': { kind: 'its own', View: scrolled(true) },
@@ -94,4 +123,5 @@ export const pages: Readonly<Record<string, Page>> = {
   // every control out of sight changed and none comes into sight, while something else moves
   'beside-changed': { kind: 'played', View: beside(true) },
   'beside-left': { kind: 'played', View: beside(false) },
+  hints: { kind: 'looked at', View: Hints },
 }

@@ -29,3 +29,18 @@
   height: 36px;
   margin: 0;
 }
+
+.hint-green::placeholder,
+.hints-changed .hint-turned::placeholder {
+  color: #047857;
+}
+
+.hint-blue::placeholder,
+.hints-changed .hint-given::placeholder {
+  color: #1d4ed8;
+}
+
+.hints .hint-turned::placeholder,
+.hints .hint-taken::placeholder {
+  color: #b91c1c;
+}

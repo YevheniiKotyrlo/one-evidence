@@ -1,0 +1,8 @@
+{"build": "main", "page": "cuts", "parts": 126, "wrong": 68, "looks": ["inset()", "inset() round", "inset() outside", "polygon()", "circle()", "path()", "a clipped child", "hidden, its child", "a clipped text", "a clipped image", "a clipped scroller", "blurred, clipped", "mask", "half a mask", "mask, a picture", "mask, an image", "masked, clipped", "a radial mask", "a conic mask", "masks that intersect", "masks that exclude", "a mask that repeats", "blurred, masked", "hidden by a clip", "a clipped field", "a field, hidden so"]}
+{"build": "main", "page": "grounds", "parts": 50, "wrong": 28, "looks": ["text, a gradient", "text, a color", "border-area", "border-image", "border-image, fill", "blend mode", "padding-box, a color", "padding-box, round", "content-box, a color", "text over an image"]}
+{"build": "main", "page": "cuts-scrolled", "parts": 118, "wrong": 1, "looks": ["inset() outside"]}
+{"build": "main", "page": "grounds-scrolled", "parts": 50, "wrong": 0, "looks": []}
+{"build": "this", "page": "cuts", "parts": 126, "wrong": 0, "looks": []}
+{"build": "this", "page": "grounds", "parts": 50, "wrong": 0, "looks": []}
+{"build": "this", "page": "cuts-scrolled", "parts": 118, "wrong": 1, "looks": ["inset() outside"]}
+{"build": "this", "page": "grounds-scrolled", "parts": 50, "wrong": 0, "looks": []}
