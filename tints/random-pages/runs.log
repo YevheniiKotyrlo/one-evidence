@@ -1,0 +1,9 @@
+== main, 27c0c10579
+plain: 4500 steps; shown otherwise than from the start: 0 placeholders, 0 selections, 6483 controls; 137 elements whose own style is old, 103 controls that show such a style; 3719 fields read, 0 controls named, 0 of them for nothing, 0 frames asked for; told at rest 0
+asking: 4500 steps; shown otherwise than from the start: 871 placeholders, 840 selections, 5891 controls; 64 elements whose own style is old, 51 controls that show such a style; 27320 fields read, 0 controls named, 0 of them for nothing, 0 frames asked for; told at rest 8224
+== the pull request
+plain: 4500 steps; shown otherwise than from the start: 0 placeholders, 0 selections, 0 controls; 54 elements whose own style is old, 54 controls that show such a style; 3763 fields read, 1473 controls named, 118 of them for nothing, 0 frames asked for; told at rest 0
+asking: 4500 steps; shown otherwise than from the start: 0 placeholders, 0 selections, 0 controls; 27 elements whose own style is old, 27 controls that show such a style; 3983 fields read, 1344 controls named, 59 of them for nothing, 0 frames asked for; told at rest 0
+== side by side
+steps 9000, whose boxes differ 0
+out of date with the pull request and right on main 0, the other way round 14205
