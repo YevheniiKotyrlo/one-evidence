@@ -1,0 +1,37 @@
+[
+  {
+    "seed": "4-mixed",
+    "pages": 6000,
+    "agreed": 5460,
+    "main": 2678,
+    "this": 5357
+  },
+  {
+    "seed": "5-mixed",
+    "pages": 6000,
+    "agreed": 5491,
+    "main": 2615,
+    "this": 5385
+  },
+  {
+    "seed": "1",
+    "pages": 6000,
+    "agreed": 5373,
+    "main": 2057,
+    "this": 5202
+  },
+  {
+    "seed": "2",
+    "pages": 6000,
+    "agreed": 5422,
+    "main": 2076,
+    "this": 5267
+  },
+  {
+    "seed": "3-more",
+    "pages": 6000,
+    "agreed": 5111,
+    "main": 2012,
+    "this": 4915
+  }
+]
