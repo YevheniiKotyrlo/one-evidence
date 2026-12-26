@@ -11,7 +11,19 @@ cp "$CHECK/sheets.ts" packages/one-runtime/looks-sheets.ts
 export PEACH_CLOSURE_OUT="$PWD/looks"
 bun packages/peach-engine/core-abi/closure/prepare-native.ts host
 bun packages/peach-engine/core-abi/closure/build.ts native abi
-looks/native/abi
+looks/native/abi > change.txt
 ```
 
-[`runs.log`](runs.log) is what it says on `main` and on the pull request, and what differs between the two. `plain` pages have no rule for a pseudo-element that asks a container or a variable, `asking` ones do.
+The same on `main` gives `main.txt`. What differs between the two:
+
+```sh
+boxes() { grep -E '^(plain|asking) .* boxes ' "$1" | cut -d' ' -f1-4; }
+old() { grep '^  old' "$1" | sort; }
+diff <(boxes main.txt) <(boxes change.txt) | grep -c '^>'
+comm -13 <(old main.txt) <(old change.txt) | wc -l
+comm -23 <(old main.txt) <(old change.txt) | wc -l
+```
+
+`SAY=<page>` prints each element's style on that page. `COST=40`, with `CONTROLS=1` for a page with controls, instead changes one page of 600 boxes 40 times, for a program that counts instructions.
+
+[`runs.log`](runs.log) holds the last lines it says on `main` and on the pull request, and those three numbers. The last counts elements whose own style is out of date as well. `plain` pages have no rule for a pseudo-element that asks a container or a variable, `asking` ones do.
