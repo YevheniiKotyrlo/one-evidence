@@ -1,0 +1,6 @@
+{"build": "main", "page": "late", "parts": 8, "wrong": 1, "looks": ["a late mask"]}
+{"build": "main", "page": "cuts", "parts": 126, "wrong": 0, "looks": []}
+{"build": "main", "page": "cuts-scrolled", "parts": 118, "wrong": 1, "looks": ["inset() outside"]}
+{"build": "this", "page": "late", "parts": 8, "wrong": 0, "looks": []}
+{"build": "this", "page": "cuts", "parts": 126, "wrong": 0, "looks": []}
+{"build": "this", "page": "cuts-scrolled", "parts": 118, "wrong": 1, "looks": ["inset() outside"]}

@@ -1,5 +1,6 @@
 import './painted.css'
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { late } from './late'
 import { report } from './platform'
 
 export type View = (props: { readonly step: number }) => ReactNode
@@ -86,6 +87,11 @@ const grounds: readonly Look[] = [
   { name: 'content-box, a color', style: { padding: 8, backgroundColor: 'red', backgroundClip: 'content-box' }, seen: [at(4, 20, white), at(24, 20, red)] },
   { name: 'text over an image', style: { color: 'transparent', backgroundImage: 'linear-gradient(blue, blue), linear-gradient(red, red)', backgroundSize: '100% 50%, 100% 100%', backgroundRepeat: 'no-repeat', backgroundClip: 'text' }, holds: 'letters', seen: [[0, 0, 48, 20, blue], [0, 20, 48, 20, red], [0, 0, 3, 3, blue, 'none']] },
 ]
+/** The same picture behind a box and as its mask. */
+const lates: readonly Look[] = [
+  { name: 'a late picture', style: { backgroundImage: `url(${late})`, backgroundSize: '100% 100%' }, seen: [at(6, 20, [0, 0, 0]), at(42, 20, white)] },
+  { name: 'a late mask', style: { ...filled, maskImage: `url(${late})`, maskSize: '100% 100%' }, seen: [at(6, 20, purple), at(42, 20, white)] },
+]
 // what a look comes from, which holds a clip, a mask and a picture of its own
 const before: CSSProperties = { ...filled, border: '3px solid #111827', clipPath: 'circle(30%)', maskImage: 'linear-gradient(transparent, black)', borderImage: 'linear-gradient(blue, red) 1' }
 
@@ -146,6 +152,16 @@ function Looks({ looks, page }: { readonly looks: readonly Look[]; readonly page
   )
 }
 
+/** Boxes that come into a page that stands, so they are drawn before their picture is decoded. */
+function Late() {
+  const [stands, setStands] = useState(false)
+  useEffect(() => {
+    const timer = setTimeout(() => setStands(true), 600)
+    return () => clearTimeout(timer)
+  }, [])
+  return stands ? <Looks looks={lates} page="late" /> : null
+}
+
 /** The same looks in a scroller, whose surface the core's painter draws. A field would give it views again. */
 const scrolled = (page: string, all: readonly Look[]): Page => {
   const looks = all.filter(({ holds }) => holds !== 'field')
@@ -198,6 +214,7 @@ const twelve = (look: (step: number, index: number) => CSSProperties, inside?: R
 export const pages: Readonly<Record<string, Page>> = {
   cuts: { kind: 'looked at', View: () => <Looks looks={cuts} page="cuts" /> },
   grounds: { kind: 'looked at', View: () => <Looks looks={grounds} page="grounds" /> },
+  late: { kind: 'looked at', View: Late },
   'cuts-scrolled': scrolled('cuts-scrolled', cuts),
   'grounds-scrolled': scrolled('grounds-scrolled', grounds),
   // 200 rows whose button has a label for a screen reader alone, as they come and go, as their labels change and as they stand

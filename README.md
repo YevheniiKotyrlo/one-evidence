@@ -29,5 +29,5 @@ Checks and timings behind my pull requests to [onejs/one](https://github.com/one
 | [#1650](https://github.com/onejs/one/pull/1650): what follows a scroll of React Native's own scroll views, on Android | [react-native-scrolls](react-native-scrolls/README.md) |
 | [#1651](https://github.com/onejs/one/pull/1651): what Android's mount reads at each publish, on pages whose boxes have no background | [rows](rows/README.md) |
 | What One's iOS host does of its own: frosted glass, rows with native controls, and borders | [ios](ios/README.md) |
-| One's Android host: pages that change, what each frame costs and what the phone shows, on One 3.24.0 | [android-host](android-host/README.md) |
 | How wide One lays a flex box out whose width comes from what it holds, beside browsers | [layout](layout/README.md) |
+| One's Android host: pages that change, what each frame costs and what the phone shows, on One 3.24.0 and 3.26.0 | [android-host](android-host/README.md) |
