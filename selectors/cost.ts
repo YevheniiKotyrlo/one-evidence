@@ -1,5 +1,9 @@
 // onejs/one: what the compile of a look-up and of an animate() costs on two checkouts, taken in turns in one process.
-// Run: NODE_PATH=<a node_modules with css-tree 3.2.1> BUN_JSC_useJIT=0 bun cost.ts <main's source folder> <the branch's>
+// Run: NODE_PATH=<a node_modules with the css-tree One uses> BUN_JSC_useJIT=0 bun cost.ts <main's source folder> <the branch's>
+process.on('uncaughtException', (error) => {
+  console.error(error)
+  process.exit(2)
+})
 const load = async (source: string) => {
   const runtime = `${source}/packages/one-runtime/src/core/web`
   const { compileDOMSelector } = await import(`${runtime}/pcss-compile.ts`)
