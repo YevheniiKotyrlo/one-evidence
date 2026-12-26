@@ -24,6 +24,8 @@ type Holds = 'box' | 'image' | 'text' | 'letters' | 'child' | 'scroller' | 'fiel
 interface Look {
   readonly name: string
   readonly style: CSSProperties
+  /** What the look comes from in the second box, where that is not the look all others come from. */
+  readonly from?: CSSProperties
   readonly holds?: Holds
   readonly seen: readonly Seen[]
 }
@@ -87,6 +89,24 @@ const grounds: readonly Look[] = [
   { name: 'content-box, a color', style: { padding: 8, backgroundColor: 'red', backgroundClip: 'content-box' }, seen: [at(4, 20, white), at(24, 20, red)] },
   { name: 'text over an image', style: { color: 'transparent', backgroundImage: 'linear-gradient(blue, blue), linear-gradient(red, red)', backgroundSize: '100% 50%, 100% 100%', backgroundRepeat: 'no-repeat', backgroundClip: 'text' }, holds: 'letters', seen: [[0, 0, 48, 20, blue], [0, 20, 48, 20, red], [0, 0, 3, 3, blue, 'none']] },
 ]
+const cyan: Color = [0, 255, 255]
+const inRed: CSSProperties = { backgroundColor: 'red' }
+/** Where a background ends inside its box, layers that blend, and a blur that a clip or a mask cuts after it. */
+const insides: readonly Look[] = [
+  { name: 'padding-box, a color', style: { ...inRed, border: '6px solid rgba(0, 0, 0, 0.5)', backgroundClip: 'padding-box' }, seen: [at(3, 20, gray), at(24, 20, red)] },
+  { name: 'padding-box, round', style: { ...inRed, border: '6px solid transparent', borderRadius: 16, backgroundClip: 'padding-box' }, seen: [at(24, 20, red), at(3, 20, white), at(7, 7, white)] },
+  { name: 'a gradient, round', style: { border: '6px solid transparent', borderRadius: 16, backgroundImage: 'linear-gradient(red, red)', backgroundClip: 'padding-box' }, seen: [at(24, 20, red), at(3, 20, white), at(7, 7, white)] },
+  { name: 'a color, from none', style: { ...inRed, border: '6px solid transparent', backgroundClip: 'padding-box' }, from: { border: '6px solid transparent', backgroundClip: 'padding-box' }, seen: [at(3, 20, white), at(24, 20, red)] },
+  { name: 'content-box, a color', style: { ...inRed, padding: 8, backgroundClip: 'content-box' }, seen: [at(4, 20, white), at(24, 20, red)] },
+  { name: 'content-box, round', style: { ...inRed, padding: 8, borderRadius: 16, backgroundClip: 'content-box' }, seen: [at(4, 20, white), at(24, 20, red), at(9, 9, white)] },
+  { name: 'layers that multiply', style: { backgroundImage: 'linear-gradient(yellow, yellow), linear-gradient(cyan, cyan)', backgroundBlendMode: 'multiply' }, seen: [at(24, 20, [0, 255, 0])] },
+  { name: 'blurred, clipped', style: { ...filled, filter: 'blur(3px)', clipPath: 'inset(0 24px 0 0)' }, seen: [at(22, 20, purple), at(25, 20, white)] },
+  { name: 'blurred, masked', style: { ...filled, filter: 'blur(3px)', maskImage: toTheRight }, seen: [at(22, 20, purple), at(25, 20, white)] },
+]
+/** A picture that multiplies the color below it. */
+const lateLayers: readonly Look[] = [
+  { name: 'a late layer', style: { backgroundImage: `url(${late}), linear-gradient(cyan, cyan)`, backgroundSize: '100% 100%', backgroundBlendMode: 'multiply' }, seen: [at(6, 20, [0, 0, 0]), at(42, 20, cyan)] },
+]
 /** The same picture behind a box and as its mask. */
 const lates: readonly Look[] = [
   { name: 'a late picture', style: { backgroundImage: `url(${late})`, backgroundSize: '100% 100%' }, seen: [at(6, 20, [0, 0, 0]), at(42, 20, white)] },
@@ -139,11 +159,11 @@ function Looks({ looks, page }: { readonly looks: readonly Look[]; readonly page
   }, [changed, looks, page])
   return (
     <div className="painted" ref={list}>
-      {looks.map(({ holds, name, style }) => (
+      {looks.map(({ from = before, holds, name, style }) => (
         <div className="painted-pair" key={name}>
           <div className="painted-boxes">
             <Painted holds={holds} style={style} />
-            <Painted holds={holds} style={changed ? style : { ...before, ...(holds === 'letters' ? { color: 'black' } : {}) }} />
+            <Painted holds={holds} style={changed ? style : { ...from, ...(holds === 'letters' ? { color: 'black' } : {}) }} />
           </div>
           <p className="painted-name">{name}</p>
         </div>
@@ -153,14 +173,17 @@ function Looks({ looks, page }: { readonly looks: readonly Look[]; readonly page
 }
 
 /** Boxes that come into a page that stands, so they are drawn before their picture is decoded. */
-function Late() {
-  const [stands, setStands] = useState(false)
-  useEffect(() => {
-    const timer = setTimeout(() => setStands(true), 600)
-    return () => clearTimeout(timer)
-  }, [])
-  return stands ? <Looks looks={lates} page="late" /> : null
-}
+const coming = (page: string, looks: readonly Look[]): Page => ({
+  kind: 'looked at',
+  View: function Coming() {
+    const [stands, setStands] = useState(false)
+    useEffect(() => {
+      const timer = setTimeout(() => setStands(true), 600)
+      return () => clearTimeout(timer)
+    }, [])
+    return stands ? <Looks looks={looks} page={page} /> : null
+  },
+})
 
 /** The same looks in a scroller, whose surface the core's painter draws. A field would give it views again. */
 const scrolled = (page: string, all: readonly Look[]): Page => {
@@ -214,9 +237,12 @@ const twelve = (look: (step: number, index: number) => CSSProperties, inside?: R
 export const pages: Readonly<Record<string, Page>> = {
   cuts: { kind: 'looked at', View: () => <Looks looks={cuts} page="cuts" /> },
   grounds: { kind: 'looked at', View: () => <Looks looks={grounds} page="grounds" /> },
-  late: { kind: 'looked at', View: Late },
+  late: coming('late', lates),
+  insides: { kind: 'looked at', View: () => <Looks looks={insides} page="insides" /> },
+  'late-layers': coming('late-layers', lateLayers),
   'cuts-scrolled': scrolled('cuts-scrolled', cuts),
   'grounds-scrolled': scrolled('grounds-scrolled', grounds),
+  'insides-scrolled': scrolled('insides-scrolled', insides),
   // 200 rows whose button has a label for a screen reader alone, as they come and go, as their labels change and as they stand
   labels: { kind: 'changed', steps: 12, pause: 500, View: ({ step }) => <div className="painted-list">{step % 2 === 1 && labelled('Open')}</div> },
   'labels-change': { kind: 'changed', steps: 12, pause: 300, View: ({ step }) => <div className="painted-list">{labelled(step % 2 === 1 ? 'Open' : 'Close')}</div> },
@@ -230,6 +256,17 @@ export const pages: Readonly<Record<string, Page>> = {
   'mask-beside-moving': { kind: 'played', View: ({ step }) => <><div className="painted-box" style={{ ...filled, transform: `translateX(${swing(step) * 6}px)` }} /><div className="painted-screen">{plain}</div></> },
   'mask-still': { kind: 'looked at', View: () => <div className="painted-screen">{plain}</div> },
   'clip-moves': { kind: 'played', View: twelve((step, index) => ({ ...filled, clipPath: `inset(0 ${swing(step + index * 5)}px 0 0)` })) },
+  // 60 boxes whose color ends at their padding, and takes another value in every frame
+  'edges-tinted': {
+    kind: 'played',
+    View: ({ step }) => (
+      <div className="painted">
+        {range(60).map((index) => (
+          <div className="painted-box" key={index} style={{ border: '4px solid transparent', backgroundColor: `rgb(${(step * 3 + index * 7) % 256}, 80, 160)`, backgroundClip: 'padding-box' }} />
+        ))}
+      </div>
+    ),
+  },
   'mask-fades': { kind: 'played', View: twelve((step, index) => ({ ...filled, maskImage: toTheRight, opacity: swing(step + index * 5) / 40 })) },
   'text-shines': {
     kind: 'played',

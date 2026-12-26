@@ -1,0 +1,2 @@
+{"build": "main", "page": "lifted", "parts": 24, "wrong": 19, "looks": ["in contents", "in contents, z-index", "in contents, isolated", "in contents, see-through", "in contents, moved", "in contents, filtered", "in contents twice", "in contents, sticky", "no height", "no width", "no height, absolute", "shown later", "added later", "positioned later", "scrolls sideways", "from right to left", "scrolls both ways", "reaches up from far below", "fixed, from far below"]}
+{"build": "this", "page": "lifted", "parts": 24, "wrong": 0, "looks": []}

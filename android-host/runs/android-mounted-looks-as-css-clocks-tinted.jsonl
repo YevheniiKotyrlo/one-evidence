@@ -1,0 +1,8 @@
+{"build": "this", "page": "edges-tinted", "round": 1, "main thread ran (ms)": 2545, "mean clock (GHz)": 0.72, "cycles (million)": 1831}
+{"build": "this", "page": "edges-tinted", "round": 2, "main thread ran (ms)": 2478, "mean clock (GHz)": 0.74, "cycles (million)": 1838}
+{"build": "this", "page": "edges-tinted", "round": 3, "main thread ran (ms)": 2638, "mean clock (GHz)": 0.69, "cycles (million)": 1831}
+{"build": "this", "page": "edges-tinted", "round": 4, "main thread ran (ms)": 2502, "mean clock (GHz)": 0.72, "cycles (million)": 1813}
+{"build": "main", "page": "edges-tinted", "round": 1, "main thread ran (ms)": 2625, "mean clock (GHz)": 0.69, "cycles (million)": 1805}
+{"build": "main", "page": "edges-tinted", "round": 2, "main thread ran (ms)": 2559, "mean clock (GHz)": 0.7, "cycles (million)": 1803}
+{"build": "main", "page": "edges-tinted", "round": 3, "main thread ran (ms)": 2589, "mean clock (GHz)": 0.69, "cycles (million)": 1797}
+{"build": "main", "page": "edges-tinted", "round": 4, "main thread ran (ms)": 2588, "mean clock (GHz)": 0.7, "cycles (million)": 1822}

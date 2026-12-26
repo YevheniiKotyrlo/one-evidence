@@ -116,6 +116,57 @@ const Hints: View = () => {
   )
 }
 
+// a French phone number is written two digits at a time
+const grouped = (text: string) => text.replace(/\D/g, '').replace(/(\d\d)(?=\d)/g, '$1 ')
+
+/** A field whose page writes a phone number as it is typed. It tells what it holds, and at Enter empties itself and tells what it held. */
+function Phone({ name, inputMode }: { readonly name: string; readonly inputMode: 'text' | 'numeric' }) {
+  const [phone, setPhone] = useState('')
+  const type = (text: string) => {
+    setPhone(grouped(text))
+    void report({ field: name, holds: grouped(text) })
+  }
+  return (
+    <div className="answer">
+      <input
+        aria-label={name}
+        className="answer-text"
+        inputMode={inputMode}
+        onChange={({ target }) => type(target.value)}
+        onFocus={() => void report({ field: name, focused: true })}
+        onKeyDown={({ key }) => {
+          if (key !== 'Enter') return
+          void report({ field: name, entered: phone })
+          setPhone('')
+        }}
+        type="text"
+        value={phone}
+      />
+    </div>
+  )
+}
+
+/** Two such fields, one of them for digits alone. Says where each stands on the screen, in pixels. */
+const Phones: View = () => {
+  const list = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      for (const field of list.current?.querySelectorAll('input') ?? []) {
+        const { left, top, width, height } = field.getBoundingClientRect()
+        void report({ field: field.getAttribute('aria-label'), at: [left + width / 2, top + height / 2].map((value) => Math.round(value * window.devicePixelRatio)) })
+      }
+      void report({ stands: 'phones' })
+    }, 600)
+    return () => clearTimeout(timer)
+  }, [])
+  return (
+    <div ref={list}>
+      <Phone inputMode="text" name="a text field" />
+      <Phone inputMode="numeric" name="a field of digits" />
+    </div>
+  )
+}
+
 export const pages: Readonly<Record<string, Page>> = {
   // every control changed out of sight and comes into sight by a scroll
   'scrolled-changed': { kind: 'its own', View: scrolled(true) },
@@ -124,4 +175,5 @@ export const pages: Readonly<Record<string, Page>> = {
   'beside-changed': { kind: 'played', View: beside(true) },
   'beside-left': { kind: 'played', View: beside(false) },
   hints: { kind: 'looked at', View: Hints },
+  phones: { kind: 'looked at', View: Phones },
 }

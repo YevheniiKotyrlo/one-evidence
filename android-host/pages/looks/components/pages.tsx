@@ -171,6 +171,7 @@ function Form() {
           <input aria-label={`Text ${at + 1}`} className="look" onChange={ignore} type="text" value={`${changed ? 'new' : 'old'} ${at + 1}`} />
           <input aria-label={`Switch ${at + 1}`} checked={changed} onChange={ignore} type="checkbox" />
           <input aria-label={`Slider ${at + 1}`} className="look-slider" max={100} min={0} onChange={ignore} type="range" value={changed ? 100 : 0} />
+          <progress aria-label={`Progress ${at + 1}`} className="look-progress" max={100} value={changed ? 80 : 20} />
         </div>
       ))}
     </div>

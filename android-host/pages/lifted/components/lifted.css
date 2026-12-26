@@ -1,0 +1,200 @@
+.lifted {
+  height: 560px;
+  overflow-y: auto;
+}
+
+.lifted-shapes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+}
+
+.lifted-pair {
+  width: 100px;
+  height: 56px;
+}
+
+.lifted-name {
+  height: 11px;
+  margin: 0;
+  overflow: hidden;
+  color: #111827;
+  font-size: 8px;
+}
+
+.lifted-contents {
+  display: contents;
+}
+
+.lifted-none {
+  display: none;
+}
+
+.lifted-flat {
+  height: 0;
+}
+
+.lifted-thin {
+  width: 0;
+}
+
+.lifted-block {
+  position: relative;
+  height: 0;
+}
+
+.lifted-moved {
+  position: relative;
+  height: 0;
+  transform: translateX(8px);
+}
+
+.lifted-box {
+  width: 48px;
+  height: 40px;
+  background-color: #663399;
+}
+
+.lifted-positioned {
+  position: relative;
+}
+
+.lifted-ordered {
+  position: relative;
+  z-index: 1;
+}
+
+.lifted-isolated {
+  isolation: isolate;
+}
+
+.lifted-see-through {
+  opacity: 0.95;
+}
+
+.lifted-shifted {
+  transform: translateX(4px);
+}
+
+.lifted-filtered {
+  filter: saturate(1.1);
+}
+
+.lifted-absolute {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.lifted-sticky {
+  position: sticky;
+  top: 0;
+}
+
+.lifted-sideways {
+  width: 96px;
+  height: 40px;
+  overflow-x: auto;
+}
+
+.lifted-wide {
+  display: flex;
+  width: 2400px;
+}
+
+.lifted-both {
+  width: 96px;
+  height: 40px;
+  overflow: auto;
+}
+
+.lifted-large {
+  width: 1200px;
+  height: 1200px;
+  background-color: #663399;
+}
+
+.lifted-room {
+  height: 3000px;
+}
+
+.lifted-row {
+  height: 40px;
+  margin: 0;
+  color: #111827;
+}
+
+.lifted-reaching {
+  position: relative;
+  height: 40px;
+}
+
+.lifted-bar {
+  position: fixed;
+  bottom: 140px;
+  left: 120px;
+}
+
+.lifted-opens {
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  border: 0;
+}
+
+.lifted-popover {
+  position: fixed;
+  inset: auto;
+  bottom: 24px;
+  left: 280px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.lifted-popover-near {
+  bottom: 80px;
+}
+
+.lifted-badge {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 12px;
+  height: 12px;
+  background-color: rebeccapurple;
+}
+
+.lifted-badged {
+  position: relative;
+}
+
+.lifted-list {
+  height: 600px;
+  overflow-y: auto;
+}
+
+.lifted-line {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-sizing: border-box;
+  height: 64px;
+  padding: 8px 12px;
+}
+
+.lifted-crowd {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: 2px;
+  height: 500px;
+  overflow-y: auto;
+}
+
+.lifted-cell {
+  position: relative;
+  width: 9px;
+  height: 9px;
+  background-color: #a0c4ff;
+}
