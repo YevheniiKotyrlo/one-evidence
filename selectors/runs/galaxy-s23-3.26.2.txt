@@ -1,0 +1,19 @@
+system: one v3.26.2, Node v26.12.1, linux x64
+device: samsung SM-S911B, Android 14 (API 34)
+app: a new One app, with this folder's index.tsx as routes/index.tsx and applicationId dev.one.repro.sameselector
+build: Built android · .one/native/android/app.apk · 285937 ms
+play 1 of 3
+right (control): the selector finds the element with the id: true
+one look-up by id: 0 us, by a new selector: 22 us
+WRONG: one look-up by the same selector: 22 us
+result: DEFECT, a selector asked for again costs what a new one does
+play 2 of 3
+right (control): the selector finds the element with the id: true
+one look-up by id: 0 us, by a new selector: 21 us
+WRONG: one look-up by the same selector: 21 us
+result: DEFECT, a selector asked for again costs what a new one does
+play 3 of 3
+right (control): the selector finds the element with the id: true
+one look-up by id: 0 us, by a new selector: 23 us
+WRONG: one look-up by the same selector: 23 us
+result: DEFECT, a selector asked for again costs what a new one does
