@@ -1,7 +1,7 @@
 == main, 27c0c10579
 often 1 a frame: 120 draws, 120 of 120 reads old, ends on 120
 often 3 a frame: 120 draws, 360 of 360 reads old, ends on 360
-idle: 14 ns a call (5 to 50), 0 draws
+idle: 11 ns a call (3 to 134), 0 draws
 layout effect: inside it 0, right after 1, a microtask later 1, a frame later 1, 2 draws
 effect: inside it 0, right after 0, a microtask later 0, a frame later 1, 2 draws
  5 pass
@@ -9,7 +9,7 @@ effect: inside it 0, right after 0, a microtask later 0, a frame later 1, 2 draw
 == the change
 often 1 a frame: 120 draws, 0 of 120 reads old, ends on 120
 often 3 a frame: 360 draws, 0 of 360 reads old, ends on 360
-idle: 32 ns a call (22 to 68), 0 draws
+idle: 40 ns a call (13 to 97), 0 draws
 layout effect: inside it 0, right after 1, a microtask later 1, a frame later 1, 2 draws
 effect: inside it 0, right after 0, a microtask later 1, a frame later 1, 2 draws
  5 pass
