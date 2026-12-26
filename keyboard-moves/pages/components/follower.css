@@ -1,0 +1,13 @@
+.stands-on-the-inset {
+  bottom: env(keyboard-inset-height);
+}
+
+.turning {
+  animation: turn 2s linear infinite;
+}
+
+@keyframes turn {
+  to {
+    transform: rotate(1turn);
+  }
+}
