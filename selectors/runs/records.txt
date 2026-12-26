@@ -1,0 +1,2 @@
+selector: 40000 asked for, 38046 of them again, 3571 records, 3666 refused by main, 0 differ
+keyframes: 40000 asked for, 38000 of them again, 3099 records, 1602 refused by main, 0 differ
