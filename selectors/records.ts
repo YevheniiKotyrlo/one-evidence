@@ -1,5 +1,9 @@
 // onejs/one: the records two checkouts compile of random selectors and keyframes, asked for again in random order, byte for
-// byte. Run: NODE_PATH=<a node_modules with css-tree 3.2.1> bun records.ts <main's source folder> <the branch's> [draws] [seed]
+// byte. Run: NODE_PATH=<a node_modules with the css-tree One uses> bun records.ts <main's source folder> <the branch's> [draws] [seed]
+process.on('uncaughtException', (error) => {
+  console.error(error)
+  process.exit(2)
+})
 const [mainSource, branchSource, draws = '40000', seed = '1331'] = process.argv.slice(2)
 let state = Number(seed)
 const below = (count: number) => {
