@@ -1,6 +1,6 @@
 # Selectors looked up again
 
-What `querySelector()` and `animate()` cost in an app when they are given the same text again, on `main` and with the pull request that keeps their records.
+What `querySelector()` and `animate()` cost in an app when they are given the same text again, with One as released and with the change that keeps their records, the branch `perf/keep-compiled-selectors`.
 
 ## On a phone
 
@@ -9,9 +9,27 @@ What `querySelector()` and `animate()` cost in an app when they are given the sa
 - [One 3.26.2 as released](runs/galaxy-s23-3.26.2.txt), on a Galaxy S23
 - [the same with the change's runtime](runs/galaxy-s23-change.txt)
 
+To run it with the change, put a `one` in front of the installed one that hands `build` to a checkout:
+
+```sh
+git clone --depth 1 https://github.com/YevheniiKotyrlo/one-evidence
+git clone --depth 1 --branch perf/keep-compiled-selectors https://github.com/YevheniiKotyrlo/one one-branch
+(cd one-branch/source && bun install --frozen-lockfile)
+mkdir bin
+cat > bin/one <<ONE
+#!/bin/sh
+case \$1 in
+  build) exec bun "$PWD/one-branch/source/packages/one-v3/bin/one.js" "\$@" ;;
+  *) exec "$(command -v one)" "\$@" ;;
+esac
+ONE
+chmod +x bin/one
+PATH="$PWD/bin:$PATH" node one-evidence/selectors/repro.mjs
+```
+
 ## The compile alone
 
-[`cost.ts`](cost.ts) runs the compilers of two checkouts in turns in one process, 400 rounds of each case: [what it printed](runs/cost.txt).
+[`cost.ts`](cost.ts) runs the compilers of two checkouts in turns in one process, 400 rounds of 20 for each case: [what it printed](runs/cost.txt), with 3.26.2 and the change on it.
 
 ```sh
 NODE_PATH=<a node_modules with the css-tree One uses> BUN_JSC_useJIT=0 bun cost.ts <main>/source <change>/source
