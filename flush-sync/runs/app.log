@@ -1,11 +1,11 @@
 main, 27c0c10579
 $ node repro.mjs
 system: one v3.26.3, Node v26.12.1, linux x64
-app: /tmp/one-flush-sync-rkKWvW/app, with this folder's index.tsx as routes/index.tsx and routes/browser+spa.tsx
-build: Built web · dist · 866 ms
+app: /tmp/one-flush-sync-hgtSQs/app, with this folder's index.tsx as routes/index.tsx and routes/browser+spa.tsx
+build: Built web · dist · 748 ms
 browser: Chromium 161.0.8219.4
-production: one serve at http://127.0.0.1:41431/
-development: one dev at http://127.0.0.1:40405/
+production: one serve at http://127.0.0.1:33827/
+development: one dev at http://127.0.0.1:45257/
 right (control): production, a prerendered page, React DOM: the count as flushSync returned: expected 1, actual 1
 right: production, a prerendered page, One: the count as flushSync returned: expected 1, actual 1
 right (control): production, a page rendered in the browser, React DOM: the count as flushSync returned: expected 1, actual 1
@@ -16,14 +16,14 @@ right (control): development, a page rendered in the browser, React DOM: the cou
 WRONG: development, a page rendered in the browser, One: the count as flushSync returned: expected 1, actual 0
 result: DEFECT, 3 of 8 checks are wrong
 [exit 1]
-the change, 995313439d
+the change, 0940c5a860
 $ node repro.mjs
 system: one v3.26.3, Node v26.12.1, linux x64
-app: /tmp/one-flush-sync-OpjYLu/app, with this folder's index.tsx as routes/index.tsx and routes/browser+spa.tsx
-build: Built web · dist · 1042 ms
+app: /tmp/one-flush-sync-FGEWDz/app, with this folder's index.tsx as routes/index.tsx and routes/browser+spa.tsx
+build: Built web · dist · 795 ms
 browser: Chromium 161.0.8219.4
-production: one serve at http://127.0.0.1:38725/
-development: one dev at http://127.0.0.1:44313/
+production: one serve at http://127.0.0.1:37915/
+development: one dev at http://127.0.0.1:46135/
 right (control): production, a prerendered page, React DOM: the count as flushSync returned: expected 1, actual 1
 right: production, a prerendered page, One: the count as flushSync returned: expected 1, actual 1
 right (control): production, a page rendered in the browser, React DOM: the count as flushSync returned: expected 1, actual 1
