@@ -1,0 +1,52 @@
+the renderer of main, 071d347fea6a
+$ node repro.mjs
+system: one v3.24.0, Node v26.12.1, linux x64
+app: /tmp/one-moved-focus-6kw445/app, with this folder's index.tsx as routes/index.tsx and routes/browser+spa.tsx
+build: Built web · dist · 824 ms
+browser: Chromium 161.0.8219.4
+production: one serve at http://127.0.0.1:46079/
+development: one dev at http://127.0.0.1:37383/
+right (control): production, a prerendered page, React DOM: what holds the focus once its row moved up: expected Banana Move up, actual Banana Move up
+right (control): production, a prerendered page, React DOM: leavings the list heard as its focused row was removed: expected 0, actual 0
+right: production, a prerendered page, One: what holds the focus once its row moved up: expected Banana Move up, actual Banana Move up
+right: production, a prerendered page, One: leavings the list heard as its focused row was removed: expected 0, actual 0
+right (control): production, a page rendered in the browser, React DOM: what holds the focus once its row moved up: expected Banana Move up, actual Banana Move up
+right (control): production, a page rendered in the browser, React DOM: leavings the list heard as its focused row was removed: expected 0, actual 0
+WRONG: production, a page rendered in the browser, One: what holds the focus once its row moved up: expected Banana Move up, actual the page itself
+WRONG: production, a page rendered in the browser, One: leavings the list heard as its focused row was removed: expected 0, actual 1
+right (control): development, a prerendered page, React DOM: what holds the focus once its row moved up: expected Banana Move up, actual Banana Move up
+right (control): development, a prerendered page, React DOM: leavings the list heard as its focused row was removed: expected 0, actual 0
+WRONG: development, a prerendered page, One: what holds the focus once its row moved up: expected Banana Move up, actual the page itself
+WRONG: development, a prerendered page, One: leavings the list heard as its focused row was removed: expected 0, actual 1
+right (control): development, a page rendered in the browser, React DOM: what holds the focus once its row moved up: expected Banana Move up, actual Banana Move up
+right (control): development, a page rendered in the browser, React DOM: leavings the list heard as its focused row was removed: expected 0, actual 0
+WRONG: development, a page rendered in the browser, One: what holds the focus once its row moved up: expected Banana Move up, actual the page itself
+WRONG: development, a page rendered in the browser, One: leavings the list heard as its focused row was removed: expected 0, actual 1
+result: DEFECT, 6 of 16 checks are wrong
+[exit 1]
+the renderer of head, 2b4701000054
+$ node repro.mjs
+system: one v3.24.0, Node v26.12.1, linux x64
+app: /tmp/one-moved-focus-GvjdTT/app, with this folder's index.tsx as routes/index.tsx and routes/browser+spa.tsx
+build: Built web · dist · 827 ms
+browser: Chromium 161.0.8219.4
+production: one serve at http://127.0.0.1:33803/
+development: one dev at http://127.0.0.1:35353/
+right (control): production, a prerendered page, React DOM: what holds the focus once its row moved up: expected Banana Move up, actual Banana Move up
+right (control): production, a prerendered page, React DOM: leavings the list heard as its focused row was removed: expected 0, actual 0
+right: production, a prerendered page, One: what holds the focus once its row moved up: expected Banana Move up, actual Banana Move up
+right: production, a prerendered page, One: leavings the list heard as its focused row was removed: expected 0, actual 0
+right (control): production, a page rendered in the browser, React DOM: what holds the focus once its row moved up: expected Banana Move up, actual Banana Move up
+right (control): production, a page rendered in the browser, React DOM: leavings the list heard as its focused row was removed: expected 0, actual 0
+right: production, a page rendered in the browser, One: what holds the focus once its row moved up: expected Banana Move up, actual Banana Move up
+right: production, a page rendered in the browser, One: leavings the list heard as its focused row was removed: expected 0, actual 0
+right (control): development, a prerendered page, React DOM: what holds the focus once its row moved up: expected Banana Move up, actual Banana Move up
+right (control): development, a prerendered page, React DOM: leavings the list heard as its focused row was removed: expected 0, actual 0
+right: development, a prerendered page, One: what holds the focus once its row moved up: expected Banana Move up, actual Banana Move up
+right: development, a prerendered page, One: leavings the list heard as its focused row was removed: expected 0, actual 0
+right (control): development, a page rendered in the browser, React DOM: what holds the focus once its row moved up: expected Banana Move up, actual Banana Move up
+right (control): development, a page rendered in the browser, React DOM: leavings the list heard as its focused row was removed: expected 0, actual 0
+right: development, a page rendered in the browser, One: what holds the focus once its row moved up: expected Banana Move up, actual Banana Move up
+right: development, a page rendered in the browser, One: leavings the list heard as its focused row was removed: expected 0, actual 0
+result: the focus stayed with its row, and no list heard it leave
+[exit 0]
