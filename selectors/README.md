@@ -14,7 +14,7 @@ What `querySelector()` and `animate()` cost in an app when they are given the sa
 [`cost.ts`](cost.ts) runs the compilers of two checkouts in turns in one process, 400 rounds of each case: [what it printed](runs/cost.txt).
 
 ```sh
-NODE_PATH=<a node_modules with css-tree 3.2.1> BUN_JSC_useJIT=0 bun cost.ts <main>/source <change>/source
+NODE_PATH=<a node_modules with the css-tree One uses> BUN_JSC_useJIT=0 bun cost.ts <main>/source <change>/source
 ```
 
 ## The records, byte for byte
@@ -22,5 +22,5 @@ NODE_PATH=<a node_modules with css-tree 3.2.1> BUN_JSC_useJIT=0 bun cost.ts <mai
 [`records.ts`](records.ts) makes 2,000 random selectors and 2,000 random sets of keyframes, some of them invalid, and asks both checkouts for each kind 40,000 times in random order, under two style schemas in turn. It compares every record and every error: [what it printed](runs/records.txt), with 3.26.3 and the change on it.
 
 ```sh
-NODE_PATH=<a node_modules with css-tree 3.2.1> bun records.ts <main>/source <change>/source
+NODE_PATH=<a node_modules with the css-tree One uses> bun records.ts <main>/source <change>/source
 ```
