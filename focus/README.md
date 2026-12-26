@@ -18,6 +18,6 @@ It puts `index.tsx` into a new One app twice, as a prerendered page and as one r
 ## The runs
 
 - [`runs/app.log`](runs/app.log): the reproducer with One's command run from the source of `main` at 7bd0a5c (3.24.0), and then from that of the pull request.
-- [`runs/cost.log`](runs/cost.log): what each operation takes in the browser on both.
+- [`runs/cost.log`](runs/cost.log): what each operation takes in the browser on both, nine rounds each. [`cost-1.log`](runs/cost-1.log), [`cost-2.log`](runs/cost-2.log) and [`cost-3.log`](runs/cost-3.log) are the three runs of three rounds before it, timed by earlier forms of the same script; WebKit's rows of the first are broken by its clock of whole milliseconds.
 
 [`pictures`](pictures) holds the packing list on both sides, before, between and after two presses of Enter.
