@@ -32,6 +32,10 @@ chmod +x bin/one
 PATH="$PWD/bin:$PATH" node one-evidence/selectors/repro.mjs
 ```
 
+## From an app's start
+
+A look-up costs most right after an app's start, while the code it runs is new. [`start.tsx`](start.tsx) times the first 820 look-ups of a start, each by a selector of its own, or with every other one the same. [`start.mjs`](start.mjs) opens two builds of it in turns, twenty times each, and prints the time of the first 1, 20, 100, 400 and 820: [what it printed](runs/galaxy-s23-start.txt), with One 3.26.3 and with the change on it. The names of the two builds are put in afterwards.
+
 ## The compile alone
 
 [`cost.ts`](cost.ts) runs the compilers of two checkouts in turns in one process, 400 rounds of 20 for each case: [what it printed](runs/cost.txt), with 3.26.2 and the change on it.
