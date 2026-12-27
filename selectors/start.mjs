@@ -2,12 +2,28 @@
 // Each reading is a start of its own: the app is ended, opened, one button tapped once and what the page wrote read. The two apps and
 // the two buttons go in turns, the order of the apps turned about each round.
 // Run: node start.mjs <folder> <rounds>, the folder holding released.apk and change.apk, release builds of start.tsx whose
-// applicationId is dev.one.repro.coldreleased and dev.one.repro.coldchange. Needs adb on the PATH; ANDROID_SERIAL picks the phone.
+// applicationId is dev.one.repro.coldreleased and dev.one.repro.coldchange. Needs adb on the PATH.
+// Environment: ANDROID_SERIAL, read by adb, picks the phone where more than one is attached; the run sets TEMP, TMP and TMPDIR for
+// adb to a folder of its own. The times depend on neither.
+// Exit 0 once every reading is taken, 2 when a step fails.
 import { execFileSync } from 'node:child_process'
-import { join } from 'node:path'
+import { mkdtempSync, rmSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join, resolve } from 'node:path'
 
 const [, , folder, rounds] = process.argv
-const adb = (/** @type {string[]} */ ...args) => execFileSync('adb', args, { encoding: 'utf8', timeout: 60_000, windowsHide: true, maxBuffer: 1 << 26, stdio: 'pipe' })
+const temporary = mkdtempSync(join(resolve(tmpdir()), 'one-start-'))
+const env = { ...process.env, TEMP: temporary, TMP: temporary, TMPDIR: temporary }
+process.on('exit', () => rmSync(temporary, { recursive: true, force: true }))
+/** @param {unknown} error @returns {never} */
+function abort(error) {
+  console.log(`failed: ${error instanceof Error ? error.message : String(error)}`)
+  process.exit(2)
+}
+process.on('uncaughtException', abort)
+process.on('unhandledRejection', abort)
+for (const signal of ['SIGINT', 'SIGTERM', 'SIGHUP', 'SIGQUIT', 'SIGBREAK']) process.on(signal, () => abort(`stopped by ${signal}`))
+const adb = (/** @type {string[]} */ ...args) => execFileSync('adb', args, { encoding: 'utf8', env, timeout: 60_000, windowsHide: true, maxBuffer: 1 << 26, stdio: 'pipe' })
 const marks = [1, 20, 100, 400, 820]
 const buttons = { new: 'All new', mixed: 'Every other one the same' }
 const sides = ['released', 'change']
@@ -58,7 +74,7 @@ for (let round = 0; round < Number(rounds); round++)
           // adb lost the phone: the reading is thrown away and taken again from a fresh start of the app
           console.log(`round ${round + 1}, ${kind}, ${side}: cut, ${String(error).split('\n')[1] ?? String(error).split('\n')[0]}`)
           if (++cut > 10) throw error
-          Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 5000)
+          adb('wait-for-device')
         }
       }
       ;(taken[`${kind} ${side}`] ??= []).push(times)
