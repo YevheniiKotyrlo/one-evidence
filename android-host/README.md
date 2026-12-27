@@ -8,7 +8,7 @@ What each change to One's Android host does to a page that keeps changing, or to
 | `android-boxes-move-without-a-layout`, `android-frames-stay-small-after-a-touch`, `android-late-mask-picture` | 3.26.0 | 7af61b8 |
 | `android-lifted-boxes-keep-their-views` | 3.26.1 | 1ee8851 |
 | `android-unchanged-controls-stay-out` | 3.26.2 | ff8d70e |
-| `android-hoisted-boxes-through-their-scroller` ([#1695](https://github.com/onejs/one/pull/1695)), `android-mounted-looks-as-css` | 3.26.4 | 67e5c4f |
+| `android-hoisted-boxes-through-their-scroller` ([#1695](https://github.com/onejs/one/pull/1695)), `android-mounted-looks-as-css` ([#1699](https://github.com/onejs/one/pull/1699)) | 3.26.4 | 67e5c4f |
 
 ## Running them
 
@@ -91,4 +91,4 @@ It edits the clone it is given. What it printed stands beside it, [on One 3.26.4
 
 [`instructions.txt`](desktop-check/instructions.txt) says what one of its pages takes by itself: `COST_OF=<page> valgrind --tool=cachegrind --cache-sim=no checked/source/hoisted-check/native/abi`. `plain`, `badged` and `labelled` scroll 1,000 rows: without a positioned box, with a badge that is positioned in its row, and with a hidden label. Beside 400 rows one more comes or goes in every frame: `among-plain` and `among-labelled` in their list, `above-labelled` above the list, and `above` too, but without a label of its own. On `left-plain` and `left-labelled` 5,000 rows leave at once, five times. [`turns.txt`](desktop-check/turns.txt) has the time two of them take, where single runs did not tell which build is faster.
 
-[`BackgroundCheck.cpp`](desktop-check/BackgroundCheck.cpp) asks the real `PeachBackground.read` what Android draws of 9,000 random looks of a box, and the real mount when it has to ask again. A color that a `background-clip` ends early comes with the edges css gives it, and each layer that blends with its mode. The sums in its last lines tell whether two builds hand over the other looks word for word. The same script runs it, with `BackgroundCheck.cpp` as its second word. It printed [this on One 3.26.4](desktop-check/background-3.26.4.txt) and [this on `android-mounted-looks-as-css`](desktop-check/background-this.txt).
+[`BackgroundCheck.cpp`](desktop-check/BackgroundCheck.cpp) asks the real `PeachBackground.read` what Android draws of 9,000 random looks of a box, and the real mount when it has to ask again. A color that a `background-clip` ends early comes with the edges css gives it, and each layer that blends with its mode. The sums in its last lines tell whether two builds hand over the other looks word for word. The same script runs it, with `BackgroundCheck.cpp` as its second word. It printed [this on One 3.26.4](desktop-check/background-3.26.4.txt) and [this on the pull request](desktop-check/background-this.txt), [#1699](https://github.com/onejs/one/pull/1699).
