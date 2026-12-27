@@ -1,6 +1,6 @@
 # Percentages
 
-What One's core makes of a limit, a margin or a padding in percent once the container has another size, beside browsers. `main` is One 3.26.4, commit 67e5c4f, and `this` the pull request over it.
+What One's core makes of a limit, a margin or a padding in percent once the container has another size, beside browsers. `main` is One 3.26.4, commit 67e5c4f, and `this` [#1697](https://github.com/onejs/one/pull/1697) over it.
 
 - [`before-after.png`](before-after.png) shows six boxes in percent on an iPhone 12 Pro Max (iOS 27.2.1), each after its container changed, with `main` on the left and `this` on the right.
 - [`random.json`](random.json) holds, for each seed, the pages, those that Chromium, WebKit and Firefox agree on, and those of them that One's core lays out the same with `main` and with `this`. `otherwise after an edit` names the pages, counted from 0, that stand 0.6px or more otherwise than new ones once one of their boxes was made 77px wide, or once it had its own width back. `lost` names those that `main` has right and `this` has not. `wrong after an edit` names those of seed 6 that Yoga alone lays out as the browsers do when new, and not after such an edit.
