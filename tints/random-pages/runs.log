@@ -1,4 +1,5 @@
-== main, 27c0c10579
+$ looks/native/abi  # LooksCheck.cpp on each side, built as README.md says
+== main, 67e5c4f6a1
 plain: 4500 steps; shown otherwise than from the start: 0 placeholders, 0 selections, 6483 controls; 137 elements whose own style is old, 103 controls that show such a style; 3719 fields read, 0 controls named, 0 of them for nothing, 0 frames asked for; told at rest 0
 asking: 4500 steps; shown otherwise than from the start: 871 placeholders, 840 selections, 5891 controls; 64 elements whose own style is old, 51 controls that show such a style; 27320 fields read, 0 controls named, 0 of them for nothing, 0 frames asked for; told at rest 8224
 == the pull request
