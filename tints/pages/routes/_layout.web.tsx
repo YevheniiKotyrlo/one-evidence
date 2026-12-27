@@ -4,7 +4,7 @@ export default function Layout() {
   return (
     <>
       <Head>
-        <title>One speed</title>
+        <title>One tints</title>
         <meta content="width=device-width, initial-scale=1" name="viewport" />
       </Head>
       <Slot />
