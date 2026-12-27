@@ -1,7 +1,8 @@
-// Makes random flex trees, the same for the same seed. Usage: node trees.mjs <seed> <count> [more|across|percents|edges|mixed|mixed-across|mixed-edges] > trees.json
+// Makes random flex trees, the same for the same seed. Usage: node trees.mjs <seed> <count> [more|across|percents|edges|mixed|mixed-across|mixed-edges|across-edges-calculated] > trees.json
 // `more` justifies some containers, gives some boxes limits on their height and some absolute ones a single inset. `across` gives
 // boxes limits in percent on their width, `percents` on both axes, and either gives some containers a height. `edges` gives
-// boxes paddings and margins in percent. `mixed` puts blocks and grids among the flex boxes.
+// boxes paddings and margins in percent. `calculated` writes each of those limits, paddings and margins as a calc() of 6px and
+// the percentage. `mixed` puts blocks and grids among the flex boxes.
 const [seed, count] = process.argv.slice(2, 4).map(Number)
 const kinds = (process.argv[4] ?? '').split('-')
 const more = kinds.includes('more')
@@ -9,6 +10,7 @@ const percents = kinds.includes('percents')
 const across = percents || kinds.includes('across')
 const mixed = kinds.includes('mixed')
 const edges = kinds.includes('edges')
+const part = (percentage) => (kinds.includes('calculated') ? `calc(6px + ${percentage})` : percentage)
 let state = seed >>> 0
 const random = () => {
   state = (state + 0x6d2b79f5) >>> 0
@@ -42,13 +44,13 @@ const item = (parent) => {
   }
   if (more && chance(0.12)) style.minHeight = pick([15, 40, 'min-content'])
   if (more && chance(0.08)) style.maxHeight = pick([15, 40, 'max-content'])
-  if (across && chance(0.3)) style.minWidth = pick(['25%', '50%'])
-  if (across && chance(0.2)) style.maxWidth = pick(['30%', '60%'])
-  if (percents && chance(0.3)) style.minHeight = pick(['25%', '50%'])
-  if (percents && chance(0.2)) style.maxHeight = pick(['30%', '60%'])
-  if (edges && chance(0.3)) style.padding = pick(['3%', '10%'])
-  if (edges && chance(0.25)) style.marginLeft = pick(['5%', '12%', '-4%'])
-  if (edges && chance(0.25)) style.marginRight = pick(['5%', '12%'])
+  if (across && chance(0.3)) style.minWidth = part(pick(['25%', '50%']))
+  if (across && chance(0.2)) style.maxWidth = part(pick(['30%', '60%']))
+  if (percents && chance(0.3)) style.minHeight = part(pick(['25%', '50%']))
+  if (percents && chance(0.2)) style.maxHeight = part(pick(['30%', '60%']))
+  if (edges && chance(0.3)) style.padding = part(pick(['3%', '10%']))
+  if (edges && chance(0.25)) style.marginLeft = part(pick(['5%', '12%', '-4%']))
+  if (edges && chance(0.25)) style.marginRight = part(pick(['5%', '12%']))
   return style
 }
 const block = () => ({ display: 'block', ...(chance(0.3) && { position: 'relative' }) })
