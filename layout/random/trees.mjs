@@ -1,12 +1,14 @@
-// Makes random flex trees, the same for the same seed. Usage: node trees.mjs <seed> <count> [more|across|percents|mixed|mixed-across] > trees.json
+// Makes random flex trees, the same for the same seed. Usage: node trees.mjs <seed> <count> [more|across|percents|edges|mixed|mixed-across|mixed-edges] > trees.json
 // `more` justifies some containers, gives some boxes limits on their height and some absolute ones a single inset. `across` gives
-// boxes limits in percent on their width, `percents` on both axes, and either gives some containers a height. `mixed` puts blocks and grids among the flex boxes.
+// boxes limits in percent on their width, `percents` on both axes, and either gives some containers a height. `edges` gives
+// boxes paddings and margins in percent. `mixed` puts blocks and grids among the flex boxes.
 const [seed, count] = process.argv.slice(2, 4).map(Number)
 const kinds = (process.argv[4] ?? '').split('-')
 const more = kinds.includes('more')
 const percents = kinds.includes('percents')
 const across = percents || kinds.includes('across')
 const mixed = kinds.includes('mixed')
+const edges = kinds.includes('edges')
 let state = seed >>> 0
 const random = () => {
   state = (state + 0x6d2b79f5) >>> 0
@@ -44,6 +46,9 @@ const item = (parent) => {
   if (across && chance(0.2)) style.maxWidth = pick(['30%', '60%'])
   if (percents && chance(0.3)) style.minHeight = pick(['25%', '50%'])
   if (percents && chance(0.2)) style.maxHeight = pick(['30%', '60%'])
+  if (edges && chance(0.3)) style.padding = pick(['3%', '10%'])
+  if (edges && chance(0.25)) style.marginLeft = pick(['5%', '12%', '-4%'])
+  if (edges && chance(0.25)) style.marginRight = pick(['5%', '12%'])
   return style
 }
 const block = () => ({ display: 'block', ...(chance(0.3) && { position: 'relative' }) })

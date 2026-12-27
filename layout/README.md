@@ -17,7 +17,7 @@ node lines.mjs seed-1/trees.json >seed-1/trees.lines
 for browser in chromium webkit firefox; do node browse.mjs $browser seed-1/trees.json >seed-1/$browser.txt; done
 ```
 
-The seeds of the runs are `1 6000`, `2 6000`, `3 6000 more`, `4 6000 mixed`, `5 6000 mixed`, `6 6000 percents` and `8 6000 across`. `unplaced.mjs` takes the trees of seeds 4 and 5 that hold an absolute box, and leaves only the root positioned. A word of a page is a box as wide as the word and 10 px high, so no font has a part in the sizes.
+The seeds of the runs are `1 6000`, `2 6000`, `3 6000 more`, `4 6000 mixed`, `5 6000 mixed`, `6 6000 percents` and `8 6000 across`. [Percentages](../percentages) names more. `unplaced.mjs` takes the trees of seeds 4 and 5 that hold an absolute box, and leaves only the root positioned. A word of a page is a box as wide as the word and 10 px high, so no font has a part in the sizes.
 
 `lay.inc` lays the same pages out with One's core. In `source/packages/peach-engine/core-abi/closure/host.cpp` it takes the place of `contract()` and all below it. Build that as the contract is built, with `bun core-abi/closure/build.ts native abi`, then:
 
