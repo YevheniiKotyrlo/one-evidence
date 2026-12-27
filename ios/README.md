@@ -74,7 +74,7 @@ for change in still styled grown; do valgrind --tool=callgrind --toggle-collect=
 | pull request | runs |
 | --- | --- |
 | perf(ios): draw frosted glass only once it changes | [ios-glass-is-drawn-once-it-changes.jsonl](runs/ios-glass-is-drawn-once-it-changes.jsonl) |
-| perf(ios): take a row with a native control off the screen | [ios-rows-with-native-controls-leave-the-screen.jsonl](runs/ios-rows-with-native-controls-leave-the-screen.jsonl) |
+| [#1686](https://github.com/onejs/one/pull/1686) perf(ios): take a row with a native control off the screen | [ios-rows-with-native-controls-leave-the-screen.jsonl](runs/ios-rows-with-native-controls-leave-the-screen.jsonl) |
 | [#1638](https://github.com/onejs/one/pull/1638) perf(ios): share a border's pictures among boxes alike | [ios-border-sides-share-their-picture.jsonl](runs/ios-border-sides-share-their-picture.jsonl) |
 
 [`pictures`](pictures) are charts of those runs, and pages photographed on the iPhone with `main` on the left.
