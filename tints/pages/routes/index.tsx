@@ -1,10 +1,8 @@
 import { useSearchParams } from 'one'
-import { Menu } from '../components/Menu'
-import { Run } from '../components/Run'
+import { pages } from '../components/pages'
 
-/** Runs the pages `only` names, comma-separated, or lists them all. Each line of a run carries the `run` its address gives it. */
+/** The page that `only` names. */
 export default function Index() {
-  const search = useSearchParams()
-  const [only, run] = [search.get('only'), search.get('run')]
-  return only === null ? <Menu /> : <Run key={`${only} ${run}`} names={only} run={run} />
+  const Page = pages[useSearchParams().get('only') ?? 'tinted']
+  return <main className="stage">{Page ? <Page /> : null}</main>
 }
