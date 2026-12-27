@@ -64,7 +64,12 @@ for (let round = 0; round < Number(rounds); round++)
       ;(taken[`${kind} ${side}`] ??= []).push(times)
       console.log(`round ${round + 1}, ${kind}, ${side}: ${times.join(' ')}`)
     }
-const at = (/** @type {number[]} */ values, /** @type {number} */ share) => values.toSorted((a, b) => a - b)[Math.floor((values.length - 1) * share)]
+const at = (/** @type {number[]} */ values, /** @type {number} */ share) => {
+  const sorted = values.toSorted((a, b) => a - b)
+  const place = (sorted.length - 1) * share
+  const below = Math.floor(place)
+  return Math.round(sorted[below] + (sorted[Math.ceil(place)] - sorted[below]) * (place - below))
+}
 console.log(`us the first ${marks.join(', ')} look-ups after the start take, the median of ${rounds} starts and its quartiles`)
 for (const [name, rows] of Object.entries(taken))
   console.log(`${name}: ${marks.map((_, mark) => rows.map((row) => row[mark])).map((column) => `${at(column, 0.5)} (${at(column, 0.25)}-${at(column, 0.75)})`).join(' | ')}`)
