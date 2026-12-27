@@ -1,0 +1,7 @@
+$ python3 compare.py main.txt kept.txt this.txt phones.txt
+2000 pages, 22636 pictures, 920 pages with an <img> and a border of one file
+the change draws another picture than main on 0 of the 1080 others
+a border loses its raster to an <img> on 176 pages on main, on 0 with the change
+rasters of an SVG: 8772 on main, 8912 with the change, more on 0 of the others
+with the image a phone takes the change draws another picture on 0 pages
+[exit 0]

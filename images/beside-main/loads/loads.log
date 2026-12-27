@@ -1,0 +1,25 @@
+main is 67e5c4f6a1, this 647370530a
+$ bash loads.sh main this 4000
+ascii: 4000 runs, 35977 images shown, 6820 found at hand; 0 runs differ
+  main, a short address: 318 bytes a load on the main thread, 106049 loads
+  main, a long one: 60296 bytes a load on the main thread, 53848 loads
+  the change, a short address: 318 bytes a load on the main thread, 106049 loads
+  the change, a long one: 60296 bytes a load on the main thread, 53848 loads
+wide: 4000 runs, 36065 images shown, 6956 found at hand; 0 runs differ
+  main, a short address: 564 bytes a load on the main thread, 35954 loads
+  main, a long one: 336321 bytes a load on the main thread, 124085 loads
+  the change, a short address: 322 bytes a load on the main thread, 35954 loads
+  the change, a long one: 77785 bytes a load on the main thread, 124085 loads
+[exit 0]
+$ JAVA_FLAGS=-Xint bash loads.sh main this 200
+ascii: 200 runs, 1841 images shown, 361 found at hand; 0 runs differ
+  main, a short address: 352 bytes a load on the main thread, 5311 loads
+  main, a long one: 60298 bytes a load on the main thread, 2750 loads
+  the change, a short address: 353 bytes a load on the main thread, 5311 loads
+  the change, a long one: 60298 bytes a load on the main thread, 2750 loads
+wide: 200 runs, 1806 images shown, 335 found at hand; 0 runs differ
+  main, a short address: 568 bytes a load on the main thread, 1855 loads
+  main, a long one: 339245 bytes a load on the main thread, 6241 loads
+  the change, a short address: 323 bytes a load on the main thread, 1855 loads
+  the change, a long one: 78289 bytes a load on the main thread, 6241 loads
+[exit 0]

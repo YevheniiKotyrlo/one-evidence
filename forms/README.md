@@ -4,7 +4,7 @@
 
 ## Running them
 
-With One 3.22.0, 3.23.0 or 3.24.0, from an empty folder:
+With One 3.22.0, 3.23.0, 3.24.0 or 3.26.2, from an empty folder:
 
 ```sh
 git clone --depth 1 https://github.com/YevheniiKotyrlo/one-evidence
@@ -47,6 +47,7 @@ A change comes 300 to 600 ms after the last one was drawn.
 | `controls` | text fields, a `textarea`, a `select`, checkboxes and sliders take another look far below what shows, and are scrolled to for a picture |
 | `rows`, `rows-held`, `article` | 120 rows with a button in each, 120 with a picture and a checkbox in each, and 40 paragraphs come and go |
 | `left`, `returned` | a branch with a fixed box, a field, a slider, an open `<details>` and 40 such rows comes and goes, and ends gone or there |
+| `drawings`, `photos` | a list of 40 SVG images with `data:` addresses of 1 KB, and one of 40 photographs with addresses of 440 KB, goes down and up 30 px in each animation frame, with eight of them mounted |
 
 ## The runs
 
@@ -59,5 +60,8 @@ A change comes 300 to 600 ms after the last one was drawn.
 | [#1629](https://github.com/onejs/one/pull/1629) perf(native): lay the page out once for fields that change together | [fields-that-change-together-lay-out-once.jsonl](runs/fields-that-change-together-lay-out-once.jsonl) |
 | [#1630](https://github.com/onejs/one/pull/1630) perf(native): take a field's text from the core's own answer | [text-fields-ask-the-core-once.jsonl](runs/text-fields-ask-the-core-once.jsonl) |
 | [#1628](https://github.com/onejs/one/pull/1628) perf(android): release a removed list over later turns | [android-removed-lists-release-later.jsonl](runs/android-removed-lists-release-later.jsonl) |
+| perf(native): drop an SVG image's second raster and Java's whole-address hash | [android-pictures-scroll-frames.jsonl](runs/android-pictures-scroll-frames.jsonl), [android-pictures-scroll-memory.jsonl](runs/android-pictures-scroll-memory.jsonl) |
+
+The readings of memory are what `adb shell dumpsys meminfo dev.one.repro.speed` says, in KB: `scrolling`, three times as the list moves, `gone`, once its page has gone, and `left`, once Android has stopped the app for the home screen. In the last two files `main` is One 3.26.2 as released.
 
 [`pictures`](pictures) are charts of those runs, and `controls` photographed on an iPhone 12 Pro Max (iOS 27.2.1), One 3.22.0 as released on the left.
