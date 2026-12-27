@@ -1,11 +1,12 @@
-// Makes random flex trees, the same for the same seed. Usage: node trees.mjs <seed> <count> [more|across|percents|mixed] > trees.json
+// Makes random flex trees, the same for the same seed. Usage: node trees.mjs <seed> <count> [more|across|percents|mixed|mixed-across] > trees.json
 // `more` justifies some containers, gives some boxes limits on their height and some absolute ones a single inset. `across` gives
 // boxes limits in percent on their width, `percents` on both axes, and either gives some containers a height. `mixed` puts blocks and grids among the flex boxes.
 const [seed, count] = process.argv.slice(2, 4).map(Number)
-const more = process.argv[4] === 'more'
-const percents = process.argv[4] === 'percents'
-const across = percents || process.argv[4] === 'across'
-const mixed = process.argv[4] === 'mixed'
+const kinds = (process.argv[4] ?? '').split('-')
+const more = kinds.includes('more')
+const percents = kinds.includes('percents')
+const across = percents || kinds.includes('across')
+const mixed = kinds.includes('mixed')
 let state = seed >>> 0
 const random = () => {
   state = (state + 0x6d2b79f5) >>> 0
