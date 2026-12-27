@@ -4,7 +4,7 @@
 // Run: node start.mjs <folder> <rounds>, the folder holding released.apk and change.apk, release builds of start.tsx whose
 // applicationId is dev.one.repro.coldreleased and dev.one.repro.coldchange. Needs adb on the PATH.
 // Environment: ANDROID_SERIAL, read by adb, picks the phone where more than one is attached; the run sets TEMP, TMP and TMPDIR for
-// adb to a folder of its own. The times depend on neither.
+// adb to a folder of its own. The verdict, the times it prints, depends on neither.
 // Exit 0 once every reading is taken, 2 when a step fails.
 import { execFileSync } from 'node:child_process'
 import { mkdtempSync, rmSync } from 'node:fs'
