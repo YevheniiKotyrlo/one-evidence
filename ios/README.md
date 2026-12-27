@@ -4,7 +4,7 @@
 
 ## Running them
 
-With One 3.26.0, from an empty folder:
+With One 3.26.3, from an empty folder:
 
 ```sh
 git clone --depth 1 https://github.com/YevheniiKotyrlo/one-evidence
@@ -45,7 +45,7 @@ Each page logs a line of JSON as it ends, and the lines stand on the screen once
 
 ## The runs
 
-[`runs`](runs) holds a line for each page of each round, with its `device`, its `build` and its `round`. The builds are for release and ran in turns, every other round in reverse, after one round that is not kept. `main` is 7ac10d6 (One 3.23.0) for #1638, 7bd0a5c (One 3.24.0) for the glass and 7af61b8 (One 3.26.0) for the rows, and `this` is the pull request alone. `safari` is One's web build.
+[`runs`](runs) holds a line for each page of each round, with its `device`, its `build` and its `round`. The builds are for release and ran in turns, every other round in reverse, after one round that is not kept. `main` is 7ac10d6 (One 3.23.0) for #1638, 7bd0a5c (One 3.24.0) for the glass and 27c0c10 (One 3.26.3) for the rows, and `this` is the pull request alone. `safari` is One's web build.
 
 | pull request | runs |
 | --- | --- |
