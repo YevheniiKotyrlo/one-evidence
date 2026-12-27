@@ -8,7 +8,7 @@ What each change to One's Android host does to a page that keeps changing, or to
 | `android-boxes-move-without-a-layout`, `android-frames-stay-small-after-a-touch`, `android-late-mask-picture` | 3.26.0 | 7af61b8 |
 | `android-lifted-boxes-keep-their-views` | 3.26.1 | 1ee8851 |
 | `android-unchanged-controls-stay-out` | 3.26.2 | ff8d70e |
-| `android-hoisted-boxes-through-their-scroller`, `android-mounted-looks-as-css` | 3.26.4 | 67e5c4f |
+| `android-hoisted-boxes-through-their-scroller` ([#1695](https://github.com/onejs/one/pull/1695)), `android-mounted-looks-as-css` | 3.26.4 | 67e5c4f |
 
 ## Running them
 
@@ -87,7 +87,7 @@ git -C checked checkout 67e5c4f6a1
 bash one-evidence/android-host/desktop-check/hoisted-check.sh checked
 ```
 
-It edits the clone it is given. What it printed stands beside it: [One 3.26.4](desktop-check/3.26.4.txt) and [the pull request](desktop-check/this.txt). Its times are of one run each and differ from run to run. The instructions below do so by about a percent.
+It edits the clone it is given. What it printed stands beside it, [on One 3.26.4](desktop-check/3.26.4.txt) and [on the pull request](desktop-check/this.txt), [#1695](https://github.com/onejs/one/pull/1695). Its times are of one run each and differ from run to run. The instructions below do so by about a percent.
 
 [`instructions.txt`](desktop-check/instructions.txt) says what one of its pages takes by itself: `COST_OF=<page> valgrind --tool=cachegrind --cache-sim=no checked/source/hoisted-check/native/abi`. `plain`, `badged` and `labelled` scroll 1,000 rows: without a positioned box, with a badge that is positioned in its row, and with a hidden label. Beside 400 rows one more comes or goes in every frame: `among-plain` and `among-labelled` in their list, `above-labelled` above the list, and `above` too, but without a label of its own. On `left-plain` and `left-labelled` 5,000 rows leave at once, five times. [`turns.txt`](desktop-check/turns.txt) has the time two of them take, where single runs did not tell which build is faster.
 
