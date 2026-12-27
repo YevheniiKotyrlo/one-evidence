@@ -1,3 +1,15 @@
+body {
+  margin: 0;
+}
+
+.stage {
+  box-sizing: border-box;
+  height: 100vh;
+  padding: 120px 16px 0;
+  overflow: hidden;
+  background-color: white;
+}
+
 .tints {
   display: flex;
   flex-direction: column;
@@ -38,7 +50,7 @@
 .unnamed {
   width: 240px;
   padding: 8px;
-  background-color: white;
+  background-color: #bae6fd;
   color: black;
   font-size: 16px;
 }
