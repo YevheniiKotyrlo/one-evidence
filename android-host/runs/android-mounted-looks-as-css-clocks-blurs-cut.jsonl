@@ -1,8 +1,8 @@
-{"build": "this", "page": "blurs-cut", "round": 1, "main thread ran (ms)": 829, "mean clock (GHz)": 2.06, "cycles (million)": 1707}
-{"build": "this", "page": "blurs-cut", "round": 2, "main thread ran (ms)": 1220, "mean clock (GHz)": 1.25, "cycles (million)": 1522}
-{"build": "this", "page": "blurs-cut", "round": 3, "main thread ran (ms)": 1130, "mean clock (GHz)": 1.31, "cycles (million)": 1477}
-{"build": "this", "page": "blurs-cut", "round": 4, "main thread ran (ms)": 1213, "mean clock (GHz)": 1.25, "cycles (million)": 1517}
-{"build": "main", "page": "blurs-cut", "round": 1, "main thread ran (ms)": 1074, "mean clock (GHz)": 1.19, "cycles (million)": 1284}
-{"build": "main", "page": "blurs-cut", "round": 2, "main thread ran (ms)": 1032, "mean clock (GHz)": 1.23, "cycles (million)": 1269}
-{"build": "main", "page": "blurs-cut", "round": 3, "main thread ran (ms)": 1059, "mean clock (GHz)": 1.21, "cycles (million)": 1279}
-{"build": "main", "page": "blurs-cut", "round": 4, "main thread ran (ms)": 1044, "mean clock (GHz)": 1.21, "cycles (million)": 1262}
+{"build": "this", "page": "blurs-cut", "round": 1, "main thread ran (ms)": 1126, "mean clock (GHz)": 1.3, "cycles (million)": 1463}
+{"build": "this", "page": "blurs-cut", "round": 2, "main thread ran (ms)": 1194, "mean clock (GHz)": 1.26, "cycles (million)": 1502}
+{"build": "this", "page": "blurs-cut", "round": 3, "main thread ran (ms)": 1175, "mean clock (GHz)": 1.25, "cycles (million)": 1466}
+{"build": "this", "page": "blurs-cut", "round": 4, "main thread ran (ms)": 1098, "mean clock (GHz)": 1.34, "cycles (million)": 1471}
+{"build": "main", "page": "blurs-cut", "round": 1, "main thread ran (ms)": 1068, "mean clock (GHz)": 1.22, "cycles (million)": 1302}
+{"build": "main", "page": "blurs-cut", "round": 2, "main thread ran (ms)": 1051, "mean clock (GHz)": 1.21, "cycles (million)": 1276}
+{"build": "main", "page": "blurs-cut", "round": 3, "main thread ran (ms)": 1098, "mean clock (GHz)": 1.18, "cycles (million)": 1299}
+{"build": "main", "page": "blurs-cut", "round": 4, "main thread ran (ms)": 1034, "mean clock (GHz)": 1.22, "cycles (million)": 1266}

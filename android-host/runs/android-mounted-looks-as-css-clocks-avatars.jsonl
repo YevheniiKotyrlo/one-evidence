@@ -1,8 +1,8 @@
-{"build": "this", "page": "avatars", "round": 1, "main thread ran (ms)": 1326, "mean clock (GHz)": 0.72, "cycles (million)": 949}
-{"build": "this", "page": "avatars", "round": 2, "main thread ran (ms)": 1305, "mean clock (GHz)": 0.74, "cycles (million)": 965}
-{"build": "this", "page": "avatars", "round": 3, "main thread ran (ms)": 1309, "mean clock (GHz)": 0.72, "cycles (million)": 945}
-{"build": "this", "page": "avatars", "round": 4, "main thread ran (ms)": 1287, "mean clock (GHz)": 0.73, "cycles (million)": 940}
-{"build": "main", "page": "avatars", "round": 1, "main thread ran (ms)": 1281, "mean clock (GHz)": 0.74, "cycles (million)": 953}
-{"build": "main", "page": "avatars", "round": 2, "main thread ran (ms)": 1311, "mean clock (GHz)": 0.71, "cycles (million)": 931}
-{"build": "main", "page": "avatars", "round": 3, "main thread ran (ms)": 1295, "mean clock (GHz)": 0.72, "cycles (million)": 931}
-{"build": "main", "page": "avatars", "round": 4, "main thread ran (ms)": 1302, "mean clock (GHz)": 0.72, "cycles (million)": 942}
+{"build": "this", "page": "avatars", "round": 1, "main thread ran (ms)": 1275, "mean clock (GHz)": 0.73, "cycles (million)": 936}
+{"build": "this", "page": "avatars", "round": 2, "main thread ran (ms)": 1315, "mean clock (GHz)": 0.71, "cycles (million)": 934}
+{"build": "this", "page": "avatars", "round": 3, "main thread ran (ms)": 1319, "mean clock (GHz)": 0.71, "cycles (million)": 939}
+{"build": "this", "page": "avatars", "round": 4, "main thread ran (ms)": 1329, "mean clock (GHz)": 0.71, "cycles (million)": 940}
+{"build": "main", "page": "avatars", "round": 1, "main thread ran (ms)": 1315, "mean clock (GHz)": 0.73, "cycles (million)": 961}
+{"build": "main", "page": "avatars", "round": 2, "main thread ran (ms)": 1313, "mean clock (GHz)": 0.71, "cycles (million)": 938}
+{"build": "main", "page": "avatars", "round": 3, "main thread ran (ms)": 1277, "mean clock (GHz)": 0.74, "cycles (million)": 942}
+{"build": "main", "page": "avatars", "round": 4, "main thread ran (ms)": 1318, "mean clock (GHz)": 0.72, "cycles (million)": 950}
