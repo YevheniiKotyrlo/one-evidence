@@ -5,6 +5,7 @@
   "agreed": 5373,
   "main": 5202,
   "this": 5202,
+  "lost": [],
   "otherwise after an edit": {
    "main": [
     3364
@@ -17,7 +18,8 @@
   "pages": 6000,
   "agreed": 5422,
   "main": 5267,
-  "this": 5267
+  "this": 5267,
+  "lost": []
  },
  {
   "seed": "3-more",
@@ -25,6 +27,7 @@
   "agreed": 5111,
   "main": 4915,
   "this": 4915,
+  "lost": [],
   "otherwise after an edit": {
    "main": [
     1473,
@@ -39,6 +42,7 @@
   "agreed": 5460,
   "main": 5357,
   "this": 5357,
+  "lost": [],
   "otherwise after an edit": {
    "main": [
     816,
@@ -71,7 +75,8 @@
   "pages": 6000,
   "agreed": 5491,
   "main": 5385,
-  "this": 5385
+  "this": 5385,
+  "lost": []
  },
  {
   "seed": "6-percents",
@@ -79,6 +84,7 @@
   "agreed": 5386,
   "main": 4163,
   "this": 5101,
+  "lost": [],
   "otherwise after an edit": {
    "main": [
     19,
@@ -592,7 +598,8 @@
   "pages": 1664,
   "agreed": 1409,
   "main": 1096,
-  "this": 1096
+  "this": 1096,
+  "lost": []
  },
  {
   "seed": "8-across",
@@ -600,6 +607,7 @@
   "agreed": 5415,
   "main": 5219,
   "this": 5262,
+  "lost": [],
   "otherwise after an edit": {
    "main": [
     1,
@@ -984,6 +992,7 @@
   "agreed": 5346,
   "main": 5249,
   "this": 5254,
+  "lost": [],
   "otherwise after an edit": {
    "main": [
     36,
@@ -1239,6 +1248,9 @@
   "agreed": 5326,
   "main": 4745,
   "this": 5162,
+  "lost": [
+   3148
+  ],
   "otherwise after an edit": {
    "main": [
     8,
@@ -1937,6 +1949,7 @@
   "agreed": 4810,
   "main": 4627,
   "this": 4733,
+  "lost": [],
   "otherwise after an edit": {
    "main": [
     14,
@@ -2610,6 +2623,7 @@
   "agreed": 5350,
   "main": 3569,
   "this": 5213,
+  "lost": [],
   "otherwise after an edit": {
    "main": [
     13,

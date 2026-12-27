@@ -1,0 +1,98 @@
+== instructions of a layout, every text changed
+article css            main 110571768, this 108383100: -2.0%; texts asked 2400+4080, 2400+4080
+article react-native   main 100442252, this 98086187: -2.3%; texts asked 2784+0, 2784+0
+chat css               main 50989784, this 50472822: -1.0%; texts asked 1200+1938, 1200+1938
+chat react-native      main 40582920, this 39678749: -2.2%; texts asked 1200+0, 1200+0
+feed css               main 172210770, this 170152650: -1.2%; texts asked 4680+3240, 4680+3240
+feed react-native      main 142298497, this 140086576: -1.6%; texts asked 2880+0, 2880+0
+form css               main 14026110, this 13800905: -1.6%; texts asked 606+726, 606+726
+form react-native      main 9990073, this 9762773: -2.3%; texts asked 606+0, 606+0
+list css               main 88536597, this 87310877: -1.4%; texts asked 3600+3600, 3600+3600
+list react-native      main 72205799, this 70969318: -1.7%; texts asked 3600+0, 3600+0
+month css              main 9203188, this 9085814: -1.3%; texts asked 492+0, 492+0
+month react-native     main 7382298, this 7283491: -1.3%; texts asked 309+0, 309+0
+
+== the same with every padding and margin in percent
+articlepct css         main 110683875, this 109657994: -0.9%; texts asked 2400+4080, 2400+4080
+articlepct react-native main 100803335, this 98472479: -2.3%; texts asked 2784+0, 2784+0
+chatpct css            main 51022211, this 50505364: -1.0%; texts asked 1200+1938, 1200+1938
+chatpct react-native   main 40611747, this 39707585: -2.2%; texts asked 1200+0, 1200+0
+feedpct css            main 172218690, this 170400810: -1.1%; texts asked 4680+3240, 4680+3240
+feedpct react-native   main 142306417, this 140097736: -1.6%; texts asked 2880+0, 2880+0
+formpct css            main 14029017, this 13887127: -1.0%; texts asked 606+726, 606+726
+formpct react-native   main 9991540, this 9764969: -2.3%; texts asked 606+0, 606+0
+listpct css            main 88560597, this 88135677: -0.5%; texts asked 3600+3600, 3600+3600
+listpct react-native   main 72229799, this 71004118: -1.7%; texts asked 3600+0, 3600+0
+monthpct css           main 9209857, this 9292071: +0.9%; texts asked 492+0, 492+0
+monthpct react-native  main 7388665, this 7292261: -1.3%; texts asked 309+0, 309+0
+
+== instructions of a layout, one text changed
+article css            main 62091208, this 61267643: -1.3%; texts asked 836+1546, 836+1546
+article react-native   main 48441257, this 47575049: -1.8%; texts asked 970+0, 970+0
+chat css               main 49990975, this 49725352: -0.5%; texts asked 430+742, 430+742
+chat react-native      main 38109487, this 37702535: -1.1%; texts asked 430+0, 430+0
+feed css               main 96413748, this 95601908: -0.8%; texts asked 1680+1230, 1680+1230
+feed react-native      main 69784901, this 68918954: -1.2%; texts asked 990+0, 990+0
+form css               main 14189827, this 14067260: -0.9%; texts asked 240+337, 240+337
+form react-native      main 9797584, this 9675953: -1.2%; texts asked 240+0, 240+0
+list css               main 99265197, this 98678097: -0.6%; texts asked 1230+1270, 1230+1270
+list react-native      main 73155587, this 72600740: -0.8%; texts asked 1230+0, 1230+0
+month css              main 9093494, this 9046465: -0.5%; texts asked 212+0, 212+0
+month react-native     main 6473975, this 6437335: -0.6%; texts asked 133+0, 133+0
+
+== the same with every padding and margin in percent
+articlepct css         main 62132356, this 61790688: -0.5%; texts asked 836+1546, 836+1546
+articlepct react-native main 48566717, this 47711123: -1.8%; texts asked 970+0, 970+0
+chatpct css            main 50003674, this 49749102: -0.5%; texts asked 430+742, 430+742
+chatpct react-native   main 38120806, this 37713947: -1.1%; texts asked 430+0, 430+0
+feedpct css            main 96417048, this 96966428: +0.6%; texts asked 1680+1230, 1680+1230
+feedpct react-native   main 69788201, this 68955734: -1.2%; texts asked 990+0, 990+0
+formpct css            main 14191342, this 14123707: -0.5%; texts asked 240+337, 240+337
+formpct react-native   main 9798439, this 9677315: -1.2%; texts asked 240+0, 240+0
+listpct css            main 99273797, this 103203517: +4.0%; texts asked 1230+1270, 1230+1270
+listpct react-native   main 73164187, this 72720940: -0.6%; texts asked 1230+0, 1230+0
+monthpct css           main 9099377, this 9210024: +1.2%; texts asked 212+0, 212+0
+monthpct react-native  main 6478244, this 6444205: -0.5%; texts asked 133+0, 133+0
+
+== instructions of a layout of columns that fill one another, 8, 16 and 32 deep, a limit of the height in each
+filled16 css           main 1992518, this 2034261: +2.1%; texts asked 96+93, 96+93
+filled16 react-native  main 1444043, this 1394882: -3.4%; texts asked 96+0, 96+0
+filled32 css           main 4015283, this 4197994: +4.6%; texts asked 192+189, 192+189
+filled32 react-native  main 2892632, this 2794367: -3.4%; texts asked 192+0, 192+0
+filled8 css            main 986150, this 994561: +0.9%; texts asked 48+45, 48+45
+filled8 react-native   main 724763, this 700154: -3.4%; texts asked 48+0, 48+0
+
+== instructions of a commit with its layout and its frame, in the whole core
+list      375335282, 374825091: -0.1%; every box the same
+form      51690919, 51607415: -0.2%; every box the same
+month     28997893, 28952824: -0.2%; every box the same
+feed      356678512, 355969076: -0.2%; every box the same
+chat      209708822, 209491416: -0.1%; every box the same
+article   273818403, 273061540: -0.3%; every box the same
+settings  49360957, 49308267: -0.1%; every box the same
+cards     56172814, 56022479: -0.3%; every box the same
+held      54707709, 54559258: -0.3%; every box the same
+calendar  31456556, 31378132: -0.2%; every box the same
+
+== instructions of a change of every text of the pages the phones play, in the whole core
+list   26712596, 26667412 a change: -0.2%; every box the same
+form   12331310, 12299519 a change: -0.3%; every box the same
+month  13371883, 13334555 a change: -0.3%; every box the same
+cards  28486563, 28384868 a change: -0.4%; every box the same
+held   26935543, 26836802 a change: -0.4%; every box the same
+
+== texts asked for a size on random pages in percent
+seed-6-percents, main: 48684 texts
+seed-6-percents, this: 49186 texts
+seed-8-across, main: 48336 texts
+seed-8-across, this: 48652 texts
+seed-10-edges, main: 48945 texts
+seed-10-edges, this: 48210 texts
+
+== the bytes a box takes
+main: 1104 bytes a box, 412 of them its layout results, 20 each size kept there
+this: 1104 bytes a box, 416 of them its layout results, 20 each size kept there
+
+== the bytes of code of an iPhone app
+main holds 41569264 bytes of code
+this holds 41583472 bytes of code
