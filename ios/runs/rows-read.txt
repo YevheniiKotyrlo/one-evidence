@@ -2,6 +2,15 @@ main: {"switchesAtFirst":48,"switchesFar":48,"firstRowStandsFar":true,"before":"
 this: {"switchesAtFirst":19,"switchesFar":19,"firstRowStandsFar":false,"before":"[[\"Check 1\",\"checkbox, checked\"],[\"Choice 1\",\"First\"],[\"Share 1\",\"0%\"],[\"Text 1\",\"kept\"]]","back":"[[\"Check 1\",\"checkbox, checked\"],[\"Choice 1\",\"First\"],[\"Share 1\",\"0%\"],[\"Text 1\",\"kept\"]]"}
 main: {"focused":[1,2,3,44,45,46,1,2,3,45],"stand":[1,2,3,44,45,46]}
 this: {"focused":[1,2,3,44,45,46,1,2,3,45],"stand":[1,2,3,44]}
+buttons-still: 3014832 pixels, 0 differ by more than 2, 0 differ by more than 16, 0 differ by more than 64, at most by 0
+fields: 3014832 pixels, 0 differ by more than 2, 0 differ by more than 16, 0 differ by more than 64, at most by 0
+form: 3014832 pixels, 0 differ by more than 2, 0 differ by more than 16, 0 differ by more than 64, at most by 0
+rows-still: 3014832 pixels, 0 differ by more than 2, 0 differ by more than 16, 0 differ by more than 64, at most by 0
+typed: 3014832 pixels, 0 differ by more than 2, 0 differ by more than 16, 0 differ by more than 64, at most by 0
+changed-away: 3014832 pixels, 0 differ by more than 2, 0 differ by more than 16, 0 differ by more than 64, at most by 0
+back: 3014832 pixels, 588 differ by more than 2, 0 differ by more than 16, 0 differ by more than 64, at most by 4, within x 588-1038, y 569-2141
+far: 3014832 pixels, 0 differ by more than 2, 0 differ by more than 16, 0 differ by more than 64, at most by 0
+last: 3014832 pixels, 0 differ by more than 2, 0 differ by more than 16, 0 differ by more than 64, at most by 0
 flung-checks at 3000, this: 169 pictures, 1420 rows in sight, 0 without pixels, 0 without their control; flung at up to 3438 px a second
 flung-checks at 8000, this: 154 pictures, 1284 rows in sight, 0 without pixels, 0 without their control; flung at up to 8288 px a second
 flung-checks at 3000, main: 157 pictures, 1317 rows in sight, 0 without pixels, 0 without their control; flung at up to 2403 px a second

@@ -23,7 +23,7 @@ Each page logs a line of JSON as it ends, and the lines stand on the screen once
 | `frames`, `refresh` | how many animation frames came, and the ms between two that a quarter of them kept under |
 | `missed` | how many never came, counted by `refresh` |
 | `longest` | the longest time between two, ms |
-| `stood` | how many ms past a sixtieth of a second they came late, added up |
+| `stood` | how many ms past a sixtieth of a second they came late, added up over the times longer than 20.8 ms |
 | `steps` | how many changes a page that sets state in every animation frame committed a second |
 | `commits` | ms from setting the state to its layout effect, a number a change |
 
@@ -45,9 +45,31 @@ Each page logs a line of JSON as it ends, and the lines stand on the screen once
 | `bordered-rows` | 120 rows with rounded corners and a border at the bottom alone come and go |
 | `sides` | borders whose sides differ, on boxes of three sizes, to be photographed |
 
+The runtime of a pull request is built from its branch, as [One's README](https://github.com/onejs/one#building-one-from-source) says, and `one build --target ios --runtime <directory>` takes it in place of the released one.
+
+## The random lists
+
+[`random-lists.cpp`](random-lists.cpp) plays lists over the core alone, on Linux, in place of the contract. In a clone of One, on `main` or on the pull request's branch, with `source/` installed:
+
+```sh
+cd source/packages/peach-engine
+cp <this folder>/random-lists.cpp core-abi/closure/host.cpp
+bun core-abi/closure/prepare-native.ts host
+PEACH_CLOSURE_OUT=/tmp/lists bun core-abi/closure/build.ts native abi
+/tmp/lists/native/abi
+```
+
+It prints a line for each of 1,500 lists, the same with both builds, and what each way of playing them mounts. The instructions of a read are what 300 of them take more than with `still`:
+
+```sh
+for change in still styled grown; do valgrind --tool=callgrind --toggle-collect=peach_layers_read /tmp/lists/native/abi cost $change; done
+```
+
+`idle` and `restyled` change a style with nothing in focus, counted with `--toggle-collect=peach_txn_commit`.
+
 ## The runs
 
-[`runs`](runs) holds a line for each page of each round, with its `device`, its `build` and its `round`. The builds are for release and ran in turns, every other round in reverse, after one round that is not kept. `main` is 7ac10d6 (One 3.23.0) for #1638, 7bd0a5c (One 3.24.0) for the glass and 67e5c4f (One 3.26.4) for the rows, and `this` is the pull request alone. `safari` is One's web build. For the rows, [`rows-read.txt`](runs/rows-read.txt) holds what else was read: the switches in the view tree, the fields that Tab reached by their place in the page, the photographs of flung lists counted, and the random lists, which [`random-lists.cpp`](random-lists.cpp) plays over the core in place of `core-abi/closure/host.cpp`.
+[`runs`](runs) holds a line for each page of each round, with its `device`, its `build` and its `round`. The builds are for release and ran in turns, every other round in reverse, after one round that is not kept. `main` is 7ac10d6 (One 3.23.0) for #1638, 7bd0a5c (One 3.24.0) for the glass and 67e5c4f (One 3.26.4) for the rows, and `this` is the pull request alone. `safari` is One's web build. For the rows, [`rows-read.txt`](runs/rows-read.txt) holds what else was read: the switches in the view tree, the fields that Tab reached by their place in the page, the photographs of flung lists counted, how many pixels of a page's photographs differ between the two builds, and the random lists.
 
 | pull request | runs |
 | --- | --- |

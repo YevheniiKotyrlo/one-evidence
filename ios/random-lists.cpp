@@ -6,10 +6,10 @@
 // change's core alone, has to mount what the first does, the focused control, the ones that tab reaches next by the page's
 // own order, and the boxes around them, each box where it stood, with one frame asked for at most as the focus moves.
 // `cost <still | styled | grown>` changes nothing, a box's style or the end of a list of 400 rows 300 times, with somebody in
-// the field above it and the next controls below it, for cost.sh to count what each read of the core takes. `cost idle` and
+// the field above it and the next controls below it, for Valgrind to count what each read of the core takes. `cost idle` and
 // `cost restyled` are the first two with nobody in the field, for what each commit takes.
 // `trace <page>` says of each step of one list what has the focus, what holds each control and where the core has others.
-// It stands in for closure/host.cpp: controls-check.sh puts it there, builds it and runs it.
+// It stands in for closure/host.cpp: the folder's README says how to build it and run it.
 #include "peach_core_closure.h"
 #include "peach_core_closure_fields.h"
 #include "../input/surface.h"
