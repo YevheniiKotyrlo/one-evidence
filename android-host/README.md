@@ -34,7 +34,7 @@ adb logcat -v raw | grep 'speed {'
 
 The app of a pull request is the released app with One's Android host, its core and its Java in `source/packages/peach-engine`, built from the branch in place of the released one, so nothing else differs between the two.
 
-The pages of `painted` stand still for a screenshot (`adb exec-out screencap -p`). Each look names points, in css pixels from its box, and the color it has to have there, and `-colors` in the runs counts the points of such a picture that show another one.
+The pages of `painted` stand still for a screenshot (`adb exec-out screencap -p`). Each look names points, in css pixels from its box, and the color it has to have there, and `-colors` in the runs counts the points of such a picture that show another one. Two of `insides-scrolled` do with every build, a faint line of One's own painter inside a round border, and one of `cuts-scrolled`, which the page's own scroller cuts.
 
 With a page open, `adb shell dumpsys meminfo dev.one.repro.speed | grep Views:` says how many views the app holds. The main thread's cycles are the time it ran by the clock of the core it ran on, both from `perfetto` with `sched/sched_switch` and `power/cpu_frequency` on, between a page's first line and its last.
 
