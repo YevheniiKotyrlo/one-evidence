@@ -1,6 +1,6 @@
 # Images beside `main`
 
-What a pull request to One's images leaves as it was, over random pages and random loads, for my change `perf(native): drop an SVG image's second raster and Java's whole-address hash`.
+What a pull request to One's images leaves as it was, over random pages and random loads, for [#1677](https://github.com/onejs/one/pull/1677).
 
 ## The pages
 
@@ -15,7 +15,7 @@ for build in main kept this phones; do
   git -C $build checkout 67e5c4f6a1
 done
 for build in this phones; do
-  git -C $build fetch https://github.com/YevheniiKotyrlo/one perf/pictures-scroll-without-the-main-thread
+  git -C $build fetch origin pull/1677/head
   git -C $build checkout FETCH_HEAD
 done
 for build in main kept this phones; do (cd $build/source && bun install); done

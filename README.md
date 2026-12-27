@@ -22,6 +22,7 @@ Checks and timings behind my pull requests to [onejs/one](https://github.com/one
 | What One 3.24.0 leaves of [#1629](https://github.com/onejs/one/pull/1629): a page whose states a script sets, measured beside `main` and the browser | [state](state/README.md) |
 | [#1626](https://github.com/onejs/one/pull/1626): drawers that mount a form as they slide, beside `main` and Safari | [drawers](drawers/README.md) |
 | [#1631](https://github.com/onejs/one/pull/1631): an `<img>` whose `src` changes, filmed with `main` and with the change | [images](images/README.md) |
+| [#1677](https://github.com/onejs/one/pull/1677): random pages of SVG images and random loads of images, beside `main` | [images/beside-main](images/beside-main/README.md) |
 | [#1613](https://github.com/onejs/one/pull/1613) to [#1622](https://github.com/onejs/one/pull/1622): ten speed changes, each measured alone beside `main` and the browser | [speed](speed/README.md) |
 | [#1652](https://github.com/onejs/one/pull/1652): the focus of an element that a commit moves, on `main`, with the change and in react-dom | [focus](focus/README.md) |
 | [#1646](https://github.com/onejs/one/pull/1646): transitions and stores while newer state comes, beside `main` and the browser | [turns](turns/README.md) |

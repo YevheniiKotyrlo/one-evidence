@@ -60,7 +60,7 @@ A change comes 300 to 600 ms after the last one was drawn.
 | [#1629](https://github.com/onejs/one/pull/1629) perf(native): lay the page out once for fields that change together | [fields-that-change-together-lay-out-once.jsonl](runs/fields-that-change-together-lay-out-once.jsonl) |
 | [#1630](https://github.com/onejs/one/pull/1630) perf(native): take a field's text from the core's own answer | [text-fields-ask-the-core-once.jsonl](runs/text-fields-ask-the-core-once.jsonl) |
 | [#1628](https://github.com/onejs/one/pull/1628) perf(android): release a removed list over later turns | [android-removed-lists-release-later.jsonl](runs/android-removed-lists-release-later.jsonl) |
-| perf(native): drop an SVG image's second raster and Java's whole-address hash | [android-pictures-scroll-frames.jsonl](runs/android-pictures-scroll-frames.jsonl), [android-pictures-scroll-memory.jsonl](runs/android-pictures-scroll-memory.jsonl) |
+| [#1677](https://github.com/onejs/one/pull/1677) perf(native): drop an SVG image's second raster and Java's whole-address hash | [android-pictures-scroll-frames.jsonl](runs/android-pictures-scroll-frames.jsonl), [android-pictures-scroll-memory.jsonl](runs/android-pictures-scroll-memory.jsonl) |
 
 The readings of memory are what `adb shell dumpsys meminfo dev.one.repro.speed` says, in KB: `scrolling`, three times as the list moves, `gone`, once its page has gone, and `left`, once Android has stopped the app for the home screen. In the last two files `main` is One 3.26.2 as released.
 
