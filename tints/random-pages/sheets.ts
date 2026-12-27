@@ -1,5 +1,13 @@
 // writes the page sheets LooksCheck.cpp plays, compiled by the checkout's own compiler
 // Usage: bun sheets.ts <one-runtime folder> <header>
+// Exits 0 once the header is written, 2 where a step throws.
+const fail = (error: unknown) => {
+  console.error(error)
+  process.exit(2)
+}
+process.on('uncaughtException', fail)
+process.on('unhandledRejection', fail)
+
 const [runtime, header] = process.argv.slice(2) as [string, string]
 const { compileNativeStylesheet } = await import(`${runtime}/src/core/web/pcss-compile.ts`)
 const base = 'input{height:20px;width:80px} textarea{height:30px;width:90px} '
