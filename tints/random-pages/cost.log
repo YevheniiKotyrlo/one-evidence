@@ -1,0 +1,10 @@
+$ COST=40 CONTROLS=1 valgrind --tool=callgrind looks/native/abi  # LooksCheck.cpp on each side, less the same with COST=0
+== main, 67e5c4f6a1, and the pull request
+600 boxes, to open without a control: 27,610,039 instructions on main, 27,589,572 here (-0.07 %)
+600 boxes, a change without a control: 12,092,148 instructions on main, 12,039,797 here (-0.43 %)
+600 boxes, to open with controls: 35,754,506 instructions on main, 35,839,616 here (+0.24 %)
+600 boxes, a change with controls: 15,108,356 instructions on main, 15,084,985 here (-0.15 %)
+core/ios/native-core.ts, minified and zipped: 24,046 bytes on main, 24,235 here (+189)
+web/react-client.ts, minified and zipped: 127,637 bytes on main, 127,763 here (+126)
+core/web/pcss-compile.ts, minified and zipped: 13,813 bytes on main, 13,852 here (+39)
+core, its code and data: 12,655,986 bytes on main, 12,673,577 here (+17,591)
