@@ -4,7 +4,7 @@
 
 ## Running them
 
-With One 3.26.3, from an empty folder:
+With One 3.26.4, from an empty folder:
 
 ```sh
 git clone --depth 1 https://github.com/YevheniiKotyrlo/one-evidence
@@ -36,6 +36,8 @@ Each page logs a line of JSON as it ends, and the lines stand on the screen once
 | `glass-kinds`, `glass-scrolled`, `glass-after` | glass of twelve filters, glass over a list that has just stopped, and glass over boxes that changed once; they stand still to be photographed |
 | `checks`, `texts`, `buttons`, `no-controls` | 120 rows with a checkbox, a text field, a button or no control come and go |
 | `checks-scrolled` | 400 rows with a checkbox scroll 12 px in each animation frame |
+| `focused` | the first of two fields 400 rows apart has the focus while a box beside it changes its style in every animation frame |
+| `flung-checks`, `flung-texts`, `flung-plain` | 400 rows with a checkbox, a text field or no control, to be flung by a finger and filmed |
 | `form-changed` | the checkbox, the text field and the button in each of 400 rows change at once |
 | `changed-away` | the controls of 48 rows change while the rows are scrolled away, to be photographed once they are back |
 | `kept` | 48 rows with a checkbox, a text field, a slider and a `select` each, and buttons that scroll far away, back, and focus the last field |
@@ -45,7 +47,7 @@ Each page logs a line of JSON as it ends, and the lines stand on the screen once
 
 ## The runs
 
-[`runs`](runs) holds a line for each page of each round, with its `device`, its `build` and its `round`. The builds are for release and ran in turns, every other round in reverse, after one round that is not kept. `main` is 7ac10d6 (One 3.23.0) for #1638, 7bd0a5c (One 3.24.0) for the glass and 27c0c10 (One 3.26.3) for the rows, and `this` is the pull request alone. `safari` is One's web build.
+[`runs`](runs) holds a line for each page of each round, with its `device`, its `build` and its `round`. The builds are for release and ran in turns, every other round in reverse, after one round that is not kept. `main` is 7ac10d6 (One 3.23.0) for #1638, 7bd0a5c (One 3.24.0) for the glass and 67e5c4f (One 3.26.4) for the rows, and `this` is the pull request alone. `safari` is One's web build. For the rows, [`rows-read.txt`](runs/rows-read.txt) holds what else was read: the switches in the view tree, the fields that Tab reached by their place in the page, the photographs of flung lists counted, and the random lists, which [`random-lists.cpp`](random-lists.cpp) plays over the core in place of `core-abi/closure/host.cpp`.
 
 | pull request | runs |
 | --- | --- |

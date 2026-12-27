@@ -1,0 +1,25 @@
+main: {"switchesAtFirst":48,"switchesFar":48,"firstRowStandsFar":true,"before":"[[\"Check 1\",\"checkbox, checked\"],[\"Choice 1\",\"First\"],[\"Share 1\",\"0%\"],[\"Text 1\",\"kept\"]]","back":"[[\"Check 1\",\"checkbox, checked\"],[\"Choice 1\",\"First\"],[\"Share 1\",\"0%\"],[\"Text 1\",\"kept\"]]"}
+this: {"switchesAtFirst":19,"switchesFar":19,"firstRowStandsFar":false,"before":"[[\"Check 1\",\"checkbox, checked\"],[\"Choice 1\",\"First\"],[\"Share 1\",\"0%\"],[\"Text 1\",\"kept\"]]","back":"[[\"Check 1\",\"checkbox, checked\"],[\"Choice 1\",\"First\"],[\"Share 1\",\"0%\"],[\"Text 1\",\"kept\"]]"}
+main: {"focused":[1,2,3,44,45,46,1,2,3,45],"stand":[1,2,3,44,45,46]}
+this: {"focused":[1,2,3,44,45,46,1,2,3,45],"stand":[1,2,3,44]}
+flung-checks at 3000, this: 169 pictures, 1420 rows in sight, 0 without pixels, 0 without their control; flung at up to 3438 px a second
+flung-checks at 8000, this: 154 pictures, 1284 rows in sight, 0 without pixels, 0 without their control; flung at up to 8288 px a second
+flung-checks at 3000, main: 157 pictures, 1317 rows in sight, 0 without pixels, 0 without their control; flung at up to 2403 px a second
+flung-checks at 8000, main: 153 pictures, 1273 rows in sight, 0 without pixels, 0 without their control; flung at up to 7227 px a second
+flung-plain at 3000, this: 164 pictures, 1373 rows in sight, 0 without pixels, 0 without their control; flung at up to 3489 px a second
+flung-plain at 8000, this: 157 pictures, 1319 rows in sight, 0 without pixels, 0 without their control; flung at up to 8473 px a second
+flung-plain at 3000, main: 165 pictures, 1386 rows in sight, 0 without pixels, 0 without their control; flung at up to 3525 px a second
+flung-plain at 8000, main: 154 pictures, 1292 rows in sight, 0 without pixels, 0 without their control; flung at up to 8428 px a second
+flung-texts at 3000, this: 166 pictures, 1400 rows in sight, 0 without pixels, 0 without their control; flung at up to 3497 px a second
+flung-texts at 8000, this: 161 pictures, 1358 rows in sight, 0 without pixels, 0 without their control; flung at up to 8493 px a second
+flung-texts at 3000, main: 171 pictures, 1432 rows in sight, 0 without pixels, 0 without their control; flung at up to 3449 px a second
+flung-texts at 8000, main: 162 pictures, 1350 rows in sight, 0 without pixels, 0 without their control; flung at up to 8374 px a second
+1500 lists, 46500 looks: 83.2 boxes mounted with the framed parts as plain boxes, 150.4 with parts that draw anywhere; 0 looks miss a box in sight with plain boxes
+1500 lists, 46500 looks: 83.2 boxes mounted with the framed parts as plain boxes, 150.4 with parts that draw anywhere, 86.7 with framed ones; the focus moved 5802 times; 0 looks miss a box in sight with plain boxes
+67e5c4f6a1: a read takes 166422 instructions more where a box changed its style
+67e5c4f6a1: a read takes 723530 instructions more where a row came
+67e5c4f6a1: a commit takes 14710 instructions more where a box changed its style and nothing has the focus
+650f59df30: a read takes 166512 instructions more where a box changed its style
+650f59df30: a read takes 1033022 instructions more where a row came
+650f59df30: a commit takes 14729 instructions more where a box changed its style and nothing has the focus
+1500 of 1500 lists the same on both cores where no part is told as framed

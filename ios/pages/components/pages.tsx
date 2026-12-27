@@ -172,12 +172,66 @@ const uncontrolled = (count: number) =>
     </div>
   ))
 const allChecks = checks(400)
+const allTexts = texts(400)
 
 function ScrolledRows({ offset, rows }: { readonly offset: number; readonly rows: ReactNode }) {
   const list = useScroll(offset)
   return (
     <div className="list" ref={list}>
       {rows}
+    </div>
+  )
+}
+
+// events come in bunches, so a list's speed is read over a stretch of so many ms
+const STRETCH = 50
+
+/** 400 rows that a finger flings. Says how fast the list went, once it rests. */
+function Flung({ rows }: { readonly rows: ReactNode }) {
+  const list = useRef<HTMLDivElement>(null)
+  const flight = useRef({ top: 0, at: 0, fastest: 0, rests: 0 })
+  const scrolled = () => {
+    const now = performance.now()
+    const top = list.current?.scrollTop ?? 0
+    const { at, fastest, rests } = flight.current
+    clearTimeout(rests)
+    const passed = now - at
+    if (at === 0 || passed > 2 * STRETCH) flight.current = { ...flight.current, top, at: now }
+    else if (passed >= STRETCH) {
+      const speed = (Math.abs(top - flight.current.top) * 1000) / passed
+      flight.current = { ...flight.current, top, at: now, fastest: Math.max(fastest, speed) }
+    }
+    flight.current.rests = Number(
+      setTimeout(() => {
+        void report({ flung: Math.round(flight.current.fastest) })
+        flight.current = { top, at: 0, fastest: 0, rests: 0 }
+      }, 250),
+    )
+  }
+  return (
+    <div className="list" onScroll={scrolled} ref={list}>
+      {rows}
+    </div>
+  )
+}
+
+/** Somebody is in a field, the next controls stand below 400 rows, and a box changes its style in every animation frame. */
+function Focused({ step }: { readonly step: number }) {
+  const field = useRef<HTMLInputElement>(null)
+  useEffect(() => field.current?.focus(), [])
+  return (
+    <div>
+      <div className="line">
+        <input aria-label="First" className="typed-in" ref={field} type="text" />
+        <div className="avatar" style={{ opacity: odd(step) ? 0.5 : 1 }} />
+      </div>
+      <div className="list">
+        {everyone}
+        <div className="line">
+          <input aria-label="Last" className="typed-in" type="text" />
+          <button type="button">Add</button>
+        </div>
+      </div>
     </div>
   )
 }
@@ -359,6 +413,11 @@ export const pages: Readonly<Record<string, Page>> = {
   'no-controls': { kind: 'changed', steps: 12, pause: 500, View: ({ step }) => <div className="list">{odd(step) && uncontrolled(120)}</div> },
   // 400 rows scrolled 12 px a frame
   'checks-scrolled': { kind: 'played', View: ({ step }) => <ScrolledRows offset={swing(step, 12, 3240)} rows={allChecks} /> },
+  // 400 rows, to be flung
+  'flung-checks': { kind: 'looked at', View: () => <Flung rows={allChecks} /> },
+  'flung-texts': { kind: 'looked at', View: () => <Flung rows={allTexts} /> },
+  'flung-plain': { kind: 'looked at', View: () => <Flung rows={everyone} /> },
+  focused: { kind: 'played', View: Focused },
   // 400 rows whose controls all change, most of them out of sight
   'form-changed': { kind: 'changed', steps: 12, pause: 500, View: ({ step }) => <div className="list">{turned(400, odd(step))}</div> },
   'changed-away': { kind: 'looked at', View: ChangedAway },
