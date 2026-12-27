@@ -1,0 +1,64 @@
+KEPT, a label carried by a tall box: 7 at 3000, 40 by 20, in 6 (no view) 4 (no view) 2 1 0 (no view)
+  7 at 3000 { position: absolute; width: 40px; height: 20px; } view
+KEPT, a label carried by a tall box, moved to -2900px, moved to 0px: 7 at 3000, 40 by 20, in 6 (no view) 4 (no view) 2 1 0 (no view)
+  7 at 3000 { position: absolute; width: 40px; height: 20px; } view
+KEPT, a label carried by a tall box: 7 at 3000, 40 by 20, in 6 (no view) 4 2 1 0 (no view)
+  7 at 3000 { position: absolute; width: 40px; height: 20px; } view
+KEPT, a label carried by a tall box, moved to -2900px, moved to 0px: 7 at 3000, 40 by 20, in 6 (no view) 4 2 1 0 (no view)
+  7 at 3000 { position: absolute; width: 40px; height: 20px; } view
+KEPT, a label carried by a tall box: 8 at 3000, 40 by 20, in 7 (no view) 5 4 2 1 0 (no view)
+  8 at 3000 { position: absolute; width: 40px; height: 20px; } view
+KEPT, a label carried by a tall box, moved to -2900px, moved to 0px: 8 at 3000, 40 by 20, in 7 (no view) 5 4 2 1 0 (no view)
+  8 at 3000 { position: absolute; width: 40px; height: 20px; } view
+KEPT, a label carried by a tall box: 8 at 3000, 40 by 20, in 7 (no view) 5 4 2 1 0 (no view)
+  8 at 3000 { position: absolute; width: 40px; height: 20px; } view
+KEPT, a label carried by a tall box, moved to -2900px, moved to 0px: 8 at 3000, 40 by 20, in 7 (no view) 5 4 2 1 0 (no view)
+  8 at 3000 { position: absolute; width: 40px; height: 20px; } view
+a label carried by a tall box: missed 0 times, kept far 16 times
+KEPT, a section beside its fixed bar, scrolled to: 9 at -2248, 320 by 48, in 5 (no view) 4 (no view) 2 1 0 (no view)
+  9 at -2248 { position: fixed; bottom: 20px; width: 320px; height: 48px; } view
+a section beside its fixed bar, scrolled to: 3 of 3 boxes have a view
+KEPT, a box that moves: 96 at 1240, 320 by 20, in 95 (no view) 3 1 0 (no view)
+  96 at 1240 { height: 20px; } view
+    97 at 1240 { position: absolute; width: 1px; height: 1px; } view
+KEPT, a box that moves: 97 at 1240, 1 by 1, in 96 95 (no view) 3 1 0 (no view)
+  97 at 1240 { position: absolute; width: 1px; height: 1px; } view
+KEPT, a box that moves: 99 at 1280, 320 by 20, in 98 (no view) 3 1 0 (no view)
+  99 at 1280 { height: 20px; } view
+    100 at 1280 { position: absolute; width: 1px; height: 1px; } view
+KEPT, a box that moves: 100 at 1280, 1 by 1, in 99 98 (no view) 3 1 0 (no view)
+  100 at 1280 { position: absolute; width: 1px; height: 1px; } view
+KEPT, a box that moves: 102 at 1320, 320 by 20, in 101 (no view) 3 1 0 (no view)
+  102 at 1320 { height: 20px; } view
+    103 at 1320 { position: absolute; width: 1px; height: 1px; } view
+KEPT, a box that moves: 103 at 1320, 1 by 1, in 102 101 (no view) 3 1 0 (no view)
+  103 at 1320 { position: absolute; width: 1px; height: 1px; } view
+KEPT, a box that moves: 105 at 1360, 320 by 20, in 104 (no view) 3 1 0 (no view)
+  105 at 1360 { height: 20px; } view
+    106 at 1360 { position: absolute; width: 1px; height: 1px; } view
+a box moves above 400 labelled rows: 16.2 us and 1.0 nodes a frame
+a box moves among 400 labelled rows: 31.9 us and 1.0 nodes a frame
+1000 rows scroll, without labels: 55.2 us a frame
+1000 rows scroll, each with a hidden label: 253.8 us a frame
+120 rows hold 49 views, and 362 with a hidden label in each
+1000 rows hold 49 views, and 3002 with a hidden label in each
+KEPT, seed 1, mounted: 330 at 610, 8 by 10, in 329 (no view) 324 79 2 1 0 (no view)
+  330 at 610 { position: fixed; bottom: 20px; width: 8px; height: 10px; } view
+KEPT, seed 1, mounted: 339 at 609, 1 by 11, in 337 (no view) 336 (no view) 324 79 2 1 0 (no view)
+  339 at 609 { position: fixed; bottom: 20px; width: 1px; height: 11px; } view
+KEPT, seed 1, mounted: 353 at 609, 1 by 11, in 352 (no view) 351 (no view) 324 79 2 1 0 (no view)
+  353 at 609 { position: fixed; bottom: 20px; width: 1px; height: 11px; } view
+KEPT, seed 1, mounted: 357 at 617, 7 by 3, in 356 (no view) 355 (no view) 354 (no view) 324 79 2 1 0 (no view)
+  357 at 617 { position: fixed; bottom: 20px; width: 7px; height: 3px; } view
+KEPT, seed 1, step 0, a box styled: 330 at 610, 8 by 10, in 329 (no view) 324 79 2 1 0 (no view)
+  330 at 610 { position: fixed; bottom: 20px; width: 8px; height: 10px; } view
+KEPT, seed 1, step 0, a box styled: 339 at 609, 1 by 11, in 337 (no view) 336 (no view) 324 79 2 1 0 (no view)
+  339 at 609 { position: fixed; bottom: 20px; width: 1px; height: 11px; } view
+KEPT, seed 1, step 0, a box styled: 353 at 609, 1 by 11, in 352 (no view) 351 (no view) 324 79 2 1 0 (no view)
+  353 at 609 { position: fixed; bottom: 20px; width: 1px; height: 11px; } view
+KEPT, seed 1, step 0, a box styled: 357 at 617, 7 by 3, in 356 (no view) 355 (no view) 354 (no view) 324 79 2 1 0 (no view)
+  357 at 617 { position: fixed; bottom: 20px; width: 7px; height: 3px; } view
+300 random pages, 40 changes each: 0 pages miss a box in sight, 300 keep a far element
+  in 27092 frames, 200384 nodes sent, 944803 views held
+300 random pages without such a box: 24924 frames, 161914 nodes sent, 842655 views held, the same views where 2ac3db38a43bf50d
+failed

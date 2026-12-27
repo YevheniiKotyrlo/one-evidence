@@ -1,4 +1,4 @@
-{"build": "main", "page": "footed", "parts": 1, "wrong": 1, "looks": ["the box beside the bar"]}
+{"build": "main", "page": "footed", "parts": 1, "wrong": 0, "looks": []}
 {"build": "main", "page": "lifted", "parts": 24, "wrong": 0, "looks": []}
 {"build": "this", "page": "footed", "parts": 1, "wrong": 0, "looks": []}
 {"build": "this", "page": "lifted", "parts": 24, "wrong": 0, "looks": []}
