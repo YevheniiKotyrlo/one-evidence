@@ -1,0 +1,19 @@
+instructions of each page, built and played for 600 frames
+One 3.26.4, above: 7,647,754,203
+One 3.26.4, above-labelled: 8,272,137,421
+One 3.26.4, among-labelled: 8,905,426,905
+One 3.26.4, among-plain: 2,384,682,750
+One 3.26.4, badged: 1,060,805,926
+One 3.26.4, labelled: 2,403,067,181
+One 3.26.4, left-labelled: 4,537,179,464
+One 3.26.4, left-plain: 2,623,739,903
+One 3.26.4, plain: 620,626,278
+the pull request, above: 6,769,159,560
+the pull request, above-labelled: 7,597,523,034
+the pull request, among-labelled: 7,936,564,989
+the pull request, among-plain: 2,387,045,586
+the pull request, badged: 1,048,484,883
+the pull request, labelled: 1,140,243,355
+the pull request, left-labelled: 4,248,568,190
+the pull request, left-plain: 2,630,372,540
+the pull request, plain: 628,160,221

@@ -1,8 +1,8 @@
-{"build": "this", "page": "labels-stand", "round": 1, "main thread ran (ms)": 1112, "mean clock (GHz)": 0.66, "cycles (million)": 735}
-{"build": "this", "page": "labels-stand", "round": 2, "main thread ran (ms)": 1146, "mean clock (GHz)": 0.63, "cycles (million)": 722}
-{"build": "this", "page": "labels-stand", "round": 3, "main thread ran (ms)": 1139, "mean clock (GHz)": 0.63, "cycles (million)": 713}
-{"build": "this", "page": "labels-stand", "round": 4, "main thread ran (ms)": 1173, "mean clock (GHz)": 0.62, "cycles (million)": 732}
-{"build": "main", "page": "labels-stand", "round": 1, "main thread ran (ms)": 1122, "mean clock (GHz)": 0.8, "cycles (million)": 894}
-{"build": "main", "page": "labels-stand", "round": 2, "main thread ran (ms)": 1221, "mean clock (GHz)": 0.71, "cycles (million)": 861}
-{"build": "main", "page": "labels-stand", "round": 3, "main thread ran (ms)": 1204, "mean clock (GHz)": 0.72, "cycles (million)": 866}
-{"build": "main", "page": "labels-stand", "round": 4, "main thread ran (ms)": 1256, "mean clock (GHz)": 0.7, "cycles (million)": 875}
+{"build": "this", "page": "labels-stand", "round": 1, "main thread ran (ms)": 1122, "mean clock (GHz)": 0.68, "cycles (million)": 765}
+{"build": "this", "page": "labels-stand", "round": 2, "main thread ran (ms)": 1153, "mean clock (GHz)": 0.63, "cycles (million)": 726}
+{"build": "this", "page": "labels-stand", "round": 3, "main thread ran (ms)": 1122, "mean clock (GHz)": 0.66, "cycles (million)": 737}
+{"build": "this", "page": "labels-stand", "round": 4, "main thread ran (ms)": 1169, "mean clock (GHz)": 0.63, "cycles (million)": 736}
+{"build": "main", "page": "labels-stand", "round": 1, "main thread ran (ms)": 1219, "mean clock (GHz)": 0.68, "cycles (million)": 834}
+{"build": "main", "page": "labels-stand", "round": 2, "main thread ran (ms)": 1235, "mean clock (GHz)": 0.7, "cycles (million)": 860}
+{"build": "main", "page": "labels-stand", "round": 3, "main thread ran (ms)": 1231, "mean clock (GHz)": 0.69, "cycles (million)": 850}
+{"build": "main", "page": "labels-stand", "round": 4, "main thread ran (ms)": 1192, "mean clock (GHz)": 0.71, "cycles (million)": 846}

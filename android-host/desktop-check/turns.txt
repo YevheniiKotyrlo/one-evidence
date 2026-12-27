@@ -1,0 +1,6 @@
+microseconds a frame, each page played alone 60 times with both builds in turns
+above-labelled, One 3.26.4: least 66.6, lower quartile 76.0, median 86.3, upper quartile 112.5
+above-labelled, the pull request: least 74.5, lower quartile 83.9, median 101.9, upper quartile 126.5
+microseconds for one time 5,000 rows leave
+left-plain, One 3.26.4: least 20438.6, lower quartile 26553.2, median 30924.4, upper quartile 38487.0
+left-plain, the pull request: least 19861.3, lower quartile 25494.2, median 30127.6, upper quartile 36967.5

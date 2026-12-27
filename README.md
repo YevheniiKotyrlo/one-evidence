@@ -32,7 +32,7 @@ Checks and timings behind my pull requests to [onejs/one](https://github.com/one
 | [#1651](https://github.com/onejs/one/pull/1651): what Android's mount reads at each publish, on pages whose boxes have no background | [rows](rows/README.md) |
 | [#1655](https://github.com/onejs/one/pull/1655): the page's `::placeholder` and `::selection` colors in a text field, on Android | [fields](fields/README.md) |
 | [#1669](https://github.com/onejs/one/pull/1669): what a page reads right after react-dom's `flushSync`, on `main` and with the change | [flush-sync](flush-sync/README.md) |
-| One's Android host: pages that change, what each frame costs and what the phone shows, on One 3.24.0 to 3.26.4 | [android-host](android-host/README.md) |
 | How wide One lays a flex box out whose width comes from what it holds, beside browsers | [layout](layout/README.md) |
 | What One's iOS host does of its own: frosted glass, rows with native controls, and borders | [ios](ios/README.md) |
 | A limit, a margin or a padding in percent once the container has another size, beside browsers | [percentages](percentages/README.md) |
+| One's Android host: pages that change, what each frame costs and what the phone shows, on One 3.24.0 to 3.26.4 | [android-host](android-host/README.md) |

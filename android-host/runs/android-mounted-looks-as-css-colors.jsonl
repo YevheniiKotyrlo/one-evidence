@@ -1,14 +1,14 @@
-{"build": "main", "page": "insides", "parts": 40, "wrong": 26, "looks": ["padding-box, a color", "padding-box, round", "a gradient, round", "a color, from none", "content-box, a color", "content-box, round", "layers that multiply", "blurred, clipped", "blurred, masked"]}
+{"build": "main", "page": "insides", "parts": 52, "wrong": 28, "looks": ["padding-box, a color", "padding-box, round", "a gradient, round", "a color, from none", "content-box, a color", "content-box, round", "layers that multiply", "blurred, clipped", "blurred, masked", "round layers that multiply"]}
 {"build": "main", "page": "late-layers", "parts": 4, "wrong": 0, "looks": []}
 {"build": "main", "page": "grounds", "parts": 50, "wrong": 8, "looks": ["blend mode", "padding-box, a color", "padding-box, round", "content-box, a color"]}
 {"build": "main", "page": "cuts", "parts": 126, "wrong": 0, "looks": []}
-{"build": "main", "page": "insides-scrolled", "parts": 40, "wrong": 0, "looks": []}
+{"build": "main", "page": "insides-scrolled", "parts": 50, "wrong": 2, "looks": ["padding-box, a round border"]}
 {"build": "main", "page": "grounds-scrolled", "parts": 50, "wrong": 0, "looks": []}
 {"build": "main", "page": "cuts-scrolled", "parts": 118, "wrong": 1, "looks": ["inset() outside"]}
-{"build": "this", "page": "insides", "parts": 40, "wrong": 0, "looks": []}
+{"build": "this", "page": "insides", "parts": 52, "wrong": 0, "looks": []}
 {"build": "this", "page": "late-layers", "parts": 4, "wrong": 0, "looks": []}
 {"build": "this", "page": "grounds", "parts": 50, "wrong": 0, "looks": []}
 {"build": "this", "page": "cuts", "parts": 126, "wrong": 0, "looks": []}
-{"build": "this", "page": "insides-scrolled", "parts": 40, "wrong": 0, "looks": []}
+{"build": "this", "page": "insides-scrolled", "parts": 50, "wrong": 2, "looks": ["padding-box, a round border"]}
 {"build": "this", "page": "grounds-scrolled", "parts": 50, "wrong": 0, "looks": []}
 {"build": "this", "page": "cuts-scrolled", "parts": 118, "wrong": 1, "looks": ["inset() outside"]}

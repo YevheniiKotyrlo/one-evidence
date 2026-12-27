@@ -1,12 +1,18 @@
 a label carried by a tall box: missed 0 times, kept far 0 times
 a section beside its fixed bar, scrolled to: 3 of 3 boxes have a view
-a box moves above 400 labelled rows: 11.1 us and 1.0 nodes a frame
-a box moves among 400 labelled rows: 19.3 us and 1.0 nodes a frame
-1000 rows scroll, without labels: 54.0 us a frame
-1000 rows scroll, each with a hidden label: 108.1 us a frame
+a box moves above 400 labelled rows: 11.5 us and 1.0 nodes a frame
+a box moves among 400 labelled rows: 19.2 us and 1.0 nodes a frame
+1000 rows scroll, without labels: 52.0 us a frame
+1000 rows scroll, each with a hidden label: 113.6 us a frame
+a plain row comes or goes among 400 rows, without labels: 44.5 us a frame
+a labelled row comes or goes among 400 rows, each with a hidden label: 152.9 us a frame
+a labelled row comes or goes above 400 rows, each with a hidden label: 132.8 us a frame
+a plain row comes or goes above 400 rows, each with a hidden label: 34.5 us a frame
+5000 rows leave at once, without labels: 26100.5 us
+5000 rows leave at once, each with a hidden label: 59741.0 us
 120 rows hold 49 views, and 72 with a hidden label in each
 1000 rows hold 49 views, and 72 with a hidden label in each
 300 random pages, 40 changes each: 0 pages miss a box in sight, 0 keep a far element
-  in 27464 frames, 167396 nodes sent, 659087 views held
-300 random pages without such a box: 24924 frames, 161914 nodes sent, 842655 views held, the same views where 2ac3db38a43bf50d
+  in 29867 frames, 174649 nodes sent, 659579 views held
+300 random pages without such a box: 24921 frames, 174285 nodes sent, 849314 views held, the same views where 532fb14aff216698
 passed

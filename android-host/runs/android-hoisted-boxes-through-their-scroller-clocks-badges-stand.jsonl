@@ -1,8 +1,8 @@
-{"build": "this", "page": "badges-stand", "round": 1, "main thread ran (ms)": 931, "mean clock (GHz)": 0.65, "cycles (million)": 602}
-{"build": "this", "page": "badges-stand", "round": 2, "main thread ran (ms)": 964, "mean clock (GHz)": 0.62, "cycles (million)": 599}
-{"build": "this", "page": "badges-stand", "round": 3, "main thread ran (ms)": 923, "mean clock (GHz)": 0.63, "cycles (million)": 581}
-{"build": "this", "page": "badges-stand", "round": 4, "main thread ran (ms)": 942, "mean clock (GHz)": 0.63, "cycles (million)": 594}
-{"build": "main", "page": "badges-stand", "round": 1, "main thread ran (ms)": 969, "mean clock (GHz)": 0.63, "cycles (million)": 607}
-{"build": "main", "page": "badges-stand", "round": 2, "main thread ran (ms)": 960, "mean clock (GHz)": 0.63, "cycles (million)": 608}
-{"build": "main", "page": "badges-stand", "round": 3, "main thread ran (ms)": 961, "mean clock (GHz)": 0.63, "cycles (million)": 602}
-{"build": "main", "page": "badges-stand", "round": 4, "main thread ran (ms)": 948, "mean clock (GHz)": 0.65, "cycles (million)": 612}
+{"build": "this", "page": "badges-stand", "round": 1, "main thread ran (ms)": 937, "mean clock (GHz)": 0.63, "cycles (million)": 589}
+{"build": "this", "page": "badges-stand", "round": 2, "main thread ran (ms)": 935, "mean clock (GHz)": 0.64, "cycles (million)": 597}
+{"build": "this", "page": "badges-stand", "round": 3, "main thread ran (ms)": 969, "mean clock (GHz)": 0.64, "cycles (million)": 619}
+{"build": "this", "page": "badges-stand", "round": 4, "main thread ran (ms)": 930, "mean clock (GHz)": 0.64, "cycles (million)": 599}
+{"build": "main", "page": "badges-stand", "round": 1, "main thread ran (ms)": 932, "mean clock (GHz)": 0.63, "cycles (million)": 591}
+{"build": "main", "page": "badges-stand", "round": 2, "main thread ran (ms)": 951, "mean clock (GHz)": 0.63, "cycles (million)": 597}
+{"build": "main", "page": "badges-stand", "round": 3, "main thread ran (ms)": 949, "mean clock (GHz)": 0.63, "cycles (million)": 597}
+{"build": "main", "page": "badges-stand", "round": 4, "main thread ran (ms)": 939, "mean clock (GHz)": 0.63, "cycles (million)": 591}

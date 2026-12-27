@@ -1,24 +1,24 @@
-{"round": 1, "build": "this", "page": "badges", "frames": 810, "refresh": 8.3, "missed": 13, "longest": 25, "stood": 8.4, "commits": [15.9, 12.1, 13.6, 7.7, 20.2, 6.7, 12.1, 8.2, 20.5, 9.8, 15.2, 12.1], "shown": [27.2, 20.7, 23.5, 16, 28.9, 16.6, 18.7, 16.8, 28.7, 19.4, 22.5, 20.8]}
+{"round": 1, "build": "this", "page": "badges", "frames": 811, "refresh": 8.3, "missed": 14, "longest": 25, "stood": 8.4, "commits": [15.5, 13.4, 16.4, 13.8, 13.2, 6.5, 15.2, 10.9, 18, 12, 18.7, 9.1], "shown": [26.6, 22.5, 24.3, 23.5, 21.1, 16, 23.2, 19.8, 25.8, 21.9, 26.8, 19]}
 {"round": 1, "build": "this", "page": "badges-scroll", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 120}
-{"round": 1, "build": "this", "page": "labels-scroll", "frames": 479, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 119.7}
-{"round": 2, "build": "this", "page": "badges", "frames": 813, "refresh": 8.3, "missed": 13, "longest": 25, "stood": 8.4, "commits": [17.6, 8.9, 6, 13.2, 14.4, 11, 19.4, 13.8, 17.3, 13.1, 17.7, 10.6], "shown": [30.2, 17.7, 17.1, 22.5, 23.8, 15.2, 26.7, 22.5, 24.9, 22.4, 25.7, 20.6]}
-{"round": 2, "build": "this", "page": "badges-scroll", "frames": 479, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 119.7}
+{"round": 1, "build": "this", "page": "labels-scroll", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 120}
+{"round": 2, "build": "this", "page": "badges", "frames": 813, "refresh": 8.3, "missed": 13, "longest": 25, "stood": 8.4, "commits": [18.2, 11.1, 16.4, 14.8, 14.1, 14.6, 19.7, 6.9, 20.4, 11, 16.9, 11.9], "shown": [29.3, 20.3, 24.8, 23.7, 21.7, 23.6, 26.4, 16.7, 27.5, 19.7, 23.6, 21.3]}
+{"round": 2, "build": "this", "page": "badges-scroll", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 120}
 {"round": 2, "build": "this", "page": "labels-scroll", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 120}
-{"round": 3, "build": "this", "page": "badges", "frames": 811, "refresh": 8.3, "missed": 12, "longest": 25, "stood": 16.7, "commits": [15.8, 8.7, 17.1, 12.9, 12.6, 6.7, 14.6, 10.9, 19.2, 10.2, 17.8, 7.2], "shown": [27.3, 12.3, 25.9, 22.5, 20.1, 16.3, 22.8, 20.8, 26.4, 14.1, 25.9, 10.5]}
-{"round": 3, "build": "this", "page": "badges-scroll", "frames": 479, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 119.7}
-{"round": 3, "build": "this", "page": "labels-scroll", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 120}
-{"round": 4, "build": "this", "page": "badges", "frames": 810, "refresh": 8.3, "missed": 14, "longest": 25, "stood": 8.4, "commits": [22.2, 11.6, 11.9, 11.1, 14.8, 11.7, 19.6, 6.3, 18.1, 9.8, 17.6, 10.9], "shown": [34.2, 19.8, 19, 20.5, 22.6, 21.9, 26.7, 10.1, 26.2, 19.1, 25.2, 19.7]}
-{"round": 4, "build": "this", "page": "badges-scroll", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 120}
+{"round": 3, "build": "this", "page": "badges", "frames": 810, "refresh": 8.3, "missed": 13, "longest": 25, "stood": 16.7, "commits": [15.8, 5.2, 13.7, 10.6, 12, 9.9, 19.7, 13.9, 18.2, 9.8, 16.4, 11.4], "shown": [27.9, 11.7, 20.5, 19.7, 24.9, 19.8, 27.1, 18.1, 26.2, 19.8, 23.3, 15.5]}
+{"round": 3, "build": "this", "page": "badges-scroll", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 120}
+{"round": 3, "build": "this", "page": "labels-scroll", "frames": 479, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 119.7}
+{"round": 4, "build": "this", "page": "badges", "frames": 812, "refresh": 8.3, "missed": 13, "longest": 25, "stood": 8.4, "commits": [15.8, 13.3, 13.2, 10.5, 13.1, 14.6, 21.2, 10.6, 17.8, 6.7, 16, 11.5], "shown": [27, 22.8, 20.3, 20, 21.3, 23.6, 29.4, 20.3, 23.6, 16.2, 22.9, 15.1]}
+{"round": 4, "build": "this", "page": "badges-scroll", "frames": 479, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 119.7}
 {"round": 4, "build": "this", "page": "labels-scroll", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 120}
-{"round": 1, "build": "main", "page": "badges", "frames": 809, "refresh": 8.3, "missed": 17, "longest": 25, "stood": 16.7, "commits": [21.1, 8.6, 4.8, 11.7, 12.6, 7.5, 19.5, 13.6, 20.5, 8, 16.9, 10.1], "shown": [33.3, 19, 17.8, 21.7, 26.6, 18.1, 27.6, 22.5, 28.5, 18.4, 24.4, 19.9]}
-{"round": 1, "build": "main", "page": "badges-scroll", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 119.9}
-{"round": 1, "build": "main", "page": "labels-scroll", "frames": 479, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 119.7}
-{"round": 2, "build": "main", "page": "badges", "frames": 812, "refresh": 8.3, "missed": 14, "longest": 25, "stood": 8.4, "commits": [18.4, 12.2, 13.4, 10.2, 14.8, 11.8, 20.2, 14.6, 20.3, 10.4, 16.6, 12], "shown": [29.4, 20.4, 20.4, 19.7, 22.8, 22.2, 27.6, 24, 28.2, 20.3, 23.9, 21.3]}
-{"round": 2, "build": "main", "page": "badges-scroll", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 120}
-{"round": 2, "build": "main", "page": "labels-scroll", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 120}
-{"round": 3, "build": "main", "page": "badges", "frames": 810, "refresh": 8.3, "missed": 15, "longest": 25, "stood": 8.4, "commits": [22.9, 9.7, 14.1, 9, 12.5, 6.6, 21.2, 11.9, 17.1, 13.4, 18.6, 8.7], "shown": [35.1, 18.4, 21.8, 18.5, 19.6, 16.6, 28.8, 21.1, 24.5, 23, 26.5, 17.7]}
-{"round": 3, "build": "main", "page": "badges-scroll", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 120}
+{"round": 1, "build": "main", "page": "badges", "frames": 811, "refresh": 8.3, "missed": 12, "longest": 16.7, "stood": 0, "commits": [15.6, 8.1, 14.2, 7.6, 11.7, 8.4, 19.6, 12.3, 18, 13.2, 19.1, 8.3], "shown": [25.9, 16.9, 22.3, 17.3, 18.8, 12.3, 27.3, 21.3, 25.6, 21.8, 27.2, 17.7]}
+{"round": 1, "build": "main", "page": "badges-scroll", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 120}
+{"round": 1, "build": "main", "page": "labels-scroll", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.4, "stood": 0, "steps": 120}
+{"round": 2, "build": "main", "page": "badges", "frames": 811, "refresh": 8.3, "missed": 15, "longest": 25, "stood": 8.4, "commits": [18.1, 11.7, 13.9, 8.6, 14.9, 11.4, 21.6, 12.9, 17.5, 12.9, 17.4, 10.4], "shown": [30.4, 19.9, 21.5, 18.7, 23.5, 21.4, 29.6, 22, 24.6, 22.8, 25.6, 19.2]}
+{"round": 2, "build": "main", "page": "badges-scroll", "frames": 479, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 119.7}
+{"round": 2, "build": "main", "page": "labels-scroll", "frames": 479, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 119.7}
+{"round": 3, "build": "main", "page": "badges", "frames": 811, "refresh": 8.3, "missed": 14, "longest": 25, "stood": 8.4, "commits": [20.5, 8.8, 14.8, 9.6, 13.6, 13.6, 20.3, 14.2, 20.6, 8.6, 16.4, 10.3], "shown": [33, 18.6, 22.2, 18.2, 21.8, 24.4, 28.1, 23.6, 28.7, 11.3, 23.4, 19.9]}
+{"round": 3, "build": "main", "page": "badges-scroll", "frames": 479, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 119.7}
 {"round": 3, "build": "main", "page": "labels-scroll", "frames": 479, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 119.7}
-{"round": 4, "build": "main", "page": "badges", "frames": 811, "refresh": 8.3, "missed": 15, "longest": 25, "stood": 8.4, "commits": [18.5, 9, 14.3, 9.8, 15, 13.1, 19.7, 12.7, 20.5, 8.8, 15.4, 13.2], "shown": [30.3, 19.1, 20.8, 19.3, 23.2, 21.9, 27.3, 22.7, 28.5, 19.1, 22.5, 21.5]}
-{"round": 4, "build": "main", "page": "badges-scroll", "frames": 479, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 119.7}
-{"round": 4, "build": "main", "page": "labels-scroll", "frames": 479, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 119.7}
+{"round": 4, "build": "main", "page": "badges", "frames": 813, "refresh": 8.3, "missed": 13, "longest": 25, "stood": 8.4, "commits": [16.2, 12.1, 16, 14.2, 18.9, 8.5, 19.2, 13.2, 17.1, 13.3, 19.6, 6.8], "shown": [28, 21.1, 24.2, 24, 26.6, 13.1, 26.9, 21.8, 24.9, 22.4, 27.4, 10.2]}
+{"round": 4, "build": "main", "page": "badges-scroll", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 120}
+{"round": 4, "build": "main", "page": "labels-scroll", "frames": 480, "refresh": 8.3, "missed": 0, "longest": 8.3, "stood": 0, "steps": 120}

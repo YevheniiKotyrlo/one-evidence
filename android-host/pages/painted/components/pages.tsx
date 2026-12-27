@@ -192,9 +192,9 @@ const coming = (page: string, looks: readonly Look[]): Page => ({
   },
 })
 
-/** The same looks in a scroller, whose surface the core's painter draws. A field would give it views again. */
+/** The same looks in a scroller, whose surface the core's painter draws. A control would give it views again. */
 const scrolled = (page: string, all: readonly Look[]): Page => {
-  const looks = all.filter(({ holds }) => holds !== 'field')
+  const looks = all.filter(({ holds }) => holds !== 'field' && holds !== 'choice')
   return {
     kind: 'looked at',
     View: () => (

@@ -181,6 +181,18 @@ int main() {
     peach_core_impl::wraps = false;
     kept += toldEdges(list) + toldEdges(area);
   }
+  // boxes that draw nothing, which need no view of their own whatever their background-clip
+  int drawn = 0;
+  {
+    at = "a box that draws nothing";
+    Page page;
+    std::vector<peach_node> bare;
+    for (const char* clip : kClips) for (const char* padding : {"0px", "6px"})
+      bare.push_back(page.box(page.root, {{"width", "100px"}, {"height", "60px"}, {"padding", padding}, {"background-clip", clip}}));
+    page.commit();
+    page.frame();
+    for (const auto box : bare) drawn += revision(page, box) != 0;
+  }
   // a layout alone moves the edges of this box, whose shadow keeps them out of the sum that is its revision
   bool widened = false;
   {
@@ -204,6 +216,7 @@ int main() {
         widened = wide > narrow && std::abs(said[index + 3] - 4 / wide) < 1e-9 && revision(page, box) != revised;
   }
   std::printf("a box its parent makes wider is read again with its new edges: %s\n", widened ? "yes" : "no");
+  std::printf("%d of 6 boxes that draw nothing ask for a view\n", drawn);
   std::printf("%d of 3 colors that have to stay as they were are told edges\n", kept);
   std::printf("%d looks whose color ends early: %d without css's edges, %d whose edges moved unseen, what else they hold %016llx\n",
       clipped, wrongEdges, stale, (unsigned long long)restSum);
@@ -211,7 +224,7 @@ int main() {
       (unsigned long long)plainSum, (unsigned long long)revisedSum);
   std::printf("%d blended looks: %d without css's modes, what else they hold %016llx\n%d colors that changed alone made Android read a background again\n",
       blends, wrongModes, (unsigned long long)blendSum, needless);
-  const bool failed = kept || wrongModes || wrongEdges || stale || !widened;
+  const bool failed = drawn || kept || wrongModes || wrongEdges || stale || !widened;
   std::printf(failed ? "failed\n" : "passed\n");
   return failed;
 }

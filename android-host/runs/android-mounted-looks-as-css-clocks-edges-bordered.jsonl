@@ -1,0 +1,8 @@
+{"build": "this", "page": "edges-bordered", "round": 1, "main thread ran (ms)": 2408, "mean clock (GHz)": 0.85, "cycles (million)": 2056}
+{"build": "this", "page": "edges-bordered", "round": 2, "main thread ran (ms)": 2394, "mean clock (GHz)": 0.87, "cycles (million)": 2078}
+{"build": "this", "page": "edges-bordered", "round": 3, "main thread ran (ms)": 2417, "mean clock (GHz)": 0.85, "cycles (million)": 2060}
+{"build": "this", "page": "edges-bordered", "round": 4, "main thread ran (ms)": 2391, "mean clock (GHz)": 0.86, "cycles (million)": 2055}
+{"build": "main", "page": "edges-bordered", "round": 1, "main thread ran (ms)": 2376, "mean clock (GHz)": 0.86, "cycles (million)": 2036}
+{"build": "main", "page": "edges-bordered", "round": 2, "main thread ran (ms)": 2384, "mean clock (GHz)": 0.86, "cycles (million)": 2045}
+{"build": "main", "page": "edges-bordered", "round": 3, "main thread ran (ms)": 2405, "mean clock (GHz)": 0.85, "cycles (million)": 2047}
+{"build": "main", "page": "edges-bordered", "round": 4, "main thread ran (ms)": 2372, "mean clock (GHz)": 0.86, "cycles (million)": 2048}

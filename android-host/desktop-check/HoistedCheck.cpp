@@ -51,11 +51,9 @@ struct Java {
   bool valid = false, partial = false, needsFull = false;
   int pass = 0;
   Java() { state.values.assign(9, 0); }
+  // takes one view out of its parent's, with those that still stand in it
   void leave(jlong handle) {
-    if (!views.erase(handle)) return;
-    std::vector<jlong> below;
-    for (const auto& [held, view] : views) if (view.parent == handle) below.push_back(held);
-    for (const auto held : below) leave(held);
+    if (const auto found = views.find(handle); found != views.end()) found->second.retired = true;
   }
   void node(va_list args) {
     const auto handle = va_arg(args, jlong), parent = va_arg(args, jlong);
@@ -66,7 +64,11 @@ struct Java {
   void removed(const Longs& handles) {
     for (const auto handle : handles.values) {
       stale.push_back(handle);
-      if (const auto found = views.find(handle); found != views.end() && !found->second.retired) needsFull = true;
+      const auto found = views.find(handle);
+      if (found == views.end() || found->second.retired) continue;
+      const auto parent = views.find(found->second.parent);
+      if (parent != views.end() && parent->second.retired) found->second.retired = true;
+      else needsFull = true;
     }
   }
 } java;
@@ -206,7 +208,7 @@ struct Page {
     if (status == kMountPartial && java.needsFull) { full = true; status = send(true); }
     if (status != PEACH_OK && status != kMountPartial && status != kMountUnchanged) ok(PEACH_E_HOST, __LINE__);
     if (full) for (const auto& [handle, view] : java.views) if (view.pass != java.pass) java.stale.push_back(handle);
-    for (const auto handle : std::vector(java.stale)) java.leave(handle);
+    for (const auto handle : java.stale) java.views.erase(handle);
   }
   bool waits() const { return reinterpret_cast<Published*>(published)->waiting; }
 
@@ -389,7 +391,7 @@ void random(uint32_t seed, bool plain = false) {
   };
   for (int step = 0; step < 40; ++step) {
     const std::string which = name + ", step " + std::to_string(step);
-    const int act = roll(8);
+    const int act = roll(9);
     if (act < 3) {
       const auto moved = any(scrollers);
       page.scroll(moved, roll(5) ? double(roll(int(page.reach(moved)) + 1)) : 0);
@@ -402,12 +404,16 @@ void random(uint32_t seed, bool plain = false) {
     else if (act == 4) page.style(wrapper, wrap());
     else if (act == 5) fill(wrapper);
     else if (act == 6) { if (leaves.size() > 20) gone(any(leaves)); }
+    else if (act == 7) Page::ok(peach_txn_insert(page.txn, wrapper, any(leaves), PEACH_NODE_NONE), __LINE__);
     else {
-      const auto leaf = any(leaves);
-      Page::ok(peach_txn_insert(page.txn, wrapper, leaf, PEACH_NODE_NONE), __LINE__);
+      // a wrapper goes into another with all it holds
+      const auto moved = any(wrappers);
+      bool inside = false;
+      page.walk(page.slot(moved), false, [&](int at, bool) { inside |= page.core->table->handle(at) == wrapper; });
+      if (!inside) Page::ok(peach_txn_insert(page.txn, wrapper, moved, PEACH_NODE_NONE), __LINE__);
     }
     page.commit();
-    page.shows(which + (act == 3 ? ", a box styled" : act == 4 ? ", a wrapper styled" : act == 5 ? ", boxes added" : act == 6 ? ", a box gone" : ", a box moved"));
+    page.shows(which + (act == 3 ? ", a box styled" : act == 4 ? ", a wrapper styled" : act == 5 ? ", boxes added" : act == 6 ? ", a box gone" : act == 7 ? ", a box moved" : ", a wrapper moved"));
   }
 }
 
@@ -475,14 +481,16 @@ void moving(bool inside) {
       took[took.size() / 10], double(sent - sentBefore) / 600);
 }
 
-/** What a frame costs as 1,000 rows scroll by a row a frame, each with a hidden label or without one. */
-void scrolled(bool label) {
+/** What a frame costs as 1,000 rows scroll by a row a frame, each with a hidden label, with a badge that is positioned in its row, or without either. */
+void scrolled(bool label, bool badge = false) {
   at = "rows that scroll";
   Page page;
   const auto list = page.box(page.root, {{"height", "300px"}, {"overflow-y", "auto"}});
   for (int index = 0; index < 1000; ++index) {
-    const auto button = page.box(page.box(list, {{"height", "40px"}}), {{"height", "20px"}, {"background-color", "blue"}});
+    const auto row = page.box(list, {{"height", "40px"}, {"position", badge ? "relative" : "static"}});
+    const auto button = page.box(row, {{"height", "20px"}, {"background-color", "blue"}});
     if (label) page.box(button, {{"position", "absolute"}, {"width", "1px"}, {"height", "1px"}, {"background-color", "red"}});
+    if (badge) page.box(row, {{"position", "absolute"}, {"top", "4px"}, {"right", "4px"}, {"width", "12px"}, {"height", "12px"}, {"background-color", "red"}});
   }
   page.commit();
   page.shows(at);
@@ -494,7 +502,62 @@ void scrolled(bool label) {
     took.push_back(std::chrono::duration<double, std::micro>(std::chrono::steady_clock::now() - began).count());
   }
   std::ranges::sort(took);
-  std::printf("1000 rows scroll, %s: %.1f us a frame\n", label ? "each with a hidden label" : "without labels", took[took.size() / 10]);
+  std::printf("1000 rows scroll, %s: %.1f us a frame\n", label ? "each with a hidden label" : badge ? "each with a badge" : "without labels", took[took.size() / 10]);
+}
+
+/** What a frame costs beside 400 rows, each with a hidden label or without one, as one more, with a label or not, comes or goes in it, in their list or above it. */
+void changed(bool label, bool inside, bool own) {
+  at = "a row that comes and goes";
+  Page page;
+  const auto above = page.box(page.root, {{"height", "40px"}});
+  const auto list = page.box(page.root, {{"height", "300px"}, {"overflow-y", "auto"}});
+  const auto row = [&](peach_node parent, bool labelled) {
+    const auto made = page.box(parent, {{"height", "40px"}});
+    const auto button = page.box(made, {{"height", "20px"}, {"background-color", "blue"}});
+    if (labelled) page.box(button, {{"position", "absolute"}, {"width", "1px"}, {"height", "1px"}, {"background-color", "red"}});
+    return made;
+  };
+  const auto more = inside ? list : above;
+  for (int index = 0; index < 400; ++index) row(list, label);
+  page.commit();
+  page.shows(at);
+  std::vector<double> took;
+  peach_node last = 0;
+  for (int step = 1; step <= 600; ++step) {
+    page.begin();
+    if (last) page.remove(std::exchange(last, 0)); else last = row(more, own);
+    page.commit();
+    const auto began = std::chrono::steady_clock::now();
+    page.frame();
+    took.push_back(std::chrono::duration<double, std::micro>(std::chrono::steady_clock::now() - began).count());
+  }
+  std::ranges::sort(took);
+  std::printf("a %s row comes or goes %s 400 rows, %s: %.1f us a frame\n", own ? "labelled" : "plain", inside ? "among" : "above",
+      label ? "each with a hidden label" : "without labels", took[took.size() / 10]);
+}
+
+/** What it costs as 5,000 rows leave a page at once, each with a hidden label or without one. */
+void left(bool label) {
+  at = "rows that leave";
+  std::vector<double> took;
+  for (int turn = 0; turn < 5; ++turn) {
+    Page page;
+    const auto list = page.box(page.root, {{"height", "300px"}, {"overflow-y", "auto"}});
+    const auto all = page.box(list, {});
+    for (int index = 0; index < 5000; ++index) {
+      const auto button = page.box(page.box(all, {{"height", "40px"}}), {{"height", "20px"}, {"background-color", "blue"}});
+      if (label) page.box(button, {{"position", "absolute"}, {"width", "1px"}, {"height", "1px"}, {"background-color", "red"}});
+    }
+    page.commit();
+    for (int frame = 0; frame < 3 || page.waits(); ++frame) page.frame();
+    page.begin();
+    page.remove(all);
+    const auto began = std::chrono::steady_clock::now();
+    page.commit();
+    page.frame();
+    took.push_back(std::chrono::duration<double, std::micro>(std::chrono::steady_clock::now() - began).count());
+  }
+  std::printf("5000 rows leave at once, %s: %.1f us\n", label ? "each with a hidden label" : "without labels", std::ranges::min(took));
 }
 
 /** A box taller than the window holds a label painted past the page's scroller, and comes up until the label is in sight. */
@@ -527,13 +590,21 @@ void carried(bool host, bool inner, bool shifted) {
 int main() {
   // what the frames cost, alone
   if (const char* only = std::getenv("COST_OF")) {
-    if (*only == 'p') scrolled(false);
-    else if (*only == 'l') scrolled(true);
+    const std::string_view page = only;
+    if (page == "plain") scrolled(false);
+    else if (page == "labelled") scrolled(true);
+    else if (page == "badged") scrolled(false, true);
+    else if (page == "among-plain") changed(false, true, false);
+    else if (page == "among-labelled") changed(true, true, true);
+    else if (page == "above-labelled") changed(true, false, true);
+    else if (page == "above") changed(true, false, false);
+    else if (page == "left-plain") left(false);
+    else if (page == "left-labelled") left(true);
     return 0;
   }
-  if (std::getenv("COST")) return moving(false), moving(true), scrolled(false), scrolled(true), 0;
-  // one random page alone
-  if (const char* seed = std::getenv("SEED")) return random(uint32_t(std::atoi(seed))), broken;
+  if (std::getenv("COST")) return moving(false), moving(true), scrolled(false), scrolled(true), changed(false, true, false), changed(true, true, true), changed(true, false, true), changed(true, false, false), left(false), left(true), 0;
+  // one random page alone, PLAIN for one without a positioned box
+  if (const char* seed = std::getenv("SEED")) return random(uint32_t(std::atoi(seed)), std::getenv("PLAIN")), broken;
   for (const bool host : {false, true}) for (const bool inner : {false, true})
     for (const bool shifted : {false, true}) carried(host, inner, shifted);
   std::printf("a label carried by a tall box: missed %d times, kept far %d times\n", missing, kept);
@@ -543,6 +614,12 @@ int main() {
   moving(true);
   scrolled(false);
   scrolled(true);
+  changed(false, true, false);
+  changed(true, true, true);
+  changed(true, false, true);
+  changed(true, false, false);
+  left(false);
+  left(true);
   for (const int rows : {120, 1000})
     std::printf("%d rows hold %zu views, and %zu with a hidden label in each\n", rows, labelled(rows, false), labelled(rows, true));
   missing = kept = 0;
