@@ -36,3 +36,4 @@ Checks and timings behind my pull requests to [onejs/one](https://github.com/one
 | What One's iOS host does of its own: frosted glass, rows with native controls, and borders | [ios](ios/README.md) |
 | [#1695](https://github.com/onejs/one/pull/1695): far rows with a hidden label, among the pages that show what One's Android host costs and draws, on One 3.24.0 to 3.26.4 | [android-host](android-host/README.md) |
 | [#1697](https://github.com/onejs/one/pull/1697): a limit, a margin or a padding in percent once the container has another size, beside browsers | [percentages](percentages/README.md) |
+| [#1698](https://github.com/onejs/one/pull/1698): native controls that a rule restyles, and sliders a page draws, on `main` and with the change | [tints](tints/README.md) and [ranges](ranges/README.md) |
