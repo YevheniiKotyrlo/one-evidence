@@ -26,7 +26,7 @@ Checks and timings behind my pull requests to [onejs/one](https://github.com/one
 | [#1652](https://github.com/onejs/one/pull/1652): the focus of an element that a commit moves, on `main`, with the change and in react-dom | [focus](focus/README.md) |
 | [#1646](https://github.com/onejs/one/pull/1646): transitions and stores while newer state comes, beside `main` and the browser | [turns](turns/README.md) |
 | [#1654](https://github.com/onejs/one/pull/1654): what an `onPageScroll` handler moves beside a pager, on Android | [pager-moves](pager-moves/README.md) |
-| What follows the keyboard as it opens and closes, on Android, with `main` and with the change | [keyboard-moves](keyboard-moves/README.md) |
+| [#1670](https://github.com/onejs/one/pull/1670): what follows the keyboard as it opens and closes, on Android | [keyboard-moves](keyboard-moves/README.md) |
 | [#1650](https://github.com/onejs/one/pull/1650): what follows a scroll of React Native's own scroll views, on Android | [react-native-scrolls](react-native-scrolls/README.md) |
 | [#1651](https://github.com/onejs/one/pull/1651): what Android's mount reads at each publish, on pages whose boxes have no background | [rows](rows/README.md) |
 | [#1655](https://github.com/onejs/one/pull/1655): the page's `::placeholder` and `::selection` colors in a text field, on Android | [fields](fields/README.md) |
