@@ -12,7 +12,7 @@ What each change to One's Android host does to a page that keeps changing, or to
 
 ## Running them
 
-With One 3.26.0, from an empty folder:
+With the release of One its row names, from an empty folder:
 
 ```sh
 git clone --depth 1 https://github.com/YevheniiKotyrlo/one-evidence
