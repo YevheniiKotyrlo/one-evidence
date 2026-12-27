@@ -1,7 +1,7 @@
-const id = 'dev.one.repro.speed'
+const id = 'dev.one.repro.ranges'
 
 export default {
-  app: { name: 'One speed', scheme: 'onespeed' },
+  app: { name: 'One ranges', scheme: 'oneranges' },
   native: { app: { android: { applicationId: id }, ios: { bundleId: id } } },
   web: { defaultRenderMode: 'spa' },
 }
