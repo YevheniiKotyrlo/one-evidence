@@ -1,0 +1,15 @@
+$ bash run.sh
+one v3.27.1
+one again: 17 scripts, 14 with a new name, 1 with a new text
+one word: 17 scripts, 14 with a new name, 2 with a new text
+one shared: 17 scripts, 14 with a new name, 2 with a new text
+table again: 17 scripts, 1 with a new name, 1 with a new text
+table word: 17 scripts, 2 with a new name, 2 with a new text
+table shared: 17 scripts, 5 with a new name, 2 with a new text
+Chromium 161.0.8219.4
+one    again   first visit 11 scripts, 88373 bytes; back after the release 10 scripts, 88305 bytes
+one    word    first visit 11 scripts, 88373 bytes; back after the release 10 scripts, 88412 bytes
+one    shared  first visit 11 scripts, 88373 bytes; back after the release 10 scripts, 88324 bytes
+table  again   first visit 11 scripts, 88407 bytes; back after the release 1 scripts, 252 bytes
+table  word    first visit 11 scripts, 88407 bytes; back after the release 1 scripts, 249 bytes
+table  shared  first visit 11 scripts, 88407 bytes; back after the release 4 scripts, 3959 bytes
