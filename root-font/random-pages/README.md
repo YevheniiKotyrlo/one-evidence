@@ -1,0 +1,5 @@
+# `main` and the pull request over random pages
+
+- [`root-styles.inc`](root-styles.inc) takes the place of all that follows the helpers in `core-abi/closure/host.cpp`, from `static void contract() {` on. `bun core-abi/closure/build.ts native abi` builds it. `abi differ 2000` gives each page's root its inline style once whole on `body`, as the client of `main` does, and once apart, as the pull request does, and compares each box and computed style. `abi whole 2000` prints a sum of each page, which the cores of both builds share. `abi plain` is the page whose instructions are counted, under callgrind. `abi lookup` asks the core for `html` from the root node, by a selector the client compiled.
+- [`client.tsx`](client.tsx) goes in `one-v3/test/react-runtime/` and runs from `one-v3`: `NODE_ENV=production ONE_REACT_RUNTIME=one ONE_PLATFORM=ios bun test/react-runtime/client.tsx 300`. It prints a sum of each commit the client sends the core.
+- [`root-styles.log`](root-styles.log), [`client.log`](client.log): what they printed.
