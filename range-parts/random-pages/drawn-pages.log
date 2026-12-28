@@ -1,0 +1,5 @@
+main, 31d17a499178f03512bc2617ed787cdc61be9b83, draws the same twice
+the pull request, 5be5eb59dc, draws the same twice
+590373 boxes, 10106 inputs, 716 events
+main and the pull request make the same of all 3000 pages, 13 of which stop the core of both ("Expect custom baseline function to not return NaN")
+instructions of the first 60 pages, without the encoding of styles: 532918163 on main, 533452511 with the pull request

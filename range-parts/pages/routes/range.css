@@ -1,0 +1,26 @@
+main {
+  background-color: lightgray;
+  padding: 96px 24px;
+}
+
+input {
+  appearance: none;
+  background-color: transparent;
+  margin: 0;
+  width: 240px;
+}
+
+input::-webkit-slider-runnable-track {
+  background-color: gold;
+  border-radius: 8px;
+  height: 16px;
+}
+
+input::-webkit-slider-thumb {
+  appearance: none;
+  background-color: rebeccapurple;
+  border-radius: 24px;
+  height: 48px;
+  margin-top: -16px;
+  width: 48px;
+}

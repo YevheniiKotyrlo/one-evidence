@@ -1,0 +1,18 @@
+main { box-sizing: border-box; min-height: 100vh; padding: 64px 24px 24px; font-family: sans-serif; color: black; background-color: white; }
+p { margin: 0 0 4px; font-size: 14px; line-height: 18px; }
+.slider { position: relative; height: 32px; margin-bottom: 8px; }
+.rule input { position: absolute; inset: 8px 0; width: 100%; height: 16px; margin: 0; border-radius: 8px; background-color: gold; appearance: none; }
+.a input::-webkit-slider-thumb { appearance: none; }
+.b input::-webkit-slider-thumb { appearance: none; width: 24px; height: 24px; background: transparent; }
+.c input::-webkit-slider-thumb { appearance: none; background: rebeccapurple; }
+.d input::-webkit-slider-thumb { appearance: none; box-shadow: 0 2px 6px black; }
+.e input::-webkit-slider-thumb { appearance: none; width: 24px; height: 24px; background: rebeccapurple; }
+.f input::-webkit-slider-thumb { appearance: none; width: 24px; height: 24px; border: 2px solid rebeccapurple; }
+.g input::-webkit-slider-thumb { width: 24px; height: 24px; background: rebeccapurple; }
+.h input::-webkit-slider-runnable-track { height: 24px; border-radius: 12px; background: lightsteelblue; }
+.covered input { position: absolute; inset: 8px 0; width: 100%; height: 16px; margin: 0; opacity: 0.02; }
+.track { position: absolute; inset: 8px 0; border-radius: 8px; background-color: gold; }
+.thumb { position: absolute; top: 0; width: 32px; height: 32px; border-radius: 16px; background-color: rebeccapurple; pointer-events: none; }
+.dark.e input::-webkit-slider-thumb { background: seagreen; }
+.tone input::-webkit-slider-thumb { appearance: none; width: 24px; height: 24px; border-radius: 12px; background: var(--tone); }
+button { min-height: 40px; padding: 0 20px; font-size: 15px; }
