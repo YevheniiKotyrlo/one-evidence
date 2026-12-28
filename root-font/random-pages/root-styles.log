@@ -1,0 +1,5 @@
+0 of 2000 pages differ
+main's core and the head's say the same of 2000 pages
+main: 1004357225 instructions for the page that sets nothing
+head: 1004359428 instructions for the page that sets nothing
+found 1, another node than the root's: yes, html 32px, body 20px
