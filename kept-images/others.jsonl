@@ -1,0 +1,42 @@
+{"side": "main", "page": "others", "launch": "first", "app": [12094, 12096], "sized": "200 x 200", "withHeader": 16404, "shownWithout": 9502}
+{"side": "main", "page": "others", "launch": "next", "app": [12096, 12088], "sized": "200 x 200", "withHeader": 14727, "shownWithout": 9502}
+{"side": "main", "page": "font", "launch": "first", "received": 347938}
+{"side": "main", "page": "font", "launch": "next", "received": 347934}
+{"side": "main", "launch": "first", "page": "cancelled", "ended": 6, "of": 6, "loaded": 6, "ms": 352, "received": 25269}
+{"side": "main", "launch": "next", "page": "again", "ended": 6, "of": 6, "loaded": 6, "ms": 312, "received": 25267}
+{"side": "main", "launch": "first", "page": "varied", "ended": 6, "of": 6, "loaded": 0, "ms": 862, "received": 12814}
+{"side": "main", "launch": "next", "page": "varied", "ended": 6, "of": 6, "loaded": 0, "ms": 868, "received": 12812}
+{"side": "main", "launch": "first", "page": "cookie", "ended": 1, "of": 1, "loaded": 0, "ms": 127, "received": 543, "sent": ["{Cookie=[one=1]}"]}
+{"side": "main", "launch": "next", "page": "no-cookie", "ended": 1, "of": 1, "loaded": 0, "ms": 589, "received": 5182}
+{"side": "earlier", "page": "others", "launch": "first", "app": [12098, 12144], "sized": "200 x 200", "withHeader": 14727, "shownWithout": 9502}
+{"side": "earlier", "page": "others", "launch": "next", "app": [19228, 12100], "sized": "200 x 200", "withHeader": 14727, "shownWithout": 0}
+{"side": "earlier", "page": "font", "launch": "first", "received": 347945}
+{"side": "earlier", "page": "font", "launch": "next", "received": 355030}
+{"side": "earlier", "launch": "first", "page": "cancelled", "ended": 6, "of": 6, "loaded": 6, "ms": 365, "received": 53629}
+{"side": "earlier", "launch": "next", "page": "again", "ended": 6, "of": 6, "loaded": 6, "ms": 30, "received": 0}
+{"side": "earlier", "launch": "first", "page": "varied", "ended": 6, "of": 6, "loaded": 0, "ms": 775, "received": 31369}
+{"side": "earlier", "launch": "next", "page": "varied", "ended": 6, "of": 6, "loaded": 0, "ms": 35, "received": 0}
+{"side": "earlier", "launch": "first", "page": "cookie", "ended": 1, "of": 1, "loaded": 0, "ms": 130, "received": 543, "sent": ["{Cookie=[one=1]}"]}
+{"side": "earlier", "launch": "next", "page": "no-cookie", "ended": 1, "of": 1, "loaded": 0, "ms": 35, "received": 0}
+{"side": "head", "page": "others", "launch": "first", "app": [12094, 12100], "sized": "200 x 200", "withHeader": 14727, "shownWithout": 9502}
+{"side": "head", "page": "others", "launch": "next", "app": [19180, 12086], "sized": "200 x 200", "withHeader": 14904, "shownWithout": 0}
+{"side": "head", "page": "font", "launch": "first", "received": 347931}
+{"side": "head", "page": "font", "launch": "next", "received": 355013}
+{"side": "head", "launch": "first", "page": "cancelled", "ended": 6, "of": 6, "loaded": 6, "ms": 288, "received": 53613}
+{"side": "head", "launch": "next", "page": "again", "ended": 6, "of": 6, "loaded": 6, "ms": 35, "received": 0}
+{"side": "head", "launch": "first", "page": "varied", "ended": 6, "of": 6, "loaded": 0, "ms": 837, "received": 31368}
+{"side": "head", "launch": "next", "page": "varied", "ended": 6, "of": 6, "loaded": 0, "ms": 30, "received": 0}
+{"side": "head", "launch": "first", "page": "cookie", "ended": 1, "of": 1, "loaded": 0, "ms": 124, "received": 543, "sent": ["{Cookie=[one=1]}"]}
+{"side": "head", "launch": "next", "page": "no-cookie", "ended": 1, "of": 1, "loaded": 0, "ms": 628, "received": 5183}
+{"side": "main", "launch": "first", "page": "stale", "ended": 24, "of": 24, "loaded": 24, "ms": 3306, "received": 60013}
+{"side": "earlier", "launch": "first", "page": "stale", "ended": 24, "of": 24, "loaded": 24, "ms": 282, "received": 78142}
+{"side": "head", "launch": "first", "page": "stale", "ended": 24, "of": 24, "loaded": 24, "ms": 296, "received": 78194}
+{"side": "main", "launch": "past their time", "page": "stale", "ended": 24, "of": 24, "loaded": 24, "ms": 2683, "received": 58942}
+{"side": "earlier", "launch": "past their time", "page": "stale", "ended": 24, "of": 24, "loaded": 24, "ms": 284, "received": 48701}
+{"side": "head", "launch": "past their time", "page": "stale", "ended": 24, "of": 24, "loaded": 24, "ms": 247, "received": 47898}
+{"side": "main", "launch": "after that", "page": "stale", "ended": 24, "of": 24, "loaded": 24, "ms": 474, "received": 56315}
+{"side": "earlier", "launch": "after that", "page": "stale", "ended": 24, "of": 24, "loaded": 24, "ms": 273, "received": 48677}
+{"side": "head", "launch": "after that", "page": "stale", "ended": 24, "of": 24, "loaded": 24, "ms": 277, "received": 48625}
+{"side": "main", "launch": "once more", "page": "stale", "ended": 24, "of": 24, "loaded": 24, "ms": 485, "received": 56373}
+{"side": "earlier", "launch": "once more", "page": "stale", "ended": 24, "of": 24, "loaded": 24, "ms": 287, "received": 48643}
+{"side": "head", "launch": "once more", "page": "stale", "ended": 24, "of": 24, "loaded": 24, "ms": 273, "received": 48649}
