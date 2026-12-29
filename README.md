@@ -26,6 +26,7 @@ Checks and timings behind my pull requests to [onejs/one](https://github.com/one
 | [#1613](https://github.com/onejs/one/pull/1613) to [#1622](https://github.com/onejs/one/pull/1622): ten speed changes, each measured alone beside `main` and the browser | [speed](speed/README.md) |
 | [#1652](https://github.com/onejs/one/pull/1652): the focus of an element that a commit moves, on `main`, with the change and in react-dom | [focus](focus/README.md) |
 | [#1646](https://github.com/onejs/one/pull/1646): transitions and stores while newer state comes, beside `main` and the browser | [turns](turns/README.md) |
+| [#1796](https://github.com/onejs/one/pull/1796): what the names of controls cost a commit | [control-names](control-names/README.md) |
 | [#1789](https://github.com/onejs/one/pull/1789): images from a server at the next launch, on Android | [kept-images](kept-images/README.md) |
 | [#1777](https://github.com/onejs/one/pull/1777): a range input's track and thumb as the page styles them, beside `main`, Chrome and Safari | [range-parts](range-parts/README.md) |
 | [#1654](https://github.com/onejs/one/pull/1654): what an `onPageScroll` handler moves beside a pager, on Android | [pager-moves](pager-moves/README.md) |

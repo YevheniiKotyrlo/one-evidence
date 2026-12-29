@@ -4,20 +4,14 @@
 
 ## The page on Android
 
-The native host is built by hand, on Linux, once a side, with a One home (`ONE_HOME`) and an application id of its own a side:
+`android.sh` builds the page, `index.tsx` with `one.config.ts`, into a release app with the native host of one commit. It runs on Linux, and its first lines say what it needs. Each side gets a One home, a checkout and an application id of its own. The first run also fetches and builds Skia. On 24 cores `main` took 27 minutes and the pull request 15. Both leave 25 GB, 17 of them Skia in `~/builders` and 8 in `/tmp/control-names-android`, or in `WORK` where it is set.
 
-1. `one create app` with One 3.27.1, `index.tsx` as `routes/index.tsx`, `one.config.ts` over the app's own, and `one build --target android` once, which installs the release's host below the One home.
-2. A checkout of the commit, with `bun install` in `source`. `prepare-native.ts` wants upstream Skia at `~/builders/skia`, at the `skiaUpstreamRevision` of `vendor/canvaskit-revisions.json` and with its dependencies synced. In `source/packages/peach-engine/core-abi`:
+```sh
+bash android.sh main 31d17a499178f03512bc2617ed787cdc61be9b83
+bash android.sh pr 43d36d18f5c1eb2edda767dc47d4bd7409c52727
+```
 
-   ```sh
-   export PEACH_CLOSURE_OUT=/tmp/core-main
-   bun closure/prepare-native.ts android && bun closure/build.ts android library
-   ```
-
-3. The markdown library by `markdown/build.ts` and `libpeach.so`, plain and with drawing, by `linkAndroidHost()` of `android/link-host.ts`, both as `produce-runtime.ts` calls them. They link against the Bun engine for arm64: `libbun.so`, `embed.h` and `jsc/`.
-4. The two libraries in the places of `hosts.plain` and `hosts.drawing` in `runtime.json` of `@one/runtime-android-arm64`, below the One home's `native/installed`, with their sums in that file. Then `one build --target android` again, which leaves `.one/native/android/app.apk`.
-
-Install both apps and open them by turns. The page times its scenes by itself in about a minute and writes the median of each on the screen. It then waits on the first scene, where I tapped "Tap beside" 20 times and typed `abcdefghijklmnopqrst` into "Field 3", with the phone's own input.
+Install `/tmp/control-names-android/main.apk` and `/tmp/control-names-android/pr.apk` and open them by turns, each closed and opened anew. An app of these ids that was built on another machine has to be removed first, since another key signed it. The page times its scenes by itself in about a minute and writes the median of each on the screen. It then waits on the first scene, where I first tapped "Tap beside" 20 times and then typed `abcdefghijklmnopqrst` into "Field 3", with the phone's own input.
 
 ## The page on iOS
 
@@ -29,7 +23,7 @@ This half is described and not scripted. I compiled each source of the core that
 
 ## The random pages
 
-`drawn.cpp` draws pages and prints the name and the description of every element after each change. In a checkout of `main`, with `drawn.cpp` copied into its `source` folder:
+`drawn.cpp` draws pages and prints the name and the description of every element after each change. In a checkout of `main`, as `android.sh` leaves one in `/tmp/control-names-android/one-main`, with `drawn.cpp` copied into its `source` folder:
 
 ```sh
 cd source
