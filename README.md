@@ -46,3 +46,4 @@ Checks and timings behind my pull requests to [onejs/one](https://github.com/one
 | iOS: a release build ignores `color-scheme: light dark` inside `@layer` and stays light | [issues/ios-a-color-scheme-named-in-a-layer-is-ignored](issues/ios-a-color-scheme-named-in-a-layer-is-ignored/README.md) |
 | Android 12: `overflow` clips nothing if a box's corners have different radii | [issues/android-a-box-with-unequal-corners-clips-nothing-before-android-13](issues/android-a-box-with-unequal-corners-clips-nothing-before-android-13/README.md) |
 | Android: a swiped `scroll-snap` strip stops between two pages when JavaScript is busy | [issues/android-a-snapping-strip-stops-between-two-pages](issues/android-a-snapping-strip-stops-between-two-pages/README.md) |
+| Feature request: `new Worker(new URL(…))` in iOS and Android apps, as on the web | [issues/native-no-worker-of-the-apps-own-lives-on](issues/native-no-worker-of-the-apps-own-lives-on/README.md) |
