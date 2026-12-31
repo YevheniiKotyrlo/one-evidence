@@ -45,3 +45,4 @@ Checks and timings behind my pull requests to [onejs/one](https://github.com/one
 | iOS and Android: `Drawing.ParagraphBuilder` doesn't use the app's own font | [issues/native-a-drawn-paragraph-knows-no-font-of-the-app](issues/native-a-drawn-paragraph-knows-no-font-of-the-app/README.md) |
 | iOS: a release build ignores `color-scheme: light dark` inside `@layer` and stays light | [issues/ios-a-color-scheme-named-in-a-layer-is-ignored](issues/ios-a-color-scheme-named-in-a-layer-is-ignored/README.md) |
 | Android 12: `overflow` clips nothing if a box's corners have different radii | [issues/android-a-box-with-unequal-corners-clips-nothing-before-android-13](issues/android-a-box-with-unequal-corners-clips-nothing-before-android-13/README.md) |
+| Android: a swiped `scroll-snap` strip stops between two pages when JavaScript is busy | [issues/android-a-snapping-strip-stops-between-two-pages](issues/android-a-snapping-strip-stops-between-two-pages/README.md) |
