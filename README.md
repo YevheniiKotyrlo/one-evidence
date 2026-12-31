@@ -43,3 +43,4 @@ Checks and timings behind my pull requests to [onejs/one](https://github.com/one
 | iOS and Android: a screen reader can't change a `UI.Slider` that has its own style | [issues/native-a-screen-reader-moves-no-aria-slider](issues/native-a-screen-reader-moves-no-aria-slider/README.md) |
 | iOS: a transition of `translate` in percent still freezes while JavaScript is busy | [issues/ios-a-transition-in-percent-stands-still-while-the-page-works](issues/ios-a-transition-in-percent-stands-still-while-the-page-works/README.md) |
 | iOS and Android: `Drawing.ParagraphBuilder` doesn't use the app's own font | [issues/native-a-drawn-paragraph-knows-no-font-of-the-app](issues/native-a-drawn-paragraph-knows-no-font-of-the-app/README.md) |
+| iOS: a release build ignores `color-scheme: light dark` inside `@layer` and stays light | [issues/ios-a-color-scheme-named-in-a-layer-is-ignored](issues/ios-a-color-scheme-named-in-a-layer-is-ignored/README.md) |
