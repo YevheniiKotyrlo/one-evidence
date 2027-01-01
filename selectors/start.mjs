@@ -53,7 +53,7 @@ const taken = {}
 function reading(kind, label, side) {
   const id = `dev.one.repro.cold${side}`
   adb('shell', 'am', 'force-stop', id)
-  adb('shell', 'monkey', '-p', id, '-c', 'android.intent.category.LAUNCHER', '1')
+  adb('shell', 'am', 'start', '-n', `${id}/dev.peach.core.PeachActivity`)
   const [left, top, right, bottom] = readUntil(`the button "${label}"`, (tree) =>
     new RegExp(`<node [^>]*(?:text|content-desc)="${label}"[^>]*bounds="\\[(\\d+),(\\d+)\\]\\[(\\d+),(\\d+)\\]"`).exec(tree)?.slice(1).map(Number))
   adb('shell', 'input', 'tap', String((left + right) >> 1), String((top + bottom) >> 1))

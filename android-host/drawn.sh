@@ -8,7 +8,7 @@ app=${1:?usage: ANDROID_SERIAL=<serial> bash drawn.sh <application id>} asked=$(
 trap 'rm -f "$asked" "$steps"' EXIT
 adb shell am force-stop "$app"
 adb logcat -c
-adb shell "monkey -p $app -c android.intent.category.LAUNCHER 1 > /dev/null 2>&1
+adb shell "am start -n $app/dev.peach.core.PeachActivity > /dev/null 2>&1
   end=\$((\$(date +%s) + 34))
   while [ \$(date +%s) -lt \$end ]; do
     echo \"\$(date +%s%3N) \$(dumpsys gfxinfo $app | grep -m 1 'Total frames rendered' | grep -oE '[0-9]+')\"
