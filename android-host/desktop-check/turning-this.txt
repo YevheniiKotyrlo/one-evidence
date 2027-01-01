@@ -1,0 +1,36 @@
+$ bash one-evidence/android-host/desktop-check/hoisted-check.sh checked TurningCheck.cpp
+pages 0 to 49: 16452 frames, 72214 nodes sent, 785796 views held, the same views where 3a289bffa08cf681
+passed
+$ FROM=50 checked/source/hoisted-check/native/abi
+pages 50 to 99: 16596 frames, 64972 nodes sent, 695965 views held, the same views where 7c7af2cbd6cf254f
+passed
+$ FROM=100 checked/source/hoisted-check/native/abi
+pages 100 to 149: 16794 frames, 69311 nodes sent, 747756 views held, the same views where ee13ad9822fcf351
+passed
+$ FROM=150 checked/source/hoisted-check/native/abi
+pages 150 to 199: 16451 frames, 70495 nodes sent, 788065 views held, the same views where c57f3efadf967f34
+passed
+$ FROM=200 checked/source/hoisted-check/native/abi
+pages 200 to 249: 16391 frames, 70239 nodes sent, 753021 views held, the same views where 211e2cfc0913e426
+passed
+$ FROM=250 checked/source/hoisted-check/native/abi
+pages 250 to 299: 16441 frames, 69696 nodes sent, 734700 views held, the same views where c249354c6f87b410
+passed
+$ IOS=1 FROM=0 checked/source/hoisted-check/native/abi
+pages 0 to 49: 8222 frames, 1904440 numbers handed to the host, the same layers where 188fb282432ae045
+passed
+$ IOS=1 FROM=50 checked/source/hoisted-check/native/abi
+pages 50 to 99: 8294 frames, 1699125 numbers handed to the host, the same layers where 703d5033b005f93a
+passed
+$ IOS=1 FROM=100 checked/source/hoisted-check/native/abi
+pages 100 to 149: 8390 frames, 1823139 numbers handed to the host, the same layers where a9aec5bf2e3717f9
+passed
+$ IOS=1 FROM=150 checked/source/hoisted-check/native/abi
+pages 150 to 199: 8216 frames, 1888746 numbers handed to the host, the same layers where 0e5f0bac7efa1132
+passed
+$ IOS=1 FROM=200 checked/source/hoisted-check/native/abi
+pages 200 to 249: 8189 frames, 1856761 numbers handed to the host, the same layers where 8c48e285b5d6c0ef
+passed
+$ IOS=1 FROM=250 checked/source/hoisted-check/native/abi
+pages 250 to 299: 8216 frames, 1820542 numbers handed to the host, the same layers where 2039fc8721c3001b
+passed

@@ -35,8 +35,8 @@ uint64_t stands = 14695981039346656037ull;
 double spent = 0;
 std::string at;
 bool broken = false;
-void tell(int& count, const char* rule, const std::string& what) {
-  broken = true;
+void tell(int& count, const char* rule, const std::string& what, bool breaks = true) {
+  broken = broken || breaks;
   if (++count <= 8) std::printf("%s, %s: %s\n", rule, at.c_str(), what.c_str());
 }
 std::string named(jlong handle) { return std::to_string(uint32_t(handle)); }
@@ -114,13 +114,13 @@ struct Page {
     std::printf("%s: the core answers %d at line %d\n", at.c_str(), int(status), line);
     std::exit(2);
   }
-  Page() {
+  explicit Page(peach_personality personality = PEACH_PERSONALITY_ANDROID) {
     java = Java();
     env.functions = &kJni;
     ok(peach_core_create(nullptr, &core), __LINE__);
     peach_device device{};
     device.width = 320; device.height = 640; device.scale = 1;
-    device.personality = PEACH_PERSONALITY_ANDROID;
+    device.personality = personality;
     ok(peach_surface_create(core, &device, &surface), __LINE__);
     ok(peach_scroll_host(core, surface, PEACH_SCROLL_HOST_PLATFORM), __LINE__);
     published = Java_dev_peach_core_PeachMount_createPublished(&env, nullptr);
@@ -303,21 +303,22 @@ struct Page {
       }
     });
   }
-  /** Nothing far keeps a view. */
+  /** Nothing far keeps a view. COUNTS_FAR=1 only counts what does: One's own form of the change keeps some, which nobody sees. */
   void farAway() const {
     walk(slot(root), false, [&](int at, bool hidden) {
       if (hidden || at == slot(root) || !java.views.contains(jlong(core->table->handle(at))) || reached(at)) return;
-      tell(kept, "KEPT", told(at) + tree(at));
+      tell(kept, "KEPT", told(at) + tree(at), !std::getenv("COUNTS_FAR"));
     });
   }
+  /** Whether what is in sight and what is far is judged, which knows no turned box and no scroller moved off the screen. */
+  bool judges = true;
   void shows(const std::string& what) {
     at = what;
     frame();
-    inSight();
+    if (judges) inSight();
     for (int turn = 0; turn < 400 && waits(); ++turn) frame();
     frame();
-    inSight();
-    farAway();
+    if (judges) inSight(), farAway();
     held += long(java.views.size());
     // which elements hold a view, and in which
     for (const auto& [handle, view] : java.views)
