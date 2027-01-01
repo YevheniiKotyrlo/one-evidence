@@ -92,3 +92,19 @@ It edits the clone it is given. What it printed stands beside it, [on One 3.26.4
 [`instructions.txt`](desktop-check/instructions.txt) says what one of its pages takes by itself: `COST_OF=<page> valgrind --tool=cachegrind --cache-sim=no checked/source/hoisted-check/native/abi`. `plain`, `badged` and `labelled` scroll 1,000 rows: without a positioned box, with a badge that is positioned in its row, and with a hidden label. Beside 400 rows one more comes or goes in every frame: `among-plain` and `among-labelled` in their list, `above-labelled` above the list, and `above` too, but without a label of its own. On `left-plain` and `left-labelled` 5,000 rows leave at once, five times. [`turns.txt`](desktop-check/turns.txt) has the time two of them take, where single runs did not tell which build is faster.
 
 [`BackgroundCheck.cpp`](desktop-check/BackgroundCheck.cpp) asks the real `PeachBackground.read` what Android draws of 9,000 random looks of a box, and the real mount when it has to ask again. A color that a `background-clip` ends early comes with the edges css gives it, and each layer that blends with its mode. The sums in its last lines tell whether two builds hand over the other looks word for word. The same script runs it, with `BackgroundCheck.cpp` as its second word. It printed [this on One 3.26.4](desktop-check/background-3.26.4.txt) and [this on the pull request](desktop-check/background-this.txt), [#1699](https://github.com/onejs/one/pull/1699).
+
+[`TurningCheck.cpp`](desktop-check/TurningCheck.cpp) plays 300 random pages on which most frames move, turn or grow a few boxes, between scrolls, changes of style and boxes that come, go or move in the tree. The same script runs it, with `TurningCheck.cpp` as its second word. It plays 50 pages, from the one `FROM` names, and with `IOS=1` they stand on an iPhone's surface. Its line ends on a sum over which views stand after each step, or over every number the iPhone's host is handed, so two builds that print the same line did the same. It printed [this on `main`, One 3.32.0](desktop-check/turning-main.txt) and [this on the pull request](desktop-check/turning-this.txt), [#1872](https://github.com/onejs/one/pull/1872).
+
+What a frame of one kind takes comes from the same program, here one that moves 1 of 1,200 boxes an element further up paints. `flat` in the place of `raised` has their own parent paint them:
+
+```sh
+for frames in 200 0; do
+  FRAMES=$frames COST=1 COST_OTHERS=1 ONLY="1 of 1200 raised" valgrind --tool=callgrind --toggle-collect=peach_layers_read checked/source/hoisted-check/native/abi
+done
+```
+
+The numbers the two say they `Collected` differ by those 200 frames, so a frame is their difference divided by 200. With `BOXES=1` and `ONLY="1 of 1 flat"` nothing stands beside the box that moves.
+
+[`libpeach.sh`](libpeach.sh) builds the core of One's Android runtime from a clone of One and puts it into an installed runtime, so that an app can be built with it: `bash libpeach.sh <a clone of One> <folder of runtime-android-arm64>`. What it needs stands at its head.
+
+[`drawn.sh`](drawn.sh) opens the page of that pull request and prints how many frames a second the phone draws in each of its steps: `ANDROID_SERIAL=<serial> bash drawn.sh <application id>`.
