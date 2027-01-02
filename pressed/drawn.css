@@ -1,0 +1,19 @@
+.a { width: 1px } .b { height: 2px } .c { color: red } .d { opacity: 0.5 }
+.gap-1 { --gap: 1px } .gap-2 { --gap: 2px } .own-1 { --own: 1px } .own-2 { --own: 2px }
+.label:is(:where(.g-one):active *) { width: 11px } .icon:is(:where(.g-one):active *) { height: 12px }
+.label:is(:where(.g-two):hover *) { --gap: 3px } .icon:is(:where(.g-two):hover *) { --own: 4px }
+.label:is(:where(.g-one):focus-within *) { opacity: 0.3 }
+.g-two:active .label { padding-left: 1px } .g-two:active > .icon { padding-left: 2px } #one:active .label { padding-left: 3px }
+.g-one:not(:active) .icon { padding-right: 4px } .g-one:not(.g-two:hover) .label { padding-right: 5px }
+.g-one:is(:active, :hover) .a { padding-right: 6px } :is(.g-one, .g-two):active .b { padding-right: 7px }
+.label:is(:where(.peer):active ~ *) { margin-left: 1px } .peer:hover + .icon { margin-left: 2px } .peer:focus ~ .a { margin-left: 3px }
+.press:active { margin-right: 1px } .press:hover { margin-right: 2px } div:active .c { margin-right: 3px } span:hover > .c { margin-right: 4px }
+:active > .d { margin-top: 1px } [data-kind='x']:active .label { margin-top: 2px } .a[data-kind]:hover .b { margin-top: 3px }
+.g-two:has(.press:active) { margin-bottom: 1px } .label:has(+ .icon:hover) { margin-bottom: 2px } .g-one:has(:focus) .icon { margin-bottom: 3px }
+.a:nth-child(2n + 1 of .press:active) { padding-top: 1px } .g-one .g-two:hover .label { padding-top: 2px } .g-one:hover .g-two:active .icon { padding-top: 3px }
+.g-one:active::before { content: 'x'; width: 3px } .label:is(:where(.g-one):active *)::before { content: 'y' }
+.off { display: none } .t:hover { width: 41px } .t:hover .a { width: 42px } .g-one:lang(de):active .label { top: 1px }
+.g-one:first-child .label { top: 2px } .g-two:last-child > .icon { top: 3px } .g-two:empty ~ .b { top: 4px } .peer:empty + .icon { top: 5px }
+.g-one:nth-child(2n) .icon { left: 1px } .label:is(:where(.g-two):nth-child(2n + 1) *) { left: 2px } [data-kind]:nth-last-child(2) .c { left: 3px }
+.a + .g-one .label { left: 4px } .b ~ .g-two .icon { left: 5px } .g-one:nth-child(2n of .a) .c { left: 6px } :nth-child(3) > .d { left: 7px }
+.g-one:not(:first-child) .a { bottom: 1px } .a:first-child { bottom: 2px } .g-two:nth-child(odd):hover .label { bottom: 3px } #two:last-child .b { bottom: 4px }

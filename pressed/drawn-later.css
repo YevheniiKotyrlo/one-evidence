@@ -1,0 +1,1 @@
+.late:active .label { bottom: 1px } .icon:is(:where(.late):hover *) { bottom: 2px } .g-one:active .label { bottom: 3px }
