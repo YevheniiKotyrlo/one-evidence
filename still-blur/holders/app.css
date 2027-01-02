@@ -1,0 +1,15 @@
+@keyframes cross {
+  to {
+    translate: 70vw 0;
+  }
+}
+
+.mark {
+  animation: cross 0.5s ease-in-out infinite alternate;
+  background-color: crimson;
+  height: 40px;
+  left: 10px;
+  position: absolute;
+  top: 400px;
+  width: 40px;
+}

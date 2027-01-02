@@ -1,0 +1,59 @@
+@keyframes slide {
+  to {
+    translate: 0 -65vh;
+  }
+}
+
+@keyframes scroll {
+  to {
+    translate: 0 -600px;
+  }
+}
+
+.sheet {
+  background-color: white;
+  border-radius: 20px 20px 0 0;
+  bottom: -65vh;
+  height: 65vh;
+  left: 0;
+  overflow: hidden;
+  position: absolute;
+  right: 0;
+  translate: 0 -65vh;
+}
+
+.slides {
+  animation: slide 0.5s ease-in-out infinite alternate;
+  translate: 0 0;
+}
+
+.scrolls {
+  animation: scroll 2s ease-in-out infinite alternate;
+}
+
+.row {
+  align-items: center;
+  border-bottom: 1px solid #e5e5e5;
+  box-sizing: border-box;
+  display: flex;
+  gap: 12px;
+  height: 64px;
+  padding: 0 16px;
+}
+
+.picture {
+  background-image: linear-gradient(135deg, orange, crimson);
+  border-radius: 22px;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.3);
+  height: 44px;
+  width: 44px;
+}
+
+.words {
+  flex: 1;
+}
+
+.line {
+  color: #666666;
+  font-size: 13px;
+}
