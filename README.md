@@ -47,3 +47,4 @@ Checks and timings behind my pull requests to [onejs/one](https://github.com/one
 | Android 12: `overflow` clips nothing if a box's corners have different radii | [issues/android-a-box-with-unequal-corners-clips-nothing-before-android-13](issues/android-a-box-with-unequal-corners-clips-nothing-before-android-13/README.md) |
 | Android: a swiped `scroll-snap` strip stops between two pages when JavaScript is busy | [issues/android-a-snapping-strip-stops-between-two-pages](issues/android-a-snapping-strip-stops-between-two-pages/README.md) |
 | Feature request: `new Worker(new URL(…))` in iOS and Android apps, as on the web | [issues/native-no-worker-of-the-apps-own-lives-on](issues/native-no-worker-of-the-apps-own-lives-on/README.md) |
+| Android: a grid of 1,008 elements takes 2 to 6 times as long to mount as in Chrome | [issues/ios-mounting-a-styled-grid-costs-frames](issues/ios-mounting-a-styled-grid-costs-frames/README.md) |
