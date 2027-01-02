@@ -50,3 +50,4 @@ Checks and timings behind my pull requests to [onejs/one](https://github.com/one
 | Feature request: `new Worker(new URL(…))` in iOS and Android apps, as on the web | [issues/native-no-worker-of-the-apps-own-lives-on](issues/native-no-worker-of-the-apps-own-lives-on/README.md) |
 | Android: a grid of 1,008 elements takes 2 to 6 times as long to mount as in Chrome | [issues/ios-mounting-a-styled-grid-costs-frames](issues/ios-mounting-a-styled-grid-costs-frames/README.md) |
 | Android 12: changing many rows of a database at once fails with `disk I/O error` | [issues/android-a-larger-write-to-a-database-fails-on-android-12](issues/android-a-larger-write-to-a-database-fails-on-android-12/README.md) |
+| Android and iOS: swiping gets stuck on cards with `scroll-snap-stop: always` | [issues/android-a-strip-that-stops-at-each-page-goes-no-further-than-the-second](issues/android-a-strip-that-stops-at-each-page-goes-no-further-than-the-second/README.md) |
